@@ -1,0 +1,41 @@
+2026-11-30 18:39:49.840 [info] Agent Host process started successfully
+2026-11-30 18:39:50.485 [info] AgentService initialized
+2026-11-30 18:39:50.536 [info] Registering agent provider: copilotcli
+2026-11-30 18:39:50.537 [info] Registering agent provider: claude
+2026-11-30 18:39:50.538 [info] [Copilot] Auto presentation: Auto beside HydraFusion (fallback): CAPI provided no Auto tiers; HydraFusion setting adds [none]
+2026-11-30 18:39:50.538 [info] Registering agent provider: codex
+2026-11-30 18:39:50.541 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-30 18:39:50.541 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-30 18:39:51.063 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-30 18:39:51.066 [info] [Claude] Models refreshed (merged). Count: 0, 
+2026-11-30 18:39:51.069 [info] [ProtocolServer] Initialize: clientId=5834f176-30f6-4ceb-8b60-46d44af46a35, protocolVersions=[1.0.0, 0.10.0, 0.9.0]
+2026-11-30 18:39:51.079 [info] [Copilot] Listing chats to migrate...
+2026-11-30 18:39:51.079 [info] [Copilot] Starting CopilotClient...
+2026-11-30 18:39:51.080 [info] [Copilot] Enabled runtime feature flag DYNAMIC_AUTO_TIERS
+2026-11-30 18:39:51.080 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-11-30 18:39:51.081 [info] [Copilot] Enabled repository-size-gated tgrep indexed search
+2026-11-30 18:39:51.220 [warning] [Copilot] Computer Use requested but unavailable on linux-x64
+2026-11-30 18:39:51.232 [info] [Copilot] Using bundled runtime path: /usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime
+2026-11-30 18:39:51.325 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-11-30 18:39:51.340 [info] [WebSocketProtocol] Server listening on socket /tmp/vscode-ah-b298649e846d/uKTTz0Cl8NPA1grKxDI2mw.sock
+2026-11-30 18:39:51.518 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-11-30 18:39:51.711 [info] [node-compile-cache] agent-host: packaged cache enabled (status: enabled, configured: /usr/share/code/resources/app/node-compile-cache/agent-host, active: /usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.1-x64-60e4fe36)
+2026-11-30 18:39:52.202 [info] [Copilot] CopilotClient started successfully
+2026-11-30 18:39:52.210 [info] [Copilot] Listed 0 SDK session(s) for chats to migrate
+2026-11-30 18:39:52.210 [info] [Copilot] Found 0 legacy sessions
+2026-11-30 18:39:52.217 [info] [CopilotDiscovery] Started: maxCandidateWatches=32, maxConcurrentStats=4, coalesceMs=500
+2026-11-30 18:39:52.217 [info] [AgentService] sessions_v2 import for provider copilotcli: 0 synchronized, 0 current, 0 excluded, 0 stale exclusions, 0 incomplete, 0 failed, marker set in 1673ms (0 db opens, 0 db stats)
+2026-11-30 18:39:52.221 [info] [CopilotDiscovery] Scan 1 started: initial=true, candidates=0, reasons={}, watched=0, pending=0, ignoredHostEvents=0
+2026-11-30 18:39:52.221 [info] [Copilot] Listing discoverable chats...
+2026-11-30 18:39:52.244 [info] [Copilot] Listed 0 SDK session(s) for discoverable chats
+2026-11-30 18:39:52.257 [info] [AgentService] pruned 0 stale external session row(s) older than 30 days
+2026-11-30 18:39:52.268 [info] [Claude] SDK not downloaded yet; deferring chat discovery
+2026-11-30 18:39:52.272 [info] [CopilotDiscovery] Scan 1 catalog: sdkSessions=0, candidates=0, listMs=23, classifyMs=28, published=0, external=0, legacy=0, known=0, disabledLegacy=0, archivedLegacy=0, missingCwd=0, unsupportedClient=0, stale=0, failed=0
+2026-11-30 18:39:52.273 [info] [CopilotDiscovery] Scan 1 finished: elapsedMs=52, completed=0, pending=0, watched=0, overflow=0, ignoredHostEvents=0
+2026-11-30 18:39:52.275 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-11-30 18:39:52.279 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-11-30 18:40:25.021 [info] [ProtocolServer] Client disconnected: 5834f176-30f6-4ceb-8b60-46d44af46a35, subscriptions=1
+2026-11-30 18:40:25.037 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-30 18:40:25.037 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-30 18:40:25.039 [info] AgentService: shutting down all providers...
+2026-11-30 18:40:25.039 [info] [Copilot] Shutting down...

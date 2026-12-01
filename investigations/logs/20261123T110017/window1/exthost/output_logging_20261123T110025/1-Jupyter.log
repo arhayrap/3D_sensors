@@ -1740,3 +1740,8 @@ Workspace folder /home/daq/3D_sensors/investigations
     '\x1B[31mRuntimeError\x1B[39m: Optimal parameters not found: Number of calls to function has reached maxfev = 800.'
   ]
 }
+18:38:35.189 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/ZScan_IR/EclipseOnTheEdge10db.ipynb' associated with '/home/daq/3D_sensors/investigations/ZScan_IR/EclipseOnTheEdge10db.ipynb'
+18:38:35.201 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/ZScan_IR/EclipseOnTheEdge10db.ipynb' associated with '/home/daq/3D_sensors/investigations/ZScan_IR/EclipseOnTheEdge10db.ipynb'
+18:38:35.508 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/IR_YAxisScan/YScanAnalysis.ipynb' associated with '/home/daq/3D_sensors/investigations/IR_YAxisScan/YScanAnalysis.ipynb'
+18:38:35.530 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/ZScan_IR/EclipseOnTheEdge.ipynb' associated with '/home/daq/3D_sensors/investigations/ZScan_IR/EclipseOnTheEdge.ipynb'
+18:38:35.560 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/DJ_LGAD_IR_LaserTest/TuneScan.ipynb' associated with '/home/daq/3D_sensors/investigations/DJ_LGAD_IR_LaserTest/TuneScan.ipynb'

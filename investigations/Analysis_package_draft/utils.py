@@ -8,6 +8,7 @@ import glob
 import uproot
 
 plot_size = 7
+plot_size = 10
 
 fields = [
     'i_evt',
@@ -90,8 +91,9 @@ fields = [
 
 def find_files_old(path, sensor, tag, nevents):
     # proc_F_AC_LGAD_40um_strip_NEv500_BV115000mV_Laser20pc_Temp16C_Zpos*_Xpos*00000.root
-    files = glob.glob(f"{path}proc_F_{sensor}_NEv{nevents}_BV115000mV_Laser20pc_Temp16C_Zpos*_Xpos*_Ypos104.200000.root")
-    print(files)
+    all_files = glob.glob(f"{path}proc_F_{sensor}_NEv{nevents}_BV115000mV_Laser20pc_Temp16C_Zpos41.5_Xpos*00000.root")
+    print(all_files)
+    files = []
     Z_range = []
     X_range = []
     Y_range = []
@@ -101,16 +103,17 @@ def find_files_old(path, sensor, tag, nevents):
     map_plot_x = []
     map_plot_z = []
 
-    for file in files:
+    for file in all_files:
         filename = file.split(path)[1]
 
         if "Zpos" not in filename or "Xpos" not in filename: 
             continue
-        # if "Ypos" in filename:
-        #     continue
+        if "Ypos" in filename:
+            continue
 
-        x_pos = float(filename.split("Xpos")[1].split("_")[0])
-        y_pos = float(filename.split("Ypos")[1].split("00000.root")[0])
+        files.append(f"{path}{filename}")
+        x_pos = float(filename.split("Xpos")[1].split("00000.root")[0])
+        y_pos = 100 # float(filename.split("Ypos")[1].split("_")[0])
         z_pos = float(filename.split("Zpos")[1].split("_")[0])
         lt = float(filename.split("mV_Laser")[1].split("pc_")[0])
         
@@ -131,8 +134,10 @@ def find_files_old(path, sensor, tag, nevents):
     return files, X_range, Y_range, Z_range, laser_tune
 
 def find_files(path, sensor, tag, nevents):
-    # files = glob.glob(f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser*pc_Temp16C_Zpos*_Xpos*_Ypos*00000.root")
-    files = glob.glob(f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser*pc_Temp16C_Zpos42.2_Xpos*_Ypos104.200000.root")
+    full_path = f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser*pc_Temp16C_Zpos*_Xpos*_Ypos*00000.root"
+    print(full_path)
+    files = glob.glob(full_path)
+    # files = glob.glob(f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser*pc_Temp16C_Zpos42.2_Xpos*_Ypos104.200000.root")
     print(files)
     Z_range = []
     X_range = []
@@ -265,7 +270,7 @@ def amplitude_fraction(amp):
         sorted_index = np.argsort(amp[i])[-2::]
         indices.append(sorted_index[-2::])
         leading = sorted[-2::]
-        print(leading)
+        # print(leading)
         frac.append(np.max(leading)/np.sum(leading))
     return np.array(frac), indices
 
@@ -286,5 +291,5 @@ def expected_resolution(amp, noise, dhdf, pitch = 100):
     leading_strips = np.sort(amp, axis=1)[:, -2::]
     leading = np.max(leading_strips, axis = 1)
     subleading = np.min(leading_strips, axis = 1)
-    expected_res = pitch * noise * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
+    expected_res = pitch * np.std(noise[np.argsort(amp)]) * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
     return expected_res

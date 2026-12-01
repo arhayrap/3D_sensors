@@ -1,0 +1,86 @@
+2026-11-30 18:39:23.757 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-30 18:39:23.795 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-30 18:39:23.797 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-30 18:39:23.935 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-30 18:39:23.977 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-11-30 18:39:28.735 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 18:39:28.769 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-11-30 18:39:28.901 [info] Started local extension host with pid 2405500.
+2026-11-30 18:39:29.253 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 18:39:30.444 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-30 18:39:31.209 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-30 18:39:31.415 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 18:39:35.453 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-30 18:39:37.313 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 18:39:37.722 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 18:39:38.130 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-11-30 18:39:41.385 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 18:39:43.881 [info] [perf] Render performance baseline is 153ms
+2026-11-30 18:39:47.655 [error] [Extension Host] (node:2405500) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-11-30 18:39:47.670 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-11-30 18:39:47.670 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-11-30 18:39:47.804 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/ZTA0MzMwZGYtNmY1ZC00NTIzLWIyOWItODExZGJjZTM5YTdi" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 18:39:47.835 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-11-30 18:39:47.835 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-11-30 18:39:47.951 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-11-30 18:39:47.952 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-11-30 18:39:52.833 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=5834f176-30f6-4ceb-8b60-46d44af46a35 requestId=1
+2026-11-30 18:39:52.834 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=5834f176-30f6-4ceb-8b60-46d44af46a35 durationMs=27096
+2026-11-30 18:39:52.834 [info] [AgentHost:renderer] Protocol connection established; clientId=5834f176-30f6-4ceb-8b60-46d44af46a35
+2026-11-30 18:39:52.836 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:52.837 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:52.852 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:52.855 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:52.858 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:52.859 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.141 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.145 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/ZTA0MzMwZGYtNmY1ZC00NTIzLWIyOWItODExZGJjZTM5YTdi" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 18:39:54.146 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.146 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.240 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.241 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.757 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.770 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.771 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.771 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.779 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.781 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.781 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.782 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.782 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.782 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.783 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.785 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.786 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.786 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.786 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.786 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.787 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.787 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.787 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.791 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.792 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.792 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.792 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.798 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.798 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.799 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.799 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.800 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.801 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.801 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.802 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.802 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.802 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.802 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.804 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 18:39:54.805 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.805 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.805 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.806 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.806 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.806 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.806 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:39:54.807 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 18:40:24.585 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.terminalAutoReplies
