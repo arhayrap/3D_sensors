@@ -11,3 +11,5 @@
 2026-11-23 11:00:49.806 [info] update#setState checking for updates
 2026-11-23 11:00:49.869 [info] update#setState available for download
 2026-11-23 16:59:59.140 [warning] No ptyHost heartbeat after 6 seconds
+2026-11-30 18:32:15.503 [error] [storage state.vscdb] prepare(): Error: SQLITE_READONLY_DBMOVED: attempt to write a readonly database (INSERT INTO ItemTable VALUES (?,?) ON CONFLICT (key) DO UPDATE SET value = excluded.value WHERE value != excluded.value). Details: Keys: memento/workbench.parts.editor Length: 3131
+2026-11-30 18:33:28.403 [error] [storage state.vscdb] prepare(): Error: SQLITE_READONLY_DBMOVED: attempt to write a readonly database (INSERT INTO ItemTable VALUES (?,?) ON CONFLICT (key) DO UPDATE SET value = excluded.value WHERE value != excluded.value). Details: Keys: workbench.explorer.treeViewState Length: 612
