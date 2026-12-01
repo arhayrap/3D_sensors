@@ -289,10 +289,11 @@ def pos_frac_fit(pos, frac):
 
 def expected_resolution(amp, noise, dhdf, pitch = 100):
     leading_strips = np.sort(amp, axis=1)[:, -2::]
+    print(leading_strips)
     leading = np.max(leading_strips, axis = 1)
     subleading = np.min(leading_strips, axis = 1)
 
-    print("----------> ", pitch, np.std(noise[np.argsort(amp)]), dhdf, np.sqrt(leading**2 + subleading**2), (leading + subleading)**2)
+    print("----------> ", pitch, np.max(noise[np.argsort(amp)]), dhdf, np.sqrt(leading**2 + subleading**2), (leading + subleading)**2)
 
-    expected_res = pitch * np.std(noise[np.argsort(amp)]) * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
+    expected_res = pitch * np.max(noise[np.argsort(amp)]) * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
     return expected_res
