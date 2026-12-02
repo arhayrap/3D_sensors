@@ -1,0 +1,196 @@
+2026-12-02 13:12:30.938 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-02 13:12:30.975 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-02 13:12:30.976 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-02 13:12:31.142 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-02 13:12:31.193 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-12-02 13:12:31.859 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-12-02 13:12:31.906 [info] Started local extension host with pid 3031567.
+2026-12-02 13:12:35.531 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-02 13:12:38.009 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-02 13:12:38.692 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=f40519d7-f94d-43a6-b26b-e99fc5e8266c requestId=1
+2026-12-02 13:12:38.738 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=f40519d7-f94d-43a6-b26b-e99fc5e8266c durationMs=7535
+2026-12-02 13:12:38.792 [info] [AgentHost:renderer] Protocol connection established; clientId=f40519d7-f94d-43a6-b26b-e99fc5e8266c
+2026-12-02 13:12:39.478 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-12-02 13:12:40.518 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 13:12:40.535 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 13:12:40.556 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:41.195 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:41.197 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:41.197 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:41.199 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:41.204 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:41.204 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:41.204 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:41.248 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-02 13:12:41.735 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 13:12:41.736 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-02 13:12:41.739 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:43.808 [error] [Extension Host] (node:3031567) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-12-02 13:12:43.812 [error] [Extension Host] (node:3031567) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-02 13:12:43.829 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:43.829 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:43.830 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:43.831 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:43.833 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:43.834 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:43.834 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:44.669 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 13:12:44.669 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-02 13:12:44.669 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:46.835 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:46.835 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:46.837 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:46.839 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:46.839 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:46.840 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:46.840 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:48.009 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at sQ._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Object.u [as onWillAddFirstListener] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:562:147432)
+    at Fwt._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2677)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:65232)
+    at t$._runFn (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62266)
+    at t$._run (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:6694)
+    at t$.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:7326)
+    at Sz.finish (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:113304)
+    at FB.set (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:2882)
+    at sbe.setVisible (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2202:6234)
+    at Cv.updateOutputHeight (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2202:28858)
+    at FY._updateOutputHeight (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2555:38916)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:2399)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:18045
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25094
+    at Set.forEach (<anonymous>)
+    at _messagePort.onmessage (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25083)
+2026-12-02 13:12:48.228 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at Fko._event (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Fko._updateParentChangeListener (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:21039)
+    at new Fko (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:20663)
+    at Fko.createScoped (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:18405)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:64778)
+    at t$._runFn (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62266)
+    at t$._run (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:6694)
+    at t$.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:7326)
+    at Sz.finish (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:113304)
+    at FB.set (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:2882)
+    at sbe.setVisible (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2202:6234)
+    at Cv.updateOutputHeight (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2202:28858)
+    at FY._updateOutputHeight (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2555:38916)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:2399)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:18045
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25094
+    at Set.forEach (<anonymous>)
+    at _messagePort.onmessage (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25083)
+2026-12-02 13:12:49.500 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:49.889 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:49.892 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:49.892 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:49.893 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:49.896 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:49.896 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:49.896 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:50.030 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.032 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.279 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.280 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.284 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.285 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.285 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.297 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.300 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:50.867 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at sQ._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Object.u [as onWillAddFirstListener] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:562:147432)
+    at Fwt._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2677)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:65232)
+    at t$._runFn (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62266)
+    at t$._run (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:6694)
+    at t$.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:7326)
+    at Sz.finish (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:113304)
+    at FB.set (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:2882)
+    at sbe.setVisible (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2202:6234)
+    at Cv.updateOutputHeight (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2202:28858)
+    at FY._updateOutputHeight (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2555:38916)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:2399)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:18045
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25094
+    at Set.forEach (<anonymous>)
+    at _messagePort.onmessage (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25083)
+2026-12-02 13:12:50.954 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:50.957 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:51.881 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:51.888 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:51.889 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:51.890 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:51.891 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:51.893 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:51.893 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:52.750 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:53.519 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:54.098 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:12:54.680 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:12:57.731 [info] [perf] Render performance baseline is 684ms
+2026-12-02 13:34:01.957 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 13:34:01.958 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-02 13:34:01.958 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:34:01.962 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:34:01.971 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:34:01.974 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:34:01.974 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:34:01.979 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:34:01.980 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:34:01.984 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:34:02.009 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:34:02.103 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:34:02.134 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:34:02.139 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:58:33.482 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 13:58:33.484 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-02 13:58:33.487 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:58:33.490 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:58:33.631 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:58:33.633 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:58:33.823 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:58:33.825 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:58:33.838 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:58:33.839 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:58:33.841 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:58:33.843 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 13:58:33.845 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 13:58:33.846 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:13:15.547 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:13:15.547 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:13:15.587 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:13:15.594 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:13:15.666 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:13:15.713 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:13:15.886 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:13:15.894 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:13:15.904 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:13:15.908 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:13:15.917 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:13:15.919 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:14:55.150 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 14:14:55.151 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-02 14:18:57.414 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:18:57.414 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:18:57.538 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:18:57.538 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:18:57.611 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:18:57.613 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:18:57.629 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:18:57.772 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:18:57.776 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:18:57.776 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 14:18:57.780 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 14:18:57.780 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos

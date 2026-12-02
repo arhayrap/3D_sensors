@@ -324,3 +324,35 @@
 2026-11-30 21:28:55.877 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/MGIyN2QxMTMtNzAyOS00NDdiLWJhYWItNTE2YjhhOTA4MTlj" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
 2026-11-30 21:29:05.710 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/MGIyN2QxMTMtNzAyOS00NDdiLWJhYWItNTE2YjhhOTA4MTlj" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
 2026-11-30 21:29:23.136 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/MGIyN2QxMTMtNzAyOS00NDdiLWJhYWItNTE2YjhhOTA4MTlj" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-30 21:30:40.730 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 21:30:40.738 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 21:30:40.784 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 21:30:40.785 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 21:30:40.810 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 21:30:40.824 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 21:30:41.181 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 21:30:41.231 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 21:30:41.269 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 21:30:41.272 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-30 21:30:41.274 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-30 21:30:41.276 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 09:36:11.722 [warning] [LM] Failed to request chat control data Failed to fetch
+2026-12-01 09:58:09.261 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 09:58:09.262 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-01 09:58:09.289 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 09:58:09.307 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 09:58:09.316 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 09:58:09.317 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 09:58:09.330 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 09:58:09.337 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 09:58:09.341 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 09:58:09.342 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 09:58:09.370 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 09:58:09.371 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 09:58:09.386 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 09:58:09.387 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 09:58:11.708 [warning] [GitService][openRepository] GitExtension delegate is not set after 10 seconds. Cannot open repository.
+2026-12-01 09:58:11.902 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/MGIyN2QxMTMtNzAyOS00NDdiLWJhYWItNTE2YjhhOTA4MTlj" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-01 09:58:12.494 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/MGIyN2QxMTMtNzAyOS00NDdiLWJhYWItNTE2YjhhOTA4MTlj" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-01 09:58:12.513 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.chatEditingSession, join.terminalAutoReplies
+2026-12-01 09:58:12.523 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/MGIyN2QxMTMtNzAyOS00NDdiLWJhYWItNTE2YjhhOTA4MTlj" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"

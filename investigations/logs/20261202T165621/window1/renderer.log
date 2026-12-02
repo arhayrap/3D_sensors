@@ -1,0 +1,32 @@
+2026-12-02 16:56:23.084 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-02 16:56:23.121 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-02 16:56:23.121 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-02 16:56:23.249 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-02 16:56:23.290 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-12-02 16:56:23.858 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-12-02 16:56:23.942 [info] Started local extension host with pid 3140029.
+2026-12-02 16:56:24.543 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=02de913b-88df-4c6a-bb6c-d05511e38e85 requestId=1
+2026-12-02 16:56:24.771 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=02de913b-88df-4c6a-bb6c-d05511e38e85 durationMs=1477
+2026-12-02 16:56:24.779 [info] [AgentHost:renderer] Protocol connection established; clientId=02de913b-88df-4c6a-bb6c-d05511e38e85
+2026-12-02 16:56:26.768 [error] [Extension Host] (node:3140029) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-12-02 16:56:26.771 [error] [Extension Host] (node:3140029) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-02 16:56:28.697 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-02 16:56:31.333 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-02 16:56:31.730 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 16:56:31.732 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 16:56:31.733 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-02 16:56:31.977 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 16:56:32.550 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 16:56:32.977 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-12-02 16:56:33.710 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-02 16:56:34.633 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 16:56:35.732 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 16:56:35.785 [info] [perf] Render performance baseline is 236ms
+2026-12-02 16:56:36.036 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 16:56:36.297 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 16:56:36.399 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 16:56:36.525 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 16:56:36.547 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 16:56:36.547 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 16:56:36.665 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos

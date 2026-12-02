@@ -1,0 +1,150 @@
+2026-12-02 16:56:27.843 [info] Python-envs extension version: 1.44.0
+2026-12-02 16:56:27.844 [info] 
+=== Python Envs Configuration Levels ===
+2026-12-02 16:56:27.844 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-12-02 16:56:27.844 [info] Python API: Projects changed. Added: 1, Removed: 0
+2026-12-02 16:56:28.266 [info] [pet] Starting Python Locator /root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/python-env-tools/bin/pet server
+2026-12-02 16:56:28.282 [info] Registering conda manager (environments will be discovered lazily)
+2026-12-02 16:56:28.282 [info] Registering pyenv manager (environments will be discovered lazily)
+2026-12-02 16:56:28.282 [info] Registering pipenv manager (environments will be discovered lazily)
+2026-12-02 16:56:28.282 [info] Registering poetry manager (environments will be discovered lazily)
+2026-12-02 16:56:28.316 [info] [interpreterSelection] Applying initial environment selection for 1 workspace folder(s)
+2026-12-02 16:56:28.320 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/daq/3D_sensors/investigations"],"environmentDirectories":["/home/daq/3D_sensors/investigations/.venv","/home/daq/3D_sensors/investigations/*/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/daq/3D_sensors/investigations/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-12-02 16:56:28.741 [info] Discovered env: /home/daq/my_venv/bin/python
+2026-12-02 16:56:28.793 [info] Discovered env: /usr/bin/python3
+2026-12-02 16:56:28.804 [info] Resolved environment during PET refresh: /home/daq/my_venv/bin/python
+2026-12-02 16:56:28.874 [info] Found venv environment: my_venv (3.14.4)
+2026-12-02 16:56:28.885 [info] [SYS_SET] scope=/home/daq/3D_sensors/investigations, project=/home/daq/3D_sensors/investigations, normalizedKey=/home/daq/3D_sensors/investigations, env=Python 3.14.4-ec1zw4cn2em
+2026-12-02 16:56:29.036 [info] Python API: Changed environment from undefined to Python 3.14.4 for: /home/daq/3D_sensors/investigations
+2026-12-02 16:56:29.036 [info] Internal: Changed environment from undefined to Python 3.14.4 for: /home/daq/3D_sensors/investigations
+2026-12-02 16:56:29.037 [info] [interpreterSelection] investigations: Python 3.14.4 (source: autoDiscovery)
+2026-12-02 16:56:29.037 [info] [interpreterSelection] Workspace env resolved, deferring global scope to background
+2026-12-02 16:56:29.157 [info] Python API: Changed environment from undefined to Python 3.14.4 for: global
+2026-12-02 16:56:29.158 [info] Internal: Changed environment from undefined to Python 3.14.4 for: global
+2026-12-02 16:56:29.158 [info] [interpreterSelection] global: Python 3.14.4 (source: autoDiscovery)
+2026-12-02 16:56:29.423 [info] Refreshing Pyenv Environments
+2026-12-02 16:56:29.423 [info] Refreshing pyenv environments
+2026-12-02 16:56:29.423 [info] Refreshing Pipenv Environments
+2026-12-02 16:56:29.423 [info] Refreshing pipenv environments
+2026-12-02 16:56:29.423 [info] Refreshing Poetry Environments
+2026-12-02 16:56:29.423 [info] Refreshing poetry environments
+2026-12-02 16:56:29.423 [info] Refreshing Conda Environments
+2026-12-02 16:56:29.423 [info] Refreshing conda environments (hardRefresh=true)
+2026-12-02 16:56:30.252 [info] Discovered env: /home/daq/my_venv/bin/python
+2026-12-02 16:56:30.344 [info] Discovered env: /usr/bin/python3
+2026-12-02 16:56:30.461 [info] Resolved environment during PET refresh: /home/daq/my_venv/bin/python
+2026-12-02 16:56:30.489 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:conda [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:30.491 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pyenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:30.496 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pipenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:30.499 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:poetry [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.049 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:conda [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.059 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pyenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.061 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pipenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.062 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:poetry [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.290 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:conda [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.292 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pyenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.294 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pipenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.296 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:poetry [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.297 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:conda [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.320 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pyenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.323 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pipenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.325 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:poetry [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.526 [info] Unable to determine Conda version: Conda not found
+2026-12-02 16:56:31.529 [info] Pipenv not found via settings, cache, or PATH
+2026-12-02 16:56:31.568 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pyenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.570 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:poetry [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.571 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:pyenv [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.573 [error] Failed to retrieve manager version for capability telemetry: ms-python.python:poetry [Error: Manager version lookup timed out.
+	at Timeout._onTimeout (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:372250)
+	at listOnTimeout (node:internal/timers:685:17)
+	at process.processTimers (node:internal/timers:618:7)]
+2026-12-02 16:56:31.776 [info] Found venv environment: my_venv (3.14.4)
+2026-12-02 16:56:32.131 [info] Pipenv not found via settings, cache, or PATH
+2026-12-02 16:56:32.131 [info] Found 0 pipenv environments
+2026-12-02 16:56:32.132 [warning] No conda manager found in native finder data
+2026-12-02 16:56:32.132 [warning] No conda manager found in native finder data
+2026-12-02 16:56:32.133 [info] Refreshing conda environments (hardRefresh=false)
+2026-12-02 16:56:32.199 [info] Poetry executable not found
+2026-12-02 16:56:34.633 [info] Pipenv not found via settings, cache, or PATH
+2026-12-02 16:56:34.633 [info] Refreshing pipenv environments
+2026-12-02 16:56:34.634 [warning] No conda manager found in native finder data
+2026-12-02 16:56:34.634 [warning] No conda manager found in native finder data
+2026-12-02 16:56:35.695 [info] Refreshing pyenv environments
+2026-12-02 16:56:35.696 [info] Refreshing poetry environments
+2026-12-02 16:56:36.336 [info] Pipenv not found via settings, cache, or PATH
+2026-12-02 16:56:36.336 [info] Found 0 pipenv environments
+2026-12-02 16:56:36.344 [info] Conda not found, conda features will be inactive.
+2026-12-02 16:56:36.399 [info] Poetry executable not found
+2026-12-02 16:56:36.545 [info] Pipenv not found via settings, cache, or PATH
+2026-12-02 16:56:36.604 [info] Environment discovery complete: 2 environments found (Global: 1, venv: 1)

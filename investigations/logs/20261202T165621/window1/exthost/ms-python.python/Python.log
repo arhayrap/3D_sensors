@@ -1,0 +1,26 @@
+2026-12-02 16:56:28.562 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-12-02 16:56:28.562 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-12-02 16:56:29.279 [info] [test-by-project] Activating project-based testing mode
+2026-12-02 16:56:29.279 [info] [test-by-project] Discovering projects for workspace: /home/daq/3D_sensors/investigations
+2026-12-02 16:56:29.279 [info] Native locator: Refresh started
+2026-12-02 16:56:29.279 [info] [test-by-project] Found 1 total Python projects from API
+2026-12-02 16:56:29.279 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-12-02 16:56:29.279 [info] [test-by-project] Creating adapter for: investigations at file:///home/daq/3D_sensors/investigations
+2026-12-02 16:56:29.319 [info] [test-by-project] Registered 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-02 16:56:29.335 [info] [test-by-project] Activated 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-02 16:56:29.336 [info] Native locator: Refresh started
+2026-12-02 16:56:29.336 [info] [test-by-project] Subscribed to Python project changes
+2026-12-02 16:56:29.337 [info] [test-by-project] Subscribed to Python environment changes
+2026-12-02 16:56:29.397 [info] > conda info --json
+2026-12-02 16:56:30.174 [info] > pyenv which python
+2026-12-02 16:56:30.174 [info] cwd: .
+2026-12-02 16:56:30.284 [info] Active interpreter [/home/daq/3D_sensors/investigations]:  /usr/bin/python3
+2026-12-02 16:56:30.485 [info] Active interpreter [global]:  /usr/bin/python3
+2026-12-02 16:56:32.267 [info] Starting Pylance language server.
+2026-12-02 16:56:32.539 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 16:56:32.539 [info] shell: bash
+2026-12-02 16:56:32.551 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 16:56:32.551 [info] shell: bash
+2026-12-02 16:56:33.256 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 16:56:33.256 [info] shell: bash
+2026-12-02 16:56:36.607 [info] Native locator: Refresh finished in 7331 ms

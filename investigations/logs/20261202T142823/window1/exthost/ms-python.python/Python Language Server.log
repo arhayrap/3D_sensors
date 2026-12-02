@@ -1,0 +1,223 @@
+2026-12-02 14:28:41.510 [info] Client: Pylance client (2026.4.1) started with python extension (2026.10.0)
+2026-12-02 14:28:42.219 [info] (3070694): Server root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-02 14:28:42.257 [info] (3070694): Pylance language server 2026.4.1 (pyright version 1.1.414, commit 0653de23) starting
+2026-12-02 14:28:42.342 [info] (3070694): Starting service instance "investigations" for workspace "/home/daq/3D_sensors/investigations"
+2026-12-02 14:28:47.428 [info] (3070694): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/daq/3D_sensors/investigations...
+2026-12-02 14:28:47.630 [info] (3070694): Starting Mcp server id:36887 ...
+2026-12-02 14:28:48.614 [info] (3070694): FG(investigations): Setting environmentName for service "investigations": "Python 3.14.4"
+2026-12-02 14:28:48.620 [info] (3070694): FG(investigations): Setting pythonPath for service "investigations": "/usr/bin/python3"
+2026-12-02 14:28:48.624 [info] (3070694): FG(investigations): No include entries specified; assuming /home/daq/3D_sensors/investigations
+2026-12-02 14:28:48.675 [info] (3070694): FG(investigations): Auto-excluding **/node_modules
+2026-12-02 14:28:48.676 [info] (3070694): FG(investigations): Auto-excluding **/__pycache__
+2026-12-02 14:28:48.677 [info] (3070694): FG(investigations): Auto-excluding **/.*
+2026-12-02 14:28:48.690 [info] (3070694): FG(investigations): Auto-excluding **/__editable__.*
+2026-12-02 14:28:48.782 [info] (3070694): FG(investigations): Assuming Python version 3.14.4.final.0
+2026-12-02 14:28:50.509 [info] (3070694): FG(investigations): Found 51 source files
+2026-12-02 14:28:51.398 [info] (3070694): PQ(investigations): Priority queue background worker(2) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-02 14:28:51.416 [info] (3070694): PQ(investigations): Priority queue background worker(2) started
+2026-12-02 14:28:51.419 [info] (3070694): Settings have not changed. Skipping update.
+2026-12-02 14:28:51.650 [info] (3070694): Settings have not changed. Skipping update.
+2026-12-02 14:28:51.735 [info] (3070694): Settings have not changed. Skipping update.
+2026-12-02 14:28:51.770 [info] (3070694): Starting service instance "investigations" for workspace "/home/daq/3D_sensors/investigations"
+2026-12-02 14:28:51.771 [info] (3070694): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/daq/3D_sensors/investigations...
+2026-12-02 14:28:51.879 [info] (3070694): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-12-02 14:28:52.343 [info] (3070694): [Editable Installs] Sandbox created successfully for Python /usr/bin/python3
+2026-12-02 14:28:52.588 [info] (3070694): [Editable Installs] Searching for pth files in site-packages directories: 
+2026-12-02 14:28:52.592 [info] (3070694): [Editable Installs] No .pth files found
+2026-12-02 14:28:52.593 [info] (3070694): [Editable Installs] Completed pth file resolution. Successfully resolved 0 editable package(s).
+2026-12-02 14:28:52.728 [info] (3070694): PQ(investigations): Priority queue background worker(4) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-02 14:28:52.780 [info] (3070694): PQ(investigations): Priority queue background worker(4) started
+2026-12-02 14:28:52.790 [info] (3070694): FG(investigations): Setting environmentName for service "investigations": "Python 3.14.4"
+2026-12-02 14:28:52.792 [info] (3070694): FG(investigations): Setting pythonPath for service "investigations": "/home/daq/my_venv/bin/python"
+2026-12-02 14:28:52.800 [info] (3070694): FG(investigations): No include entries specified; assuming /home/daq/3D_sensors/investigations
+2026-12-02 14:28:52.800 [info] (3070694): FG(investigations): Auto-excluding **/node_modules
+2026-12-02 14:28:52.800 [info] (3070694): FG(investigations): Auto-excluding **/__pycache__
+2026-12-02 14:28:52.808 [info] (3070694): FG(investigations): Auto-excluding **/.*
+2026-12-02 14:28:52.810 [info] (3070694): FG(investigations): Auto-excluding **/__editable__.*
+2026-12-02 14:28:52.885 [info] (3070694): FG(investigations): Assuming Python version 3.14.4.final.0
+2026-12-02 14:28:53.099 [info] (3070694): FG(investigations): Found 51 source files
+2026-12-02 14:28:53.140 [info] (3070694): [Editable Installs] Starting dynamic pth file resolution for Python: /home/daq/my_venv/bin/python
+2026-12-02 14:28:53.537 [info] (3070694): [Editable Installs] Sandbox created successfully for Python /home/daq/my_venv/bin/python
+2026-12-02 14:28:53.621 [info] (3070694): [Editable Installs] Searching for pth files in site-packages directories: /home/daq/my_venv/lib/python3.14/site-packages
+2026-12-02 14:28:53.623 [info] (3070694): [Editable Installs] No .pth files found
+2026-12-02 14:28:53.623 [info] (3070694): [Editable Installs] Completed pth file resolution. Successfully resolved 0 editable package(s).
+2026-12-02 14:28:56.201 [info] (3070694): FG(investigations): IDX(investigations): Indexer background runner(5) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-02 14:28:56.202 [info] (3070694): FG(investigations): IDX(investigations): Indexing(5) started
+2026-12-02 14:29:05.004 [info] (3070694): FG(investigations): IDX(investigations): Long operation: scan packages file:///home/daq/3D_sensors/investigations (2257ms)
+2026-12-02 14:29:05.005 [info] (3070694): FG(investigations): IDX(investigations): scanned(5) 200 files over 1 exec env
+2026-12-02 14:29:07.534 [info] (3070694): BG(investigations): Long operation: SemanticTokens range 196:0 - 216:10 at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (8699ms)
+2026-12-02 14:29:07.534 [info] (3070694): FG(investigations): IDX(investigations): indexed(5) 200 files over 1 exec env
+2026-12-02 14:29:07.552 [info] (3070694): FG(investigations): IDX(investigations): Indexing finished(5).
+2026-12-02 14:29:08.787 [info] (3070694): BG(investigations): Long operation: SemanticTokens range 196:0 - 216:10 at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3198ms)
+2026-12-02 14:29:20.504 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#W4sZmlsZQ%3D%3D (2318ms)
+2026-12-02 14:29:20.505 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2385ms)
+2026-12-02 14:29:23.618 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2927ms)
+2026-12-02 14:30:30.156 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (4350ms)
+2026-12-02 14:32:22.201 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (3526ms)
+2026-12-02 14:34:02.421 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W5sZmlsZQ%3D%3D (2946ms)
+2026-12-02 14:34:54.588 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (2178ms)
+2026-12-02 14:35:03.985 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (3017ms)
+2026-12-02 14:36:46.267 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (3065ms)
+2026-12-02 14:36:52.974 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2306ms)
+2026-12-02 14:38:23.284 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (2630ms)
+2026-12-02 14:42:17.925 [info] (3070694): FG(investigations): IDX(investigations): Indexer background runner(6) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-02 14:42:17.930 [info] (3070694): FG(investigations): IDX(investigations): Indexing(6) started
+2026-12-02 14:42:19.525 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/TimeDelayEstimation/XPositionEstimation.ipynb#W6sZmlsZQ%3D%3D (3042ms)
+2026-12-02 14:42:19.525 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/TimeDelayEstimation/XPositionEstimation.ipynb.py#W6sZmlsZQ%3D%3D (3047ms)
+2026-12-02 14:42:19.526 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/TimeDelayEstimation/XPositionEstimation.ipynb.py#W0sZmlsZQ%3D%3D (4520ms)
+2026-12-02 14:42:20.255 [info] (3070694): FG(investigations): IDX(investigations): scanned(6) 116 files over 1 exec env
+2026-12-02 14:42:22.536 [info] (3070694): FG(investigations): IDX(investigations): indexed(6) 116 files over 1 exec env
+2026-12-02 14:42:22.594 [info] (3070694): FG(investigations): IDX(investigations): Indexing finished(6).
+2026-12-02 14:42:40.907 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (3182ms)
+2026-12-02 14:42:54.660 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (2276ms)
+2026-12-02 14:43:36.508 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2062ms)
+2026-12-02 14:43:53.309 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2401ms)
+2026-12-02 14:43:58.213 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2274ms)
+2026-12-02 14:44:41.232 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W5sZmlsZQ%3D%3D (2364ms)
+2026-12-02 14:44:50.128 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2061ms)
+2026-12-02 14:45:31.288 [info] (3070694): Starting service instance "<default>" for workspace ""
+2026-12-02 14:45:31.292 [info] (3070694): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into ...
+2026-12-02 14:45:31.490 [info] (3070694): FG(<default>): Setting environmentName for service "<default>": "Python 3.14.4"
+2026-12-02 14:45:31.491 [info] (3070694): FG(<default>): Setting pythonPath for service "<default>": "/usr/bin/python3"
+2026-12-02 14:45:31.491 [info] (3070694): FG(<default>): No include entries specified; assuming /<default workspace root>
+2026-12-02 14:45:31.492 [info] (3070694): FG(<default>): Auto-excluding **/node_modules
+2026-12-02 14:45:31.492 [info] (3070694): FG(<default>): Auto-excluding **/__pycache__
+2026-12-02 14:45:31.493 [info] (3070694): FG(<default>): Auto-excluding **/.*
+2026-12-02 14:45:31.494 [info] (3070694): FG(<default>): Auto-excluding **/__editable__.*
+2026-12-02 14:45:31.584 [info] (3070694): FG(<default>): Assuming Python version 3.14.4.final.0
+2026-12-02 14:45:31.900 [error] (3070694): FG(<default>): File or directory "/<default workspace root>" does not exist.
+2026-12-02 14:45:31.900 [info] (3070694): FG(<default>): No source files found.
+2026-12-02 14:45:33.958 [info] (3070694): PQ(<default>): Priority queue background worker(8) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-02 14:45:33.988 [info] (3070694): PQ(<default>): Priority queue background worker(8) started
+2026-12-02 14:45:35.091 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3713ms)
+2026-12-02 14:45:49.289 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2055ms)
+2026-12-02 14:46:39.258 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (3584ms)
+2026-12-02 14:46:44.557 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2992ms)
+2026-12-02 14:46:56.382 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (2158ms)
+2026-12-02 14:47:07.830 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (2146ms)
+2026-12-02 14:47:13.317 [info] (3070694): Go to Definition fell back to declaration because no source definition was found.
+2026-12-02 14:47:16.735 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2453ms)
+2026-12-02 14:47:19.491 [info] (3070694): FG(investigations): Found 52 source files
+2026-12-02 14:47:19.893 [info] (3070694): FG(investigations): Found 52 source files
+2026-12-02 14:47:24.232 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (3552ms)
+2026-12-02 14:47:24.232 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (3552ms)
+2026-12-02 14:47:28.860 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#W4sZmlsZQ%3D%3D (2940ms)
+2026-12-02 14:47:28.860 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (8289ms)
+2026-12-02 14:47:51.850 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2314ms)
+2026-12-02 14:48:07.795 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (2831ms)
+2026-12-02 14:48:24.246 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3086ms)
+2026-12-02 14:48:31.226 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2425ms)
+2026-12-02 14:48:34.209 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2059ms)
+2026-12-02 14:48:48.221 [info] (3070694): FG(investigations): Found 53 source files
+2026-12-02 14:48:48.492 [info] (3070694): FG(investigations): Found 53 source files
+2026-12-02 14:48:54.497 [info] (3070694): BG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/awkward/operations/__init__.py (2054ms)
+2026-12-02 14:48:54.497 [info] (3070694): BG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/awkward/__init__.py (2125ms)
+2026-12-02 14:48:54.506 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#W4sZmlsZQ%3D%3D (2688ms)
+2026-12-02 14:48:54.507 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2689ms)
+2026-12-02 14:48:54.508 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (5852ms)
+2026-12-02 14:48:59.956 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (3324ms)
+2026-12-02 14:49:00.245 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (3324ms)
+2026-12-02 14:49:02.027 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X10sZmlsZQ%3D%3D (5310ms)
+2026-12-02 14:49:03.332 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (2574ms)
+2026-12-02 14:49:07.727 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W2sZmlsZQ%3D%3D (2041ms)
+2026-12-02 14:49:19.443 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2315ms)
+2026-12-02 14:49:21.302 [info] (3070694): FG(investigations): Found 54 source files
+2026-12-02 14:49:21.495 [info] (3070694): FG(investigations): Found 54 source files
+2026-12-02 14:49:24.698 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (2723ms)
+2026-12-02 14:49:24.698 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (2724ms)
+2026-12-02 14:49:26.845 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (4930ms)
+2026-12-02 14:49:33.699 [error] Request textDocument/codeAction failed.
+  Message: Request textDocument/codeAction failed with message: request cancelled
+  Code: -32603 
+2026-12-02 14:49:38.744 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (5039ms)
+2026-12-02 14:50:44.488 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3497ms)
+2026-12-02 14:50:50.472 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W5sZmlsZQ%3D%3D (2128ms)
+2026-12-02 14:51:00.127 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (6725ms)
+2026-12-02 14:51:10.287 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3147ms)
+2026-12-02 14:53:13.919 [info] (3070694): FG(investigations): Found 55 source files
+2026-12-02 14:53:14.031 [info] (3070694): FG(investigations): Found 55 source files
+2026-12-02 14:53:17.245 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (2367ms)
+2026-12-02 14:53:17.288 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (2367ms)
+2026-12-02 14:53:21.321 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#W4sZmlsZQ%3D%3D (2122ms)
+2026-12-02 14:53:21.321 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2123ms)
+2026-12-02 14:53:21.326 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (7235ms)
+2026-12-02 14:54:09.395 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (3055ms)
+2026-12-02 14:54:19.344 [info] (3070694): FG(investigations): Found 56 source files
+2026-12-02 14:54:19.666 [info] (3070694): FG(investigations): Found 56 source files
+2026-12-02 14:54:22.954 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (2802ms)
+2026-12-02 14:54:22.957 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (2802ms)
+2026-12-02 14:54:24.411 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W5sZmlsZQ%3D%3D (4405ms)
+2026-12-02 14:54:27.292 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb#W4sZmlsZQ%3D%3D (2425ms)
+2026-12-02 14:54:27.293 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W4sZmlsZQ%3D%3D (2425ms)
+2026-12-02 14:54:27.320 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W0sZmlsZQ%3D%3D (2901ms)
+2026-12-02 14:56:17.806 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (4028ms)
+2026-12-02 14:56:28.851 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (4366ms)
+2026-12-02 14:56:40.295 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3277ms)
+2026-12-02 14:57:07.177 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (4879ms)
+2026-12-02 14:58:14.697 [info] (3070694): FG(investigations): Found 55 source files
+2026-12-02 14:58:15.309 [info] (3070694): FG(investigations): Found 55 source files
+2026-12-02 14:58:18.334 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (2719ms)
+2026-12-02 14:58:18.334 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (2719ms)
+2026-12-02 14:58:22.014 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#W4sZmlsZQ%3D%3D (2538ms)
+2026-12-02 14:58:22.015 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (6477ms)
+2026-12-02 14:58:27.061 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3781ms)
+2026-12-02 15:05:25.685 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3016ms)
+2026-12-02 15:15:14.762 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2138ms)
+2026-12-02 15:16:42.061 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2095ms)
+2026-12-02 15:18:06.214 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2266ms)
+2026-12-02 15:18:08.574 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2341ms)
+2026-12-02 15:18:51.270 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2180ms)
+2026-12-02 15:19:08.867 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3403ms)
+2026-12-02 15:20:14.826 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (4113ms)
+2026-12-02 15:25:03.850 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (2192ms)
+2026-12-02 15:32:50.994 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3061ms)
+2026-12-02 15:32:59.190 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2132ms)
+2026-12-02 15:33:03.093 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3858ms)
+2026-12-02 15:33:22.397 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3835ms)
+2026-12-02 15:33:40.717 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3060ms)
+2026-12-02 15:33:43.240 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2257ms)
+2026-12-02 15:35:10.783 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2571ms)
+2026-12-02 15:35:31.207 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2100ms)
+2026-12-02 15:38:34.355 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2198ms)
+2026-12-02 15:40:20.765 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3692ms)
+2026-12-02 15:41:54.088 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2312ms)
+2026-12-02 15:48:32.219 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2071ms)
+2026-12-02 15:48:36.546 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2201ms)
+2026-12-02 15:59:49.512 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (2214ms)
+2026-12-02 16:02:17.520 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (2215ms)
+2026-12-02 16:27:22.142 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (2004ms)
+2026-12-02 16:27:45.692 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2600ms)
+2026-12-02 16:28:03.139 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (3642ms)
+2026-12-02 16:28:35.439 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2294ms)
+2026-12-02 16:28:36.225 [info] (3070694): FG(investigations): Found 56 source files
+2026-12-02 16:28:36.684 [info] (3070694): FG(investigations): Found 56 source files
+2026-12-02 16:28:41.419 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W5sZmlsZQ%3D%3D (3151ms)
+2026-12-02 16:28:46.527 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#W4sZmlsZQ%3D%3D (2709ms)
+2026-12-02 16:28:46.527 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2709ms)
+2026-12-02 16:28:46.539 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W1sZmlsZQ%3D%3D (2722ms)
+2026-12-02 16:30:10.094 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2377ms)
+2026-12-02 16:30:20.759 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (3648ms)
+2026-12-02 16:30:22.930 [info] (3070694): FG(investigations): Found 57 source files
+2026-12-02 16:30:23.169 [info] (3070694): FG(investigations): Found 57 source files
+2026-12-02 16:30:26.801 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (3007ms)
+2026-12-02 16:30:26.801 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (3007ms)
+2026-12-02 16:30:29.252 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (6031ms)
+2026-12-02 16:30:47.022 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (4321ms)
+2026-12-02 16:33:35.985 [info] (3070694): FG(investigations): Found 55 source files
+2026-12-02 16:33:36.121 [info] (3070694): FG(investigations): Found 55 source files
+2026-12-02 16:33:40.055 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (3730ms)
+2026-12-02 16:33:40.057 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (3730ms)
+2026-12-02 16:33:41.224 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X11sZmlsZQ%3D%3D (4973ms)
+2026-12-02 16:33:44.296 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb#W4sZmlsZQ%3D%3D (2282ms)
+2026-12-02 16:33:44.298 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W4sZmlsZQ%3D%3D (2282ms)
+2026-12-02 16:33:44.585 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W0sZmlsZQ%3D%3D (3353ms)
+2026-12-02 16:34:42.200 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (4523ms)
+2026-12-02 16:35:20.566 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3133ms)
+2026-12-02 16:36:00.503 [info] (3070694): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X14sZmlsZQ%3D%3D (2886ms)
+2026-12-02 16:36:00.505 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X14sZmlsZQ%3D%3D (2886ms)
+2026-12-02 16:36:00.506 [info] (3070694): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W5sZmlsZQ%3D%3D (2897ms)
+2026-12-02 16:36:05.856 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2178ms)
+2026-12-02 16:36:11.706 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3340ms)
+2026-12-02 16:37:08.678 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3431ms)
+2026-12-02 16:37:22.348 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2176ms)
+2026-12-02 16:37:25.985 [info] (3070694): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2948ms)

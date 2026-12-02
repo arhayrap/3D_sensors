@@ -1,0 +1,492 @@
+2026-12-01 10:53:41.161 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-01 10:53:41.202 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-01 10:53:41.202 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-01 10:53:41.343 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-01 10:53:41.395 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-12-01 10:53:42.161 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-12-01 10:53:42.248 [info] Started local extension host with pid 2616720.
+2026-12-01 10:53:43.923 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-01 10:53:44.444 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-01 10:53:45.340 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-12-01 10:53:49.329 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-01 10:53:49.666 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=a2a37289-27ee-4214-9a72-c1c17baf9cad requestId=1
+2026-12-01 10:53:49.813 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=a2a37289-27ee-4214-9a72-c1c17baf9cad durationMs=8415
+2026-12-01 10:53:49.911 [info] [AgentHost:renderer] Protocol connection established; clientId=a2a37289-27ee-4214-9a72-c1c17baf9cad
+2026-12-01 10:53:50.921 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 10:53:50.922 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 10:53:50.940 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:50.941 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:51.207 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:51.217 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:51.221 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:51.225 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:51.225 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:51.226 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:52.439 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 10:53:52.440 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-01 10:53:52.526 [error] [Extension Host] (node:2616720) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-12-01 10:53:52.528 [error] [Extension Host] (node:2616720) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01 10:53:52.536 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:52.537 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:52.798 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:52.799 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:52.800 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:52.800 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:52.801 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:52.803 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:54.990 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:54.991 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 10:53:54.992 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-01 10:53:55.090 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:55.098 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:55.109 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:55.125 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:55.131 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:55.134 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:55.151 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:55.153 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:56.204 [info] [perf] Render performance baseline is 641ms
+2026-12-01 10:53:56.491 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:56.591 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:56.592 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:56.592 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:56.593 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:56.594 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:56.594 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:56.599 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:56.600 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.080 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.085 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.086 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.088 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.089 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.089 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.089 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.092 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.096 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:57.376 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.376 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.376 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.378 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.378 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.379 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.379 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.382 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:57.382 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:53:58.580 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:53:59.723 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:55:01.679 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at sQ._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Object.u [as onWillAddFirstListener] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:562:147432)
+    at Fwt._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2677)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:65232)
+    at bre.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62110)
+    at n7e._doRender (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:69317)
+    at n7e.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:68713)
+    at new s7e (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:78678)
+    at s._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:2000)
+    at s.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:1440)
+    at yre.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:132607)
+    at oJi.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:361:2164)
+    at a_i.insertItemInDOM (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:23870)
+    at h (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22160)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22429
+    at zJt.transact (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:5970)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22332)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:21877)
+    at a_i.onScroll (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:29080)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3758)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:4093)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:36792)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at yN._setState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:23224)
+    at yN.setScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21617)
+    at yN.setScrollPositionSmooth (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21708)
+    at Kz._onMouseWheel (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:43046)
+    at Kz.delegateScrollFromMouseWheelEvent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:40666)
+    at a_i.delegateScrollFromMouseWheelEvent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:15087)
+    at Y9e.triggerScrollFromMouseWheelEvent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:45937)
+    at Object.triggerScroll (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2555:10851)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:4066)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:18045
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25094
+    at Set.forEach (<anonymous>)
+    at _messagePort.onmessage (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25083)
+2026-12-01 10:59:13.790 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:59:13.795 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:59:13.809 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:59:13.818 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:59:13.823 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:59:13.825 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:59:13.963 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:59:14.062 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:59:14.170 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:59:14.180 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 10:59:14.191 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 10:59:14.192 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:02:02.348 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at sQ._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Object.u [as onWillAddFirstListener] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:562:147432)
+    at Fwt._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2677)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:65232)
+    at bre.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62110)
+    at n7e._doRender (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:69317)
+    at n7e.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:68713)
+    at new s7e (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:78678)
+    at s._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:2000)
+    at s.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:1440)
+    at yre.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:132607)
+    at oJi.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:361:2164)
+    at a_i.insertItemInDOM (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:23870)
+    at h (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22160)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22429
+    at zJt.transact (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:5970)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22332)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:21877)
+    at a_i.onScroll (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:29080)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3758)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:4093)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:36792)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at yN._setState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:23224)
+    at yN.setScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21617)
+    at Kz.setScrollPosition (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:45310)
+    at a_i.setScrollTop (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:25718)
+    at Y9e._revealInternal (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:42000)
+    at Y9e._revealInViewWithMinimalScrolling (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:41150)
+    at Y9e.revealCell (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:41657)
+    at FY.revealInView (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2555:23849)
+    at FY.focusNotebookCell (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2555:29205)
+    at hh.runWithContext (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2582:65189)
+    at hh.run (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2059:5987)
+    at handler (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:38:38901)
+    at s.invokeFunction (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:944)
+    at tNt._tryExecuteCommand (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1942:4962)
+    at tNt.executeCommand (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1942:4376)
+    at Nne._doDispatch (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1920:16978)
+    at Nne._dispatch (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1920:13858)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1921:3125
+2026-12-01 11:05:09.175 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at sQ._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Object.u [as onWillAddFirstListener] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:562:147432)
+    at Fwt._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2677)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:65232)
+    at bre.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62110)
+    at n7e._doRender (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:69317)
+    at n7e.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:68713)
+    at new s7e (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:78678)
+    at s._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:2000)
+    at s.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:1440)
+    at yre.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:132607)
+    at oJi.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:361:2164)
+    at a_i.insertItemInDOM (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:23870)
+    at h (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22160)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22429
+    at zJt.transact (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:5970)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22332)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:21877)
+    at a_i.onScroll (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:29080)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3758)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:4093)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:36792)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at yN._setState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:23224)
+    at yN.setScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21617)
+    at yN.setScrollPositionSmooth (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21708)
+    at Kz._onMouseWheel (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:43046)
+    at HTMLDivElement.i (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:41572)
+2026-12-01 11:05:09.391 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at Fko._event (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Fko._updateParentChangeListener (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:21039)
+    at new Fko (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:20663)
+    at Fko.createScoped (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:18405)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:64778)
+    at t$._runFn (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62266)
+    at t$._run (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:6694)
+    at t$.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:7326)
+    at Sz.finish (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:113304)
+    at FB.set (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:32:2882)
+    at sbe.setVisible (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2202:6234)
+    at Cv.updateOutputHeight (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2202:28858)
+    at FY._updateOutputHeight (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2555:38916)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:2399)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:18045
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25094
+    at Set.forEach (<anonymous>)
+    at _messagePort.onmessage (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5986:25083)
+2026-12-01 11:24:24.611 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 11:24:24.615 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-01 11:24:24.675 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:24:24.691 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:24:24.754 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:24:24.838 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:24:24.847 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:24:24.851 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:24:24.864 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:24:24.867 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:24:24.897 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:24:24.899 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:24:24.901 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:24:24.907 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:37:24.677 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:37:24.689 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:37:24.695 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:37:24.698 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:37:24.706 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:37:24.708 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:37:24.748 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:37:24.761 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:37:24.762 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:37:24.763 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 11:37:24.766 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 11:37:24.768 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 12:10:24.928 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 12:10:24.934 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-01 12:10:24.941 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 12:10:24.948 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 12:10:24.980 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 12:10:24.988 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 12:10:25.087 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 12:10:25.089 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 12:10:25.204 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 12:10:25.204 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 12:10:25.211 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 12:10:25.213 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 12:10:25.220 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 12:10:25.222 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 16:43:27.096 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 16:43:27.104 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-01 16:43:27.104 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 16:43:27.108 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 16:43:27.110 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 16:43:27.115 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 16:43:27.157 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 16:43:27.159 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 16:43:27.190 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 16:43:27.196 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 16:43:27.199 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 16:43:27.200 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 16:43:27.201 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 16:43:27.202 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:29:00.178 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-01 17:29:00.192 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-01 17:29:00.195 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:29:00.270 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:29:00.301 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:29:00.588 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:29:01.186 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:29:01.234 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:29:01.299 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:29:01.300 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:29:01.326 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:29:01.326 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:29:01.328 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:29:01.329 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:39:55.116 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:39:55.283 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:39:55.519 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:39:55.695 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:39:55.823 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:39:56.022 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:39:56.088 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:39:56.113 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:39:56.169 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:39:56.173 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-01 17:39:56.242 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:39:56.242 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-01 17:39:56.511 [error] Error: Unable to read file '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/Fits/pos_42.4_40.833_104.2_95.0_amp_ch0.png' (Error: Unable to resolve nonexistent file '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/Fits/pos_42.4_40.833_104.2_95.0_amp_ch0.png')
+    at Ske.restoreReadError (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5627:95498)
+    at Ske.doReadFileStream (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5627:95280)
+    at async Ske.doReadFile (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5627:94524)
+    at async AF._loadImage (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4181:30888)
+    at async AF.setInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4181:29856)
+    at async s6e.doSetInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1229:36648)
+    at async s6e.doOpenEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1229:34433)
+    at async s6e.openEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1229:33377)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1342:78892
+    at async a (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1229:79041)
+2026-12-01 17:42:46.432 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at Fko._event (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Fko._updateParentChangeListener (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:21039)
+    at new Fko (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:20663)
+    at Fko.createScoped (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:18405)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:64778)
+    at bre.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62110)
+    at n7e._doRender (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:69317)
+    at n7e.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:68713)
+    at new s7e (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:78678)
+    at s._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:2000)
+    at s.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:1440)
+    at yre.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:132607)
+    at oJi.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:361:2164)
+    at a_i.insertItemInDOM (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:23870)
+    at h (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22160)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22429
+    at zJt.transact (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:5970)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22332)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:21877)
+    at a_i.onScroll (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:29080)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3758)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:4093)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:36792)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at yN._setState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:23224)
+    at yN.setScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21617)
+    at x7t._setDesiredScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:27977)
+    at GT._pointerMoveCallback (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:27723)
+    at HTMLDivElement.<anonymous> (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:111:56888)
+2026-12-01 17:42:50.141 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at sQ._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Object.u [as onWillAddFirstListener] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:562:147432)
+    at Fwt._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2677)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:65232)
+    at bre.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62110)
+    at n7e._doRender (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:69317)
+    at n7e.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:68713)
+    at new s7e (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:78678)
+    at s._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:2000)
+    at s.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:1440)
+    at yre.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:132607)
+    at oJi.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:361:2164)
+    at a_i.insertItemInDOM (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:23870)
+    at h (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22160)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22429
+    at zJt.transact (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:5970)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22332)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:21877)
+    at a_i.onScroll (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:29080)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3758)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:4093)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:36792)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at yN._setState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:23224)
+    at yN.setScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21617)
+    at x7t._setDesiredScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:27977)
+    at GT._pointerMoveCallback (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:27723)
+    at HTMLDivElement.<anonymous> (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:111:56888)
+2026-12-01 17:42:57.751 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at sQ._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Object.u [as onWillAddFirstListener] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:562:147432)
+    at Fwt._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2677)
+    at Vfe.setupCustomMenubar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1828:25976)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1828:24648)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at set focusState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1828:11444)
+    at s.setUnfocusedState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1828:11913)
+    at s.onModifierKeyToggled (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1828:14008)
+    at s._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at s._deliverQueue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3758)
+    at s.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:4093)
+    at s.fireWithEvent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:36:19542)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:36:18423
+2026-12-01 17:42:57.811 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at Fko._event (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Fko._updateParentChangeListener (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:21039)
+    at new Fko (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:20663)
+    at Fko.createScoped (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2014:18405)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:64778)
+    at bre.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62110)
+    at n7e._doRender (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:69317)
+    at n7e.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:68713)
+    at new s7e (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:78678)
+    at s._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:2000)
+    at s.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:1440)
+    at yre.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:132607)
+    at oJi.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:361:2164)
+    at a_i.insertItemInDOM (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:23870)
+    at h (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22160)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22429
+    at zJt.transact (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:5970)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22332)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:21877)
+    at a_i.onScroll (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:29080)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3758)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:4093)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:36792)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at yN._setState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:23224)
+    at yN.setScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21617)
+    at x7t._setDesiredScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:27977)
+    at GT._pointerMoveCallback (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:27723)
+    at HTMLDivElement.<anonymous> (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:111:56888)
+2026-12-01 17:43:06.319 [error] Error
+    at s.create (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:28:18540)
+    at sQ._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2425)
+    at Object.u [as onWillAddFirstListener] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:562:147432)
+    at Fwt._event [as onDidChange] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:2677)
+    at bre._attachToolbar (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:65232)
+    at bre.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:62110)
+    at n7e._doRender (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:69317)
+    at n7e.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:68713)
+    at new s7e (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:78678)
+    at s._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:2000)
+    at s.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2046:1440)
+    at yre.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2408:132607)
+    at oJi.renderElement (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:361:2164)
+    at a_i.insertItemInDOM (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:23870)
+    at h (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22160)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22429
+    at zJt.transact (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:5970)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:22332)
+    at a_i.render (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2203:21877)
+    at a_i.onScroll (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:318:29080)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3758)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:4093)
+    at PVe.value (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:36792)
+    at A._deliver (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3669)
+    at A.fire (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:30:3988)
+    at yN._setState (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:23224)
+    at yN.setScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:39:21617)
+    at x7t._setDesiredScrollPositionNow (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:27977)
+    at GT._pointerMoveCallback (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:116:27723)
+    at HTMLDivElement.<anonymous> (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:111:56888)
+2026-12-01 22:53:55.847 [info] Extension host (LocalProcess pid: 2616720) is unresponsive.
+2026-12-01 22:53:57.555 [info] Extension host (LocalProcess pid: 2616720) is responsive.
+2026-12-02 07:57:13.715 [info] Extension host (LocalProcess pid: 2616720) is unresponsive.
+2026-12-02 07:57:16.241 [info] Extension host (LocalProcess pid: 2616720) is responsive.
+2026-12-02 07:57:16.242 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-12-02 07:57:16.694 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-02 07:57:16.695 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-02 07:57:23.879 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 07:57:23.879 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 07:57:24.294 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 07:57:24.297 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 07:57:24.300 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 07:57:24.303 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 07:57:24.306 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 07:57:24.308 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 07:57:24.311 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 07:57:24.323 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-02 07:57:24.329 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 07:57:24.332 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-02 07:57:38.845 [info] Extension host (LocalProcess pid: 2616720) is unresponsive.
+2026-12-02 07:58:55.965 [info] Extension host (LocalProcess pid: 2616720) is responsive.
+2026-12-02 07:58:55.966 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-12-02 07:58:57.158 [info] UNRESPONSIVE extension host: starting to profile NOW

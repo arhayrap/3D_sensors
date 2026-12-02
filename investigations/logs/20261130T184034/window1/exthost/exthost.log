@@ -1404,3 +1404,73 @@
 2026-11-30 21:29:42.021 [warning] [Decorations] CAPPING events from decorations provider vscode.git 256
 2026-11-30 21:29:47.197 [warning] [Decorations] CAPPING events from decorations provider vscode.git 256
 2026-11-30 21:29:52.572 [warning] [Decorations] CAPPING events from decorations provider vscode.git 256
+2026-11-30 21:30:41.062 [warning] [Decorations] CAPPING events from decorations provider vscode.git 256
+2026-12-01 09:58:11.664 [info] Extension host terminating: received terminate message from renderer
+2026-12-01 09:58:15.887 [error] An error occurred when disposing the subscriptions for extension 'ms-python.vscode-python-envs':
+2026-12-01 09:58:15.959 [error] Error: Channel has been closed
+	at i (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:3935)
+	at Object.error (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:4394)
+	at Object.dispose (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:883650)
+	at /root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:882237
+	at Array.forEach (<anonymous>)
+	at D.dispose (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:882224)
+	at go (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:9:17520)
+	at hA._fn (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:18852)
+	at hA.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:577)
+	at PD._deactivate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:15169)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12471
+	at Array.map (<anonymous>)
+	at PD._deactivateAll (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12459)
+	at PD.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12810)
+	at r.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:171:1076)
+	at il (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:12860)
+	at Bm.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:11002)
+	at E._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3644)
+	at E.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3962)
+	at ua.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:8627)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:9234)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2934)
+2026-12-01 09:58:17.219 [error] TypeError: Cannot read properties of undefined (reading 'subscriptions')
+	at Object.ue [as deactivate] (/root/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-linux-x64/dist/extension.js:2:1115566)
+	at PD._deactivate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:14944)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12471
+	at Array.map (<anonymous>)
+	at PD._deactivateAll (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12459)
+	at PD.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12810)
+	at r.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:171:1076)
+	at il (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:12860)
+	at Bm.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:11002)
+	at E._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3644)
+	at E.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3962)
+	at ua.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:8627)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:9234)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2934)
+2026-12-01 09:58:17.425 [error] Canceled: Canceled
+	at DC (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:155722)
+	at r._remoteCall (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:161806)
+	at Proxy.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:158559)
+	at _e.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:173:26641)
+	at _e.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:163:87517)
+	at DE (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:13:21586)
+	at Tl.dispose (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:13:21852)
+	at LC.dispose (/usr/share/code/resources/app/extensions/typescript-language-features/dist/extension.js:23:11363)
+	at go (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:9:17520)
+	at hA._fn (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:18852)
+	at hA.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:577)
+	at PD._deactivate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:15169)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12471
+	at Array.map (<anonymous>)
+	at PD._deactivateAll (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12459)
+	at PD.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12810)
+	at r.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:171:1076)
+	at il (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:12860)
+	at Bm.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:11002)
+	at E._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3644)
+	at E.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3962)
+	at ua.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:8627)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:9234)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2934)
+2026-12-01 09:58:17.846 [info] Extension host with pid 2406981 exiting with code 0

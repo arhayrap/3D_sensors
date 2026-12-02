@@ -1250,3 +1250,19 @@ Workspace folder /home/daq/3D_sensors/investigations
 21:22:27.431 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v321ac6401adb33f21dd5931f0e8e49caace5ea6a6.json
     > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
 21:22:29.452 [info] Restarted 35fbb9eb-124c-4b10-b7b1-1d1ab339aece
+09:58:16.105 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb' associated with '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb'
+09:58:16.237 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb' associated with '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb'
+09:58:17.829 [warn] Failed to delete connection file file:///run/user/0/jupyter/runtime/kernel-v33daa3d8350879c8fbd2191e6b22fbc246a77c9b2.json for pid 2412522 [Canceled (FileSystemError): Canceled
+	at Hr._handleError (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:165:22292)
+	at Object.stat (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:165:19210)
+	at async ou.delete (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:236:16320)
+	at async ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:308:469] {
+  code: 'Unknown'
+}
+09:58:17.843 [warn] Failed to delete connection file file:///run/user/0/jupyter/runtime/kernel-v321ac6401adb33f21dd5931f0e8e49caace5ea6a6.json for pid 2484902 [Canceled (FileSystemError): Canceled
+	at Hr._handleError (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:165:22292)
+	at Object.stat (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:165:19210)
+	at async ou.delete (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:236:16320)
+	at async ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:308:469] {
+  code: 'Unknown'
+}

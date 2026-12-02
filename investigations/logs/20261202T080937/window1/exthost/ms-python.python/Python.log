@@ -1,0 +1,89 @@
+2026-12-02 08:09:56.597 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-12-02 08:09:56.597 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-12-02 08:09:59.536 [info] [test-by-project] Activating project-based testing mode
+2026-12-02 08:09:59.536 [info] [test-by-project] Discovering projects for workspace: /home/daq/3D_sensors/investigations
+2026-12-02 08:09:59.539 [info] Native locator: Refresh started
+2026-12-02 08:09:59.539 [info] [test-by-project] Found 1 total Python projects from API
+2026-12-02 08:09:59.539 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-12-02 08:09:59.539 [info] [test-by-project] Creating adapter for: investigations at file:///home/daq/3D_sensors/investigations
+2026-12-02 08:09:59.570 [info] [test-by-project] Registered 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-02 08:09:59.592 [info] [test-by-project] Activated 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-02 08:09:59.593 [info] Native locator: Refresh started
+2026-12-02 08:09:59.593 [info] [test-by-project] Subscribed to Python project changes
+2026-12-02 08:09:59.595 [info] [test-by-project] Subscribed to Python environment changes
+2026-12-02 08:09:59.690 [info] > conda info --json
+2026-12-02 08:10:00.780 [info] Active interpreter [/home/daq/3D_sensors/investigations]:  /usr/bin/python3
+2026-12-02 08:10:00.871 [info] > pyenv which python
+2026-12-02 08:10:00.871 [info] cwd: .
+2026-12-02 08:10:01.099 [info] Active interpreter [global]:  /usr/bin/python3
+2026-12-02 08:10:02.526 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 08:10:02.526 [info] shell: bash
+2026-12-02 08:10:02.568 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 08:10:02.568 [info] shell: bash
+2026-12-02 08:10:05.005 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 08:10:05.005 [info] shell: bash
+2026-12-02 08:10:05.312 [info] Starting Pylance language server.
+2026-12-02 08:10:07.322 [info] Native locator: Refresh finished in 7786 ms
+2026-12-02 09:09:02.439 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-02 09:09:02.802 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 09:09:02.804 [info] shell: bash
+2026-12-02 09:09:02.837 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 09:09:02.838 [info] shell: bash
+2026-12-02 09:16:35.278 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-02 09:21:26.954 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 09:21:26.955 [info] shell: bash
+2026-12-02 09:31:40.789 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 09:31:40.789 [info] shell: bash
+2026-12-02 09:33:37.002 [info] > /usr/bin/python3 ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/normalizeSelection.py
+2026-12-02 09:33:38.078 [info] Send text to terminal: /usr/bin/python3
+2026-12-02 09:33:40.575 [info] Send text to terminal: [200~def find_files_old(path, sensor, tag, laser_tune, nevents):
+    # proc_F_AC_LGAD_40um_strip_NEv500_BV115000mV_Laser20pc_Temp16C_Zpos*_Xpos*00000.root
+    # all_files = glob.glob(f"{path}proc_F_{sensor}_NEv{nevents}_BV115000mV_Laser{laser_tune}pc_Temp16C_Zpos*_Xpos*00000.root")
+    # all_files = glob.glob(f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser{laser_tune}pc_Temp16C_Zpos42.4_Xpos*_Ypos104.200000.root")
+    # filename_pattern = f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser{laser_tune}pc_Temp16C_Zpos41.5_Xpos*00000.root"
+    filename_pattern = f"{path}proc_F_{sensor}_NEv{nevents}_BV115000mV_Laser{laser_tune}pc_Temp16C_Zpos41.5_Xpos*00000.root"
+    print(filename_pattern)
+    all_files = glob.glob(filename_pattern)
+    print(all_files)
+    files = []
+    Z_range = []
+    X_range = []
+    Y_range = []
+    laser_tune = []
+    map_plot_y = []
+    map_plot_x = []
+    map_plot_z = []
+    for file in all_files:
+        filename = file.split(path)[1]
+        if "Zpos" not in filename or "Ypos" not in filename or "Xpos" not in filename: 
+            continue
+        # if "Ypos" in filename:
+        #     continue
+        files.append(f"{path}{filename}")
+        print(filename)
+        x_pos = float(filename.split("Xpos")[1].split("_")[0])
+        # x_pos = float(filename.split("Xpos")[1].split("_")[0])
+        y_pos = float(filename.split("Ypos")[1].split("00000.root")[0])
+        # y_pos = float(filename.split("Ypos")[1].split("00000.root")[0])
+        z_pos = float(filename.split("Zpos")[1].split("_")[0])
+        lt = float(filename.split("mV_Laser")[1].split("pc_")[0])
+        X_range.append(float(x_pos))
+        Y_range.append(float(y_pos))
+        Z_range.append(float(z_pos))
+        laser_tune.append(float(lt))
+        map_plot_x.append(x_pos)
+        map_plot_y.append(y_pos)
+        map_plot_z.append(z_pos)
+    X_range = np.array(X_range)
+    Y_range = np.array(Y_range)
+    Z_range = np.array(Z_range)
+    laser_tune = np.array(laser_tune)
+    plt.scatter(map_plot_x, map_plot_y)
+    plt.show()
+    return files, X_range, Y_range, Z_range, laser_tune
+[201~
+2026-12-02 09:33:40.577 [info] Send text to terminal: 
+2026-12-02 10:09:16.464 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 10:09:16.464 [info] shell: bash
+2026-12-02 12:20:34.234 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-02 12:20:34.235 [info] shell: bash

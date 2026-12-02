@@ -1,0 +1,1303 @@
+Visual Studio Code (1.145.0, undefined, desktop)
+Jupyter Extension Version: 2025.9.1.
+Python Extension Version: 2026.10.0.
+Python Environment Extension Version: 1.44.0.
+Pylance Extension Version: 2026.4.1.
+Platform: linux (x64).
+Home = /root
+Temp Storage folder /home/daq/3D_sensors/investigations/User/globalStorage/ms-toolsai.jupyter/version-2025.9.1
+Workspace folder /home/daq/3D_sensors/investigations
+08:09:59.706 [warn] Disposing old controller startUsingLocalKernelSpec:'.<username>./python3.14./.python3.14#-m#<username>._jupy<username>.kernel.<username>kernel#-f#{connection_file}' for view = 'jupyter-notebook'
+08:09:59.706 [warn] Disposing old controller startUsingLocalKernelSpec:'.<username>./python3.14./.python3.14#-m#<username>._jupy<username>.kernel.<username>kernel#-f#{connection_file} (Interactive)' for view = 'interactive'
+08:10:00.623 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb' (disableUI=true)
+08:10:03.471 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+08:10:03.499 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+08:10:05.520 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v35a80f2372c284bba922198905f413e8967a12c88.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+08:10:10.354 [info] Kernel successfully started
+08:10:10.401 [info] Process Execution: /home/daq/my_venv/bin/python ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/pythonFiles/printJupyterDataDir.py
+08:11:39.681 [info] Interrupt kernel execution
+08:11:39.691 [info] Interrupt requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb
+08:11:39.693 [info] Interrupt kernel execution
+08:11:39.694 [info] Interrupting kernel: python3144jvsc74a57bd091a68fcde2d23bab329ef993d55130d0e12dab49717beab3f66c1e87a3c49194
+08:11:39.694 [info] Interrupting kernel via SIGINT
+08:11:49.837 [info] Interrupt requested & sent for /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb in notebookEditor.
+08:11:52.150 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb
+08:11:52.396 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+08:11:52.544 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3d94dcc1cc77b1cf830077663f1803249c9c3fc41.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+08:11:53.758 [info] Restarted 5ea64608-0574-4de5-af2c-d30b4e82a062
+08:25:35.903 [warn] Cell completed with errors [Iu [Error]: only integer scalar arrays can be converted to a scalar index
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'only integer scalar arrays can be converted to a scalar index',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[12]\x1B[39m\x1B[32m, line 16\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m         impact_parameter.append(\x1B[32m41.74\x1B[39m - x)\n' +
+      '\x1B[32m     13\x1B[39m     \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m     14\x1B[39m         impact_parameter.append(x - \x1B[32m41.74\x1B[39m)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m16\x1B[39m params = np.polyfit(impact_parameter[mask], fractions[mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     17\x1B[39m print(params)\n' +
+      '\x1B[32m     18\x1B[39m \n' +
+      '\x1B[32m     19\x1B[39m fit_fractions = [np.polyval(params, x) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m impact_parameter[mask]]\n',
+    '\x1B[31mTypeError\x1B[39m: only integer scalar arrays can be converted to a scalar index'
+  ]
+}
+08:26:34.277 [warn] Cell completed with errors [Iu [Error]: only integer scalar arrays can be converted to a scalar index
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'only integer scalar arrays can be converted to a scalar index',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[13]\x1B[39m\x1B[32m, line 16\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m         impact_parameter.append(\x1B[32m41.74\x1B[39m - x)\n' +
+      '\x1B[32m     13\x1B[39m     \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m     14\x1B[39m         impact_parameter.append(x - \x1B[32m41.74\x1B[39m)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m16\x1B[39m params = np.polyfit(impact_parameter[mask], fractions[mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     17\x1B[39m print(params)\n' +
+      '\x1B[32m     18\x1B[39m \n' +
+      '\x1B[32m     19\x1B[39m fit_fractions = [np.polyval(params, x) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m impact_parameter[mask]]\n',
+    '\x1B[31mTypeError\x1B[39m: only integer scalar arrays can be converted to a scalar index'
+  ]
+}
+08:27:41.041 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[16]\x1B[39m\x1B[32m, line 16\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m         impact_parameter.append(\x1B[32m41.74\x1B[39m - x)\n' +
+      '\x1B[32m     13\x1B[39m     \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m     14\x1B[39m         impact_parameter.append(x - \x1B[32m41.74\x1B[39m)\n' +
+      '\x1B[32m     15\x1B[39m impact_parameter = np.array(impact_parameter)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m16\x1B[39m params = np.polyfit(impact_parameter[mask], fractions[mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     17\x1B[39m print(params)\n' +
+      '\x1B[32m     18\x1B[39m \n' +
+      '\x1B[32m     19\x1B[39m fit_fractions = [np.polyval(params, x) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m impact_parameter[mask]]\n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25'
+  ]
+}
+08:28:16.454 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[17]\x1B[39m\x1B[32m, line 1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m1\x1B[39m X_positions = np.array(X_range[mask])\n' +
+      '\x1B[32m      2\x1B[39m impact_parameter = []\n' +
+      '\x1B[32m      3\x1B[39m indices = np.argsort(X_positions)\n' +
+      '\x1B[32m      4\x1B[39m fractions = np.array(fractions)\n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25'
+  ]
+}
+08:31:45.942 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[19]\x1B[39m\x1B[32m, line 1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m1\x1B[39m X_positions = np.array(X_range[mask])\n' +
+      '\x1B[32m      2\x1B[39m impact_parameter = []\n' +
+      '\x1B[32m      3\x1B[39m indices = np.argsort(X_positions)\n' +
+      '\x1B[32m      4\x1B[39m fractions = np.array(fractions)\n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 201 but size of corresponding boolean axis is 25'
+  ]
+}
+08:34:26.787 [warn] Cell completed with errors [Iu [Error]: x and y must have same first dimension, but have shapes (15,) and (201,)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'x and y must have same first dimension, but have shapes (15,) and (201,)',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[25]\x1B[39m\x1B[32m, line 26\x1B[39m\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m     23\x1B[39m \x1B[38;5;66;03m# plt.scatter(fractions, impact_parameter, marker = "o")\x1B[39;00m\n' +
+      '\x1B[32m     24\x1B[39m \x1B[38;5;66;03m# plt.plot(fit_fractions, impact_parameter, color = "red")\x1B[39;00m\n' +
+      '\x1B[32m     25\x1B[39m plt.plot(fractions[mask][position_mask], X_positions[indices][position_mask], marker = \x1B[33m"o"\x1B[39m)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m26\x1B[39m plt.plot(fit_fractions, X_range[sort], marker = \x1B[33m"o"\x1B[39m, color = \x1B[33m"red"\x1B[39m) \x1B[38;5;66;03m# , label = "Fit parameters: " + ", ".join(params))\x1B[39;00m\n' +
+      '\x1B[32m     27\x1B[39m plt.grid()\n' +
+      '\x1B[32m     28\x1B[39m plt.show()\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/pyplot.py:4043\x1B[39m, in \x1B[36mplot\x1B[39m\x1B[34m(scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   4035\x1B[39m \x1B[38;5;129m@_copy_docstring_and_deprecators\x1B[39m(Axes.plot)\n' +
+      '\x1B[32m   4036\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mplot\x1B[39m(\n' +
+      '\x1B[32m   4037\x1B[39m     *args: \x1B[38;5;28mfloat\x1B[39m | ArrayLike | \x1B[38;5;28mstr\x1B[39m,\n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m   4041\x1B[39m     **kwargs,\n' +
+      '\x1B[32m   4042\x1B[39m ) -> \x1B[38;5;28mlist\x1B[39m[Line2D]:\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m4043\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mgca\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mplot\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m   4044\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43margs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4045\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43mscalex\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mscalex\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4046\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43mscaley\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mscaley\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4047\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m{\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mdata\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m:\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mdata\x1B[39;49m\x1B[30;43m}\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mif\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43mdata\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mis\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mnot\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mNone\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43;01melse\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43m{\x1B[39;49m\x1B[30;43m}\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4048\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4049\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_axes.py:1792\x1B[39m, in \x1B[36mAxes.plot\x1B[39m\x1B[34m(self, scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   1549\x1B[39m \x1B[38;5;250m\x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1550\x1B[39m \x1B[33;03mPlot y versus x as lines and/or markers.\x1B[39;00m\n' +
+      '\x1B[32m   1551\x1B[39m \n' +
+      "\x1B[32m   (...)\x1B[39m\x1B[32m   1789\x1B[39m \x1B[33;03m(``'green'``) or hex strings (``'#008000'``).\x1B[39;00m\n" +
+      '\x1B[32m   1790\x1B[39m \x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1791\x1B[39m kwargs = cbook.normalize_kwargs(kwargs, mlines.Line2D)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1792\x1B[39m lines = [*\x1B[38;5;28mself\x1B[39m._get_lines(\x1B[38;5;28mself\x1B[39m, *args, data=data, **kwargs)]\n' +
+      '\x1B[32m   1793\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m line \x1B[38;5;129;01min\x1B[39;00m lines:\n' +
+      '\x1B[32m   1794\x1B[39m     \x1B[38;5;28mself\x1B[39m.add_line(line)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:331\x1B[39m, in \x1B[36m_process_plot_var_args.__call__\x1B[39m\x1B[34m(self, axes, data, return_kwargs, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m    329\x1B[39m     this += args[\x1B[32m0\x1B[39m],\n' +
+      '\x1B[32m    330\x1B[39m     args = args[\x1B[32m1\x1B[39m:]\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m331\x1B[39m \x1B[38;5;28;01myield from\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_plot_args\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m    332\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43maxes\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mthis\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m    333\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\n' +
+      '\x1B[32m    334\x1B[39m \x1B[30;43m\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:509\x1B[39m, in \x1B[36m_process_plot_var_args._plot_args\x1B[39m\x1B[34m(self, axes, tup, kwargs, return_kwargs, ambiguous_fmt_datakey)\x1B[39m\n' +
+      '\x1B[32m    506\x1B[39m     axes.yaxis.update_units(y)\n' +
+      '\x1B[32m    508\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.shape[\x1B[32m0\x1B[39m] != y.shape[\x1B[32m0\x1B[39m]:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m509\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y must have same first dimension, but \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    510\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mhave shapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    511\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.ndim > \x1B[32m2\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    512\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y can be no greater than 2D, but have \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    513\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mshapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mValueError\x1B[39m: x and y must have same first dimension, but have shapes (15,) and (201,)'
+  ]
+}
+08:35:46.326 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 201
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 201',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[26]\x1B[39m\x1B[32m, line 18\x1B[39m\n' +
+      '\x1B[32m     14\x1B[39m \x1B[38;5;66;03m#     else:\x1B[39;00m\n' +
+      '\x1B[32m     15\x1B[39m \x1B[38;5;66;03m#         impact_parameter.append(x - 41.74)\x1B[39;00m\n' +
+      '\x1B[32m     16\x1B[39m \n' +
+      '\x1B[32m     17\x1B[39m impact_parameter = np.array(impact_parameter)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m18\x1B[39m params = np.polyfit(impact_parameter[mask][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     19\x1B[39m print(params)\n' +
+      '\x1B[32m     20\x1B[39m \n' +
+      '\x1B[32m     21\x1B[39m fit_fractions = [np.polyval(params, x) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m impact_parameter[mask][position_mask]]\n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 201'
+  ]
+}
+08:36:28.124 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 201
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 201',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[27]\x1B[39m\x1B[32m, line 23\x1B[39m\n' +
+      '\x1B[32m     19\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     20\x1B[39m \n' +
+      '\x1B[32m     21\x1B[39m print(params)\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m23\x1B[39m fit_fractions = [np.polyval(params, x) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m impact_parameter[mask][position_mask]]\n' +
+      '\x1B[32m     24\x1B[39m \n' +
+      '\x1B[32m     25\x1B[39m \x1B[38;5;66;03m# plt.scatter(fractions, impact_parameter, marker = "o")\x1B[39;00m\n' +
+      '\x1B[32m     26\x1B[39m \x1B[38;5;66;03m# plt.plot(fit_fractions, impact_parameter, color = "red")\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 201'
+  ]
+}
+09:09:02.502 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb' (disableUI=true)
+09:09:03.077 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+09:09:03.102 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:09:03.154 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v364a77433f559a1c5801aa01964bfef618bceb570.json
+    > cwd: /home/daq/3D_sensors/investigations/DJ_LGAD_XScan
+09:09:07.929 [info] Kernel successfully started
+09:16:35.371 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb' (disableUI=true)
+09:16:35.527 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+09:16:35.960 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:16:36.398 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v337a5b6a872e4207ce6039bf3f2f0b6ef406f0205.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:16:43.236 [info] Kernel successfully started
+09:16:58.627 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[7]\x1B[39m\x1B[32m, line 15\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m         impact_parameter.append(\x1B[32m41.74\x1B[39m - x)\n' +
+      '\x1B[32m     12\x1B[39m     \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m     13\x1B[39m         impact_parameter.append(x - \x1B[32m41.74\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m15\x1B[39m params = np.polyfit(impact_parameter, fractions, \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     16\x1B[39m print(params)\n' +
+      '\x1B[32m     17\x1B[39m \n' +
+      '\x1B[32m     18\x1B[39m fit_fractions = [np.polyval(params, x) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m impact_parameter]\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+09:16:58.633 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:21:26.607 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:21:27.658 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:21:27.693 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3d98c36c1229a41073647f47397ffadc1f3f57307.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:21:29.464 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:21:37.833 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[7]\x1B[39m\x1B[32m, line 15\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m         impact_parameter.append(\x1B[32m41.74\x1B[39m - x)\n' +
+      '\x1B[32m     12\x1B[39m     \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m     13\x1B[39m         impact_parameter.append(x - \x1B[32m41.74\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m15\x1B[39m params = np.polyfit(impact_parameter, fractions, \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     16\x1B[39m print(params)\n' +
+      '\x1B[32m     17\x1B[39m \n' +
+      '\x1B[32m     18\x1B[39m fit_fractions = [np.polyval(params, x) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m impact_parameter]\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+09:21:37.838 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:23:12.688 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:23:12.819 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:23:13.140 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v38ad1744037ef4e64913063c3f9bb4f6b41fa9d11.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:23:14.932 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:23:24.896 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[7]\x1B[39m\x1B[32m, line 15\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m         impact_parameter.append(\x1B[32m41.74\x1B[39m - x)\n' +
+      '\x1B[32m     12\x1B[39m     \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m     13\x1B[39m         impact_parameter.append(x - \x1B[32m41.74\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m15\x1B[39m params = np.polyfit(impact_parameter, fractions, \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     16\x1B[39m print(params)\n' +
+      '\x1B[32m     17\x1B[39m \n' +
+      '\x1B[32m     18\x1B[39m fit_fractions = [np.polyval(params, x) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m impact_parameter]\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+09:23:24.920 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:24:11.733 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:24:11.943 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:24:12.453 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v38c026d5107ed69d69912071fddf44b7c667daac2.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:24:15.132 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:24:20.209 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.800000.<username>'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.800000.<username>'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:121\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    119\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    120\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("00000.<username>")[0])\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m121\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m_\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    122\x1B[39m \x1B[38;5;66;03m# y_pos = 100 # float(filename.split("Ypos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    123\x1B[39m y_pos = \x1B[38;5;28mfloat\x1B[39m(filename.split(\x1B[33m"\x1B[39m\x1B[33mYpos\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m1\x1B[39m].split(\x1B[33m"\x1B[39m\x1B[33m00000.<username>\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m0\x1B[39m])\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.800000.<username>'"
+  ]
+}
+09:24:20.214 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:24:43.042 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:24:43.158 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:24:43.813 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3bdfddabe2ccffef27a048a269c009eabb52bb370.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:24:45.506 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:24:55.192 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.72_Ypos104.476'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.72_Ypos104.476'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:120\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    116\x1B[39m \x1B[38;5;66;03m# if "Ypos" in filename:\x1B[39;00m\n' +
+      '\x1B[32m    117\x1B[39m \x1B[38;5;66;03m#     continue\x1B[39;00m\n' +
+      '\x1B[32m    119\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m120\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m00000.<username>\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    121\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    122\x1B[39m y_pos = \x1B[32m100\x1B[39m \x1B[38;5;66;03m# float(filename.split("Ypos")[1].split("_")[0])\x1B[39;00m\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.72_Ypos104.476'"
+  ]
+}
+09:24:55.194 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:25:17.305 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:25:17.472 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:25:17.806 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v37c49fcc63e621a86ba7622db560ca11d64420331.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:25:19.712 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:25:23.572 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.800000.<username>'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.800000.<username>'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:121\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    119\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    120\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("00000.<username>")[0])\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m121\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m_\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    122\x1B[39m y_pos = \x1B[32m100\x1B[39m \x1B[38;5;66;03m# float(filename.split("Ypos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    123\x1B[39m \x1B[38;5;66;03m# y_pos = float(filename.split("Ypos")[1].split("00000.<username>")[0])\x1B[39;00m\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.800000.<username>'"
+  ]
+}
+09:25:23.582 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:26:13.278 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:26:13.612 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:26:13.903 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3cb2cc7fc7d1877a86740fe9661c7042966d9b0e0.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:26:16.728 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:26:20.852 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.72_Ypos104.476'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.72_Ypos104.476'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:120\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    116\x1B[39m \x1B[38;5;66;03m# if "Ypos" in filename:\x1B[39;00m\n' +
+      '\x1B[32m    117\x1B[39m \x1B[38;5;66;03m#     continue\x1B[39;00m\n' +
+      '\x1B[32m    119\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m120\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m00000.<username>\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    121\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    122\x1B[39m y_pos = \x1B[32m100\x1B[39m \x1B[38;5;66;03m# float(filename.split("Ypos")[1].split("_")[0])\x1B[39;00m\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.72_Ypos104.476'"
+  ]
+}
+09:26:20.856 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:28:17.384 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:28:17.834 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:28:18.361 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v381da48fce4aad3e0a3952618f15ecf378da2d11a.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:28:21.994 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:28:26.841 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.800000.<username>'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.800000.<username>'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:120\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    116\x1B[39m \x1B[38;5;66;03m# if "Ypos" in filename:\x1B[39;00m\n' +
+      '\x1B[32m    117\x1B[39m \x1B[38;5;66;03m#     continue\x1B[39;00m\n' +
+      '\x1B[32m    119\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m120\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m_\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    121\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    122\x1B[39m y_pos = \x1B[38;5;28mfloat\x1B[39m(filename.split(\x1B[33m"\x1B[39m\x1B[33mYpos\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m1\x1B[39m].split(\x1B[33m"\x1B[39m\x1B[33m00000.<username>\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m0\x1B[39m])\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.800000.<username>'"
+  ]
+}
+09:28:26.860 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:29:39.089 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.800000.<username>'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.800000.<username>'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[4]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:120\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    116\x1B[39m \x1B[38;5;66;03m# if "Ypos" in filename:\x1B[39;00m\n' +
+      '\x1B[32m    117\x1B[39m \x1B[38;5;66;03m#     continue\x1B[39;00m\n' +
+      '\x1B[32m    119\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m120\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m_\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    121\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    122\x1B[39m y_pos = \x1B[38;5;28mfloat\x1B[39m(filename.split(\x1B[33m"\x1B[39m\x1B[33mYpos\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m1\x1B[39m].split(\x1B[33m"\x1B[39m\x1B[33m00000.<username>\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m0\x1B[39m])\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.800000.<username>'"
+  ]
+}
+09:29:39.096 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:31:37.103 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.800000.<username>'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.800000.<username>'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[6]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:120\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    116\x1B[39m \x1B[38;5;66;03m# if "Ypos" in filename:\x1B[39;00m\n' +
+      '\x1B[32m    117\x1B[39m \x1B[38;5;66;03m#     continue\x1B[39;00m\n' +
+      '\x1B[32m    119\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m120\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m_\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    121\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    122\x1B[39m y_pos = \x1B[38;5;28mfloat\x1B[39m(filename.split(\x1B[33m"\x1B[39m\x1B[33mYpos\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m1\x1B[39m].split(\x1B[33m"\x1B[39m\x1B[33m00000.<username>\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m0\x1B[39m])\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.800000.<username>'"
+  ]
+}
+09:31:37.123 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:31:40.653 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:31:40.898 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:31:40.932 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v359507d90c5a377a639f497e439fd52dbd536ef41.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:31:42.237 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:31:49.463 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.72_Ypos104.476'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.72_Ypos104.476'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:121\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    119\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    120\x1B[39m \x1B[38;5;28mprint\x1B[39m(filename)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m121\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m00000.<username>\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    122\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    123\x1B[39m y_pos = \x1B[38;5;28mfloat\x1B[39m(filename.split(\x1B[33m"\x1B[39m\x1B[33mYpos\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m1\x1B[39m].split(\x1B[33m"\x1B[39m\x1B[33m_\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m0\x1B[39m])\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.72_Ypos104.476'"
+  ]
+}
+09:31:49.468 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:33:46.119 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:33:46.295 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:33:47.189 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3469081e71035f04b238ef7ea55ac87a7580fd0a0.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:33:49.590 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:35:15.447 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[8]\x1B[39m\x1B[32m, line 19\x1B[39m\n' +
+      '\x1B[32m     15\x1B[39m \x1B[38;5;66;03m#         impact_parameter.append(x - 41.74)\x1B[39;00m\n' +
+      '\x1B[32m     16\x1B[39m \n' +
+      '\x1B[32m     17\x1B[39m impact_parameter = np.array(impact_parameter)\n' +
+      '\x1B[32m     18\x1B[39m \x1B[38;5;66;03m# params = np.polyfit(impact_parameter[mask][position_mask], fractions[mask][position_mask], 1)\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m19\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     20\x1B[39m \n' +
+      '\x1B[32m     21\x1B[39m print(params)\n' +
+      '\x1B[32m     22\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+09:35:15.449 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:37:28.669 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:37:28.821 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:37:29.023 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v36df38c7ea14916d5c836a1e8a9407936db7b813e.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:37:30.481 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:37:36.095 [warn] Cell completed with errors [Iu [Error]: could not convert string to float: '41.800000.<username>'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "could not convert string to float: '41.800000.<username>'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 13\x1B[39m\n' +
+      '\x1B[32m      9\x1B[39m \x1B[38;5;66;03m# tag = "AC_LGAD_40um_10db_attenuation_LaserPosXScan"\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m nevents = \x1B[33m"500"\x1B[39m\n' +
+      '\x1B[32m     11\x1B[39m lt = \x1B[33m"20"\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m13\x1B[39m files, X_range, Y_range, Z_range, laser_tune = find_files_old(path, sensor, tag, lt, nevents)\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# print(len(files), len(X_range), len(Y_range), len(Z_range), len(laser_tune))\x1B[39;00m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:125\x1B[39m, in \x1B[36mfind_files_old\x1B[39m\x1B[34m(path, sensor, tag, laser_tune, nevents)\x1B[39m\n' +
+      '\x1B[32m    123\x1B[39m files.append(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[38;5;132;01m{\x1B[39;00mpath\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;132;01m{\x1B[39;00mfilename\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    124\x1B[39m \x1B[38;5;28mprint\x1B[39m(filename)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m125\x1B[39m x_pos = \x1B[30;43mfloat\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mfilename\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mXpos\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43msplit\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m_\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    126\x1B[39m \x1B[38;5;66;03m# x_pos = float(filename.split("Xpos")[1].split("_")[0])\x1B[39;00m\n' +
+      '\x1B[32m    127\x1B[39m y_pos = \x1B[38;5;28mfloat\x1B[39m(filename.split(\x1B[33m"\x1B[39m\x1B[33mYpos\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m1\x1B[39m].split(\x1B[33m"\x1B[39m\x1B[33m00000.<username>\x1B[39m\x1B[33m"\x1B[39m)[\x1B[32m0\x1B[39m])\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '41.800000.<username>'"
+  ]
+}
+09:37:36.113 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:38:00.976 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+09:38:01.122 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:38:01.493 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3e906250465038cd4d4f4adf1b435ad57ff53009f.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:38:03.062 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+09:39:27.526 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[8]\x1B[39m\x1B[32m, line 19\x1B[39m\n' +
+      '\x1B[32m     15\x1B[39m \x1B[38;5;66;03m#         impact_parameter.append(x - 41.74)\x1B[39;00m\n' +
+      '\x1B[32m     16\x1B[39m \n' +
+      '\x1B[32m     17\x1B[39m impact_parameter = np.array(impact_parameter)\n' +
+      '\x1B[32m     18\x1B[39m \x1B[38;5;66;03m# params = np.polyfit(impact_parameter[mask][position_mask], fractions[mask][position_mask], 1)\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m19\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     20\x1B[39m \n' +
+      '\x1B[32m     21\x1B[39m print(params)\n' +
+      '\x1B[32m     22\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+09:39:27.528 [warn] Cancel all remaining cells due to cancellation or failure in execution
+10:09:16.346 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb
+10:09:16.676 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+10:09:16.719 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3ce3627445418dfd4fc6ddd841c3345ef16a0ad8c.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+10:09:18.015 [info] Restarted d79ef945-51a0-488f-98c5-4409921e3d10
+10:09:29.288 [warn] Cell completed with errors [Iu [Error]: cannot slice NumpyArray (of length 0) with (array(7)): too many indices for array: array is 1-dimensional, but 2 were indexed
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'cannot slice NumpyArray (of length 0) with (array(7)): too many indices for array: array is 1-dimensional, but 2 were indexed',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/contents/numpyarray.py:547\x1B[39m, in \x1B[36mNumpyArray._getitem_next\x1B[39m\x1B[34m(self, head, tail, advanced)\x1B[39m\n' +
+      '\x1B[32m    546\x1B[39m \x1B[38;5;28;01mtry\x1B[39;00m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m547\x1B[39m     out = \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_data\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43mwhere\x1B[39;49m\x1B[30;43m]\x1B[39;49m\n' +
+      '\x1B[32m    548\x1B[39m \x1B[38;5;28;01mexcept\x1B[39;00m \x1B[38;5;167;01mIndexError\x1B[39;00m \x1B[38;5;28;01mas\x1B[39;00m err:\n',
+    '\x1B[31mIndexError\x1B[39m: too many indices for array: array is 1-dimensional, but 2 were indexed',
+    '\nThe above exception was the direct cause of the following exception:\n',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[5]\x1B[39m\x1B[32m, line 55\x1B[39m\n' +
+      '\x1B[32m     51\x1B[39m                 l = f"pos_{np.round(z, \x1B[32m3\x1B[39m)}_{np.round(x, \x1B[32m3\x1B[39m)}_{np.round(y, \x1B[32m3\x1B[39m)}_{np.round(lt, \x1B[32m3\x1B[39m)}"\n' +
+      '\x1B[32m     52\x1B[39m                 \x1B[38;5;66;03m# if l not in timestamps.keys(): continue\x1B[39;00m\n' +
+      '\x1B[32m     53\x1B[39m                 print(l)\n' +
+      '\x1B[32m     54\x1B[39m                 print(timestamps.keys())\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m55\x1B[39m                 sel = (timestamps[l][:,\x1B[32m7\x1B[39m]>\x1B[32m0.0\x1B[39m)\n' +
+      '\x1B[32m     56\x1B[39m \n' +
+      '\x1B[32m     57\x1B[39m                 \x1B[38;5;28;01mif\x1B[39;00m (len(amp[l][:,\x1B[32m0\x1B[39m])!=\x1B[32m0\x1B[39m):\n' +
+      '\x1B[32m     58\x1B[39m                     sel = sel & (timestamps[l][:,\x1B[32m0\x1B[39m] > \x1B[32m0\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/highlevel.py:1169\x1B[39m, in \x1B[36mArray.__getitem__\x1B[39m\x1B[34m(self, where)\x1B[39m\n' +
+      '\x1B[32m    740\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34m__getitem__\x1B[39m(\x1B[38;5;28mself\x1B[39m, where):\n' +
+      '\x1B[32m    741\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    742\x1B[39m \x1B[33;03m    Args:\x1B[39;00m\n' +
+      '\x1B[32m    743\x1B[39m \x1B[33;03m        where (many types supported; see below): Index of positions to\x1B[39;00m\n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m   1167\x1B[39m \x1B[33;03m    have the same dimension as the array being indexed.\x1B[39;00m\n' +
+      '\x1B[32m   1168\x1B[39m \x1B[33;03m    """\x1B[39;00m\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1169\x1B[39m     \x1B[38;5;28;01mwith\x1B[39;00m ak._errors.SlicingErrorContext(\x1B[38;5;28mself\x1B[39m, where):\n' +
+      '\x1B[32m   1170\x1B[39m         \x1B[38;5;66;03m# Handle named axis\x1B[39;00m\n' +
+      '\x1B[32m   1171\x1B[39m         attrs = \x1B[38;5;28mself\x1B[39m._attrs\n' +
+      '\x1B[32m   1172\x1B[39m         stored_named_axis = \x1B[38;5;28;01mNone\x1B[39;00m \x1B[38;5;28;01mif\x1B[39;00m attrs \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m \x1B[38;5;28;01melse\x1B[39;00m attrs.get(NAMED_AXIS_KEY)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/_errors.py:60\x1B[39m, in \x1B[36mErrorContext.__exit__\x1B[39m\x1B[34m(self, exception_type, exception_value, traceback)\x1B[39m\n' +
+      '\x1B[32m     58\x1B[39m     \x1B[38;5;28mself\x1B[39m._slate.\x1B[34m__dict__\x1B[39m.clear()\n' +
+      '\x1B[32m     59\x1B[39m     \x1B[38;5;66;03m# Handle caught exception\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m60\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;28mself\x1B[39m.decorate_exception(exception_type, exception_value)\n' +
+      '\x1B[32m     61\x1B[39m \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m     62\x1B[39m     \x1B[38;5;66;03m# Step out of the way so that another ErrorContext can become primary.\x1B[39;00m\n' +
+      '\x1B[32m     63\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mself\x1B[39m.primary() \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28mself\x1B[39m:\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/highlevel.py:1182\x1B[39m, in \x1B[36mArray.__getitem__\x1B[39m\x1B[34m(self, where)\x1B[39m\n' +
+      '\x1B[32m   1178\x1B[39m     where = _normalize_named_slice(named_axis, where, ndim)\n' +
+      '\x1B[32m   1180\x1B[39m NamedAxis.mapping = named_axis\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1182\x1B[39m indexed_layout = prepare_layout(\x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_layout\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_getitem\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mwhere\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mNamedAxis\x1B[39;49m\x1B[30;43m)\x1B[39;49m)\n' +
+      '\x1B[32m   1184\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m NamedAxis.mapping:\n' +
+      '\x1B[32m   1185\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m ak.operations.ak_with_named_axis._impl(\n' +
+      '\x1B[32m   1186\x1B[39m         indexed_layout,\n' +
+      '\x1B[32m   1187\x1B[39m         named_axis=NamedAxis.mapping,\n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m   1190\x1B[39m         attrs=attrs,\n' +
+      '\x1B[32m   1191\x1B[39m     )\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/contents/content.py:653\x1B[39m, in \x1B[36mContent._getitem\x1B[39m\x1B[34m(self, where, named_axis)\x1B[39m\n' +
+      '\x1B[32m    644\x1B[39m named_axis.mapping = _named_axis\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28mnext\x1B[39m = ak.contents.RegularArray(\n' +
+      '\x1B[32m    647\x1B[39m     this,\n' +
+      '\x1B[32m    648\x1B[39m     this.length,\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[32m1\x1B[39m,\n' +
+      '\x1B[32m    650\x1B[39m     parameters=\x1B[38;5;28;01mNone\x1B[39;00m,\n' +
+      '\x1B[32m    651\x1B[39m )\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m653\x1B[39m out = \x1B[30;43mnext\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_getitem_next\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mnextwhere\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mnextwhere\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m:\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mNone\x1B[39;49;00m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    655\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m out.length \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m unknown_length \x1B[38;5;129;01mand\x1B[39;00m out.length == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m    656\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m out._getitem_nothing()\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/contents/regulararray.py:596\x1B[39m, in \x1B[36mRegularArray._getitem_next\x1B[39m\x1B[34m(self, head, tail, advanced)\x1B[39m\n' +
+      '\x1B[32m    590\x1B[39m nextcontent = \x1B[38;5;28mself\x1B[39m._content._carry(nextcarry, \x1B[38;5;28;01mTrue\x1B[39;00m)\n' +
+      '\x1B[32m    592\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m advanced \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m \x1B[38;5;129;01mor\x1B[39;00m (\n' +
+      '\x1B[32m    593\x1B[39m     advanced.length \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m unknown_length \x1B[38;5;129;01mand\x1B[39;00m advanced.length == \x1B[32m0\x1B[39m\n' +
+      '\x1B[32m    594\x1B[39m ):\n' +
+      '\x1B[32m    595\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m RegularArray(\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m596\x1B[39m         \x1B[30;43mnextcontent\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_getitem_next\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mnexthead\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mnexttail\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43madvanced\x1B[39;49m\x1B[30;43m)\x1B[39;49m,\n' +
+      '\x1B[32m    597\x1B[39m         nextsize,\n' +
+      '\x1B[32m    598\x1B[39m         \x1B[38;5;28mself\x1B[39m.length,\n' +
+      '\x1B[32m    599\x1B[39m         parameters=\x1B[38;5;28mself\x1B[39m._parameters,\n' +
+      '\x1B[32m    600\x1B[39m     )\n' +
+      '\x1B[32m    601\x1B[39m \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m    602\x1B[39m     nextadvanced = ak.index.Index64.empty(nextcarry.length, nplike)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/contents/numpyarray.py:549\x1B[39m, in \x1B[36mNumpyArray._getitem_next\x1B[39m\x1B[34m(self, head, tail, advanced)\x1B[39m\n' +
+      '\x1B[32m    547\x1B[39m     out = \x1B[38;5;28mself\x1B[39m._data[where]\n' +
+      '\x1B[32m    548\x1B[39m \x1B[38;5;28;01mexcept\x1B[39;00m \x1B[38;5;167;01mIndexError\x1B[39;00m \x1B[38;5;28;01mas\x1B[39;00m err:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m549\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m ak._errors.index_error(\x1B[38;5;28mself\x1B[39m, (head, *tail), \x1B[38;5;28mstr\x1B[39m(err)) \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34;01merr\x1B[39;00m\n' +
+      '\x1B[32m    551\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mhasattr\x1B[39m(out, \x1B[33m"\x1B[39m\x1B[33mshape\x1B[39m\x1B[33m"\x1B[39m) \x1B[38;5;129;01mand\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(out.shape) != \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m    552\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m NumpyArray(out, parameters=\x1B[38;5;28;01mNone\x1B[39;00m, backend=\x1B[38;5;28mself\x1B[39m._backend)\n',
+    '\x1B[31mIndexError\x1B[39m: cannot slice NumpyArray (of length 0) with (array(7)): too many indices for array: array is 1-dimensional, but 2 were indexed',
+    '\n' +
+      'This error occurred while attempting to slice\n' +
+      '\n' +
+      "    <Array [] type='0 * float32'>\n" +
+      '\n' +
+      'with\n' +
+      '\n' +
+      '    (:, 7)'
+  ]
+}
+10:09:29.295 [warn] Cancel all remaining cells due to cancellation or failure in execution
+10:28:27.058 [warn] Cell completed with errors [Iu [Error]: index 1 is out of bounds for axis 0 with size 1
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'index 1 is out of bounds for axis 0 with size 1',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[6]\x1B[39m\x1B[32m, line 24\x1B[39m\n' +
+      '\x1B[32m     20\x1B[39m     print(f)\n' +
+      '\x1B[32m     21\x1B[39m \n' +
+      '\x1B[32m     22\x1B[39m     \x1B[38;5;66;03m# if map_plot_z[f_i] > 50: continue\x1B[39;00m\n' +
+      '\x1B[32m     23\x1B[39m     pulse = up<username>.open(f)[\x1B[33m"pulse"\x1B[39m].arrays(fields)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m24\x1B[39m     l = f"pos_{np.round(Z_range[f_i], \x1B[32m3\x1B[39m)}_{np.round(X_range[f_i], \x1B[32m3\x1B[39m)}_{np.round(Y_range[f_i], \x1B[32m3\x1B[39m)}_{np.round(laser_tune[f_i], \x1B[32m3\x1B[39m)}"\n' +
+      '\x1B[32m     25\x1B[39m     \x1B[38;5;66;03m# l = f"pos_{Z_range[f_i]}_{X_range[f_i]}_{Y_range[f_i]}_{laser_tune[f_i]}"\x1B[39;00m\n' +
+      '\x1B[32m     26\x1B[39m     print(l)\n' +
+      '\x1B[32m     27\x1B[39m     \x1B[38;5;66;03m# channel[l] = pulse["channel"]\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: index 1 is out of bounds for axis 0 with size 1'
+  ]
+}
+10:28:35.555 [warn] Cell completed with errors [Iu [Error]: cannot slice NumpyArray (of length 3500) with (array(7)): too many indices for array: array is 1-dimensional, but 2 were indexed
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'cannot slice NumpyArray (of length 3500) with (array(7)): too many indices for array: array is 1-dimensional, but 2 were indexed',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/contents/numpyarray.py:547\x1B[39m, in \x1B[36mNumpyArray._getitem_next\x1B[39m\x1B[34m(self, head, tail, advanced)\x1B[39m\n' +
+      '\x1B[32m    546\x1B[39m \x1B[38;5;28;01mtry\x1B[39;00m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m547\x1B[39m     out = \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_data\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43mwhere\x1B[39;49m\x1B[30;43m]\x1B[39;49m\n' +
+      '\x1B[32m    548\x1B[39m \x1B[38;5;28;01mexcept\x1B[39;00m \x1B[38;5;167;01mIndexError\x1B[39;00m \x1B[38;5;28;01mas\x1B[39;00m err:\n',
+    '\x1B[31mIndexError\x1B[39m: too many indices for array: array is 1-dimensional, but 2 were indexed',
+    '\nThe above exception was the direct cause of the following exception:\n',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[11]\x1B[39m\x1B[32m, line 55\x1B[39m\n' +
+      '\x1B[32m     51\x1B[39m                 l = f"pos_{np.round(z, \x1B[32m3\x1B[39m)}_{np.round(x, \x1B[32m3\x1B[39m)}_{np.round(y, \x1B[32m3\x1B[39m)}_{np.round(lt, \x1B[32m3\x1B[39m)}"\n' +
+      '\x1B[32m     52\x1B[39m                 \x1B[38;5;66;03m# if l not in timestamps.keys(): continue\x1B[39;00m\n' +
+      '\x1B[32m     53\x1B[39m                 print(l)\n' +
+      '\x1B[32m     54\x1B[39m                 print(timestamps.keys())\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m55\x1B[39m                 sel = (timestamps[l][:,\x1B[32m7\x1B[39m]>\x1B[32m0.0\x1B[39m)\n' +
+      '\x1B[32m     56\x1B[39m \n' +
+      '\x1B[32m     57\x1B[39m                 \x1B[38;5;28;01mif\x1B[39;00m (len(amp[l][:,\x1B[32m0\x1B[39m])!=\x1B[32m0\x1B[39m):\n' +
+      '\x1B[32m     58\x1B[39m                     sel = sel & (timestamps[l][:,\x1B[32m0\x1B[39m] > \x1B[32m0\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/highlevel.py:1169\x1B[39m, in \x1B[36mArray.__getitem__\x1B[39m\x1B[34m(self, where)\x1B[39m\n' +
+      '\x1B[32m    740\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34m__getitem__\x1B[39m(\x1B[38;5;28mself\x1B[39m, where):\n' +
+      '\x1B[32m    741\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    742\x1B[39m \x1B[33;03m    Args:\x1B[39;00m\n' +
+      '\x1B[32m    743\x1B[39m \x1B[33;03m        where (many types supported; see below): Index of positions to\x1B[39;00m\n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m   1167\x1B[39m \x1B[33;03m    have the same dimension as the array being indexed.\x1B[39;00m\n' +
+      '\x1B[32m   1168\x1B[39m \x1B[33;03m    """\x1B[39;00m\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1169\x1B[39m     \x1B[38;5;28;01mwith\x1B[39;00m ak._errors.SlicingErrorContext(\x1B[38;5;28mself\x1B[39m, where):\n' +
+      '\x1B[32m   1170\x1B[39m         \x1B[38;5;66;03m# Handle named axis\x1B[39;00m\n' +
+      '\x1B[32m   1171\x1B[39m         attrs = \x1B[38;5;28mself\x1B[39m._attrs\n' +
+      '\x1B[32m   1172\x1B[39m         stored_named_axis = \x1B[38;5;28;01mNone\x1B[39;00m \x1B[38;5;28;01mif\x1B[39;00m attrs \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m \x1B[38;5;28;01melse\x1B[39;00m attrs.get(NAMED_AXIS_KEY)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/_errors.py:60\x1B[39m, in \x1B[36mErrorContext.__exit__\x1B[39m\x1B[34m(self, exception_type, exception_value, traceback)\x1B[39m\n' +
+      '\x1B[32m     58\x1B[39m     \x1B[38;5;28mself\x1B[39m._slate.\x1B[34m__dict__\x1B[39m.clear()\n' +
+      '\x1B[32m     59\x1B[39m     \x1B[38;5;66;03m# Handle caught exception\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m60\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;28mself\x1B[39m.decorate_exception(exception_type, exception_value)\n' +
+      '\x1B[32m     61\x1B[39m \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m     62\x1B[39m     \x1B[38;5;66;03m# Step out of the way so that another ErrorContext can become primary.\x1B[39;00m\n' +
+      '\x1B[32m     63\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mself\x1B[39m.primary() \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28mself\x1B[39m:\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/highlevel.py:1182\x1B[39m, in \x1B[36mArray.__getitem__\x1B[39m\x1B[34m(self, where)\x1B[39m\n' +
+      '\x1B[32m   1178\x1B[39m     where = _normalize_named_slice(named_axis, where, ndim)\n' +
+      '\x1B[32m   1180\x1B[39m NamedAxis.mapping = named_axis\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1182\x1B[39m indexed_layout = prepare_layout(\x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_layout\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_getitem\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mwhere\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mNamedAxis\x1B[39;49m\x1B[30;43m)\x1B[39;49m)\n' +
+      '\x1B[32m   1184\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m NamedAxis.mapping:\n' +
+      '\x1B[32m   1185\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m ak.operations.ak_with_named_axis._impl(\n' +
+      '\x1B[32m   1186\x1B[39m         indexed_layout,\n' +
+      '\x1B[32m   1187\x1B[39m         named_axis=NamedAxis.mapping,\n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m   1190\x1B[39m         attrs=attrs,\n' +
+      '\x1B[32m   1191\x1B[39m     )\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/contents/content.py:653\x1B[39m, in \x1B[36mContent._getitem\x1B[39m\x1B[34m(self, where, named_axis)\x1B[39m\n' +
+      '\x1B[32m    644\x1B[39m named_axis.mapping = _named_axis\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28mnext\x1B[39m = ak.contents.RegularArray(\n' +
+      '\x1B[32m    647\x1B[39m     this,\n' +
+      '\x1B[32m    648\x1B[39m     this.length,\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[32m1\x1B[39m,\n' +
+      '\x1B[32m    650\x1B[39m     parameters=\x1B[38;5;28;01mNone\x1B[39;00m,\n' +
+      '\x1B[32m    651\x1B[39m )\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m653\x1B[39m out = \x1B[30;43mnext\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_getitem_next\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mnextwhere\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mnextwhere\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m1\x1B[39;49m\x1B[30;43m:\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mNone\x1B[39;49;00m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    655\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m out.length \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m unknown_length \x1B[38;5;129;01mand\x1B[39;00m out.length == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m    656\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m out._getitem_nothing()\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/contents/regulararray.py:596\x1B[39m, in \x1B[36mRegularArray._getitem_next\x1B[39m\x1B[34m(self, head, tail, advanced)\x1B[39m\n' +
+      '\x1B[32m    590\x1B[39m nextcontent = \x1B[38;5;28mself\x1B[39m._content._carry(nextcarry, \x1B[38;5;28;01mTrue\x1B[39;00m)\n' +
+      '\x1B[32m    592\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m advanced \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m \x1B[38;5;129;01mor\x1B[39;00m (\n' +
+      '\x1B[32m    593\x1B[39m     advanced.length \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m unknown_length \x1B[38;5;129;01mand\x1B[39;00m advanced.length == \x1B[32m0\x1B[39m\n' +
+      '\x1B[32m    594\x1B[39m ):\n' +
+      '\x1B[32m    595\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m RegularArray(\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m596\x1B[39m         \x1B[30;43mnextcontent\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_getitem_next\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mnexthead\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mnexttail\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43madvanced\x1B[39;49m\x1B[30;43m)\x1B[39;49m,\n' +
+      '\x1B[32m    597\x1B[39m         nextsize,\n' +
+      '\x1B[32m    598\x1B[39m         \x1B[38;5;28mself\x1B[39m.length,\n' +
+      '\x1B[32m    599\x1B[39m         parameters=\x1B[38;5;28mself\x1B[39m._parameters,\n' +
+      '\x1B[32m    600\x1B[39m     )\n' +
+      '\x1B[32m    601\x1B[39m \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m    602\x1B[39m     nextadvanced = ak.index.Index64.empty(nextcarry.length, nplike)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/awkward/contents/numpyarray.py:549\x1B[39m, in \x1B[36mNumpyArray._getitem_next\x1B[39m\x1B[34m(self, head, tail, advanced)\x1B[39m\n' +
+      '\x1B[32m    547\x1B[39m     out = \x1B[38;5;28mself\x1B[39m._data[where]\n' +
+      '\x1B[32m    548\x1B[39m \x1B[38;5;28;01mexcept\x1B[39;00m \x1B[38;5;167;01mIndexError\x1B[39;00m \x1B[38;5;28;01mas\x1B[39;00m err:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m549\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m ak._errors.index_error(\x1B[38;5;28mself\x1B[39m, (head, *tail), \x1B[38;5;28mstr\x1B[39m(err)) \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34;01merr\x1B[39;00m\n' +
+      '\x1B[32m    551\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mhasattr\x1B[39m(out, \x1B[33m"\x1B[39m\x1B[33mshape\x1B[39m\x1B[33m"\x1B[39m) \x1B[38;5;129;01mand\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(out.shape) != \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m    552\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m NumpyArray(out, parameters=\x1B[38;5;28;01mNone\x1B[39;00m, backend=\x1B[38;5;28mself\x1B[39m._backend)\n',
+    '\x1B[31mIndexError\x1B[39m: cannot slice NumpyArray (of length 3500) with (array(7)): too many indices for array: array is 1-dimensional, but 2 were indexed',
+    '\n' +
+      'This error occurred while attempting to slice\n' +
+      '\n' +
+      "    <Array [41.3, 37.5, 34, 30.4, ..., 30.3, 0, 0, 14.2] type='3500 * float32'>\n" +
+      '\n' +
+      'with\n' +
+      '\n' +
+      '    (:, 7)'
+  ]
+}
+10:28:35.564 [warn] Cancel all remaining cells due to cancellation or failure in execution
+10:30:24.146 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[19]\x1B[39m\x1B[32m, line 19\x1B[39m\n' +
+      '\x1B[32m     15\x1B[39m \x1B[38;5;66;03m#         impact_parameter.append(x - 41.74)\x1B[39;00m\n' +
+      '\x1B[32m     16\x1B[39m \n' +
+      '\x1B[32m     17\x1B[39m impact_parameter = np.array(impact_parameter)\n' +
+      '\x1B[32m     18\x1B[39m \x1B[38;5;66;03m# params = np.polyfit(impact_parameter[mask][position_mask], fractions[mask][position_mask], 1)\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m19\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     20\x1B[39m \n' +
+      '\x1B[32m     21\x1B[39m print(params)\n' +
+      '\x1B[32m     22\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:30:24.149 [warn] Cancel all remaining cells due to cancellation or failure in execution
+12:17:35.047 [warn] Cell completed with errors [Iu [Error]: '-o-' is not a valid format string (two linestyle symbols)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "'-o-' is not a valid format string (two linestyle symbols)",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[45]\x1B[39m\x1B[32m, line 2\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m plt.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m2\x1B[39m plt.plot(X_positions[indices], mean_sigma_x, \x1B[33m"-o-"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      3\x1B[39m plt.ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m      4\x1B[39m plt.ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      5\x1B[39m plt.xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/pyplot.py:4043\x1B[39m, in \x1B[36mplot\x1B[39m\x1B[34m(scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   4035\x1B[39m \x1B[38;5;129m@_copy_docstring_and_deprecators\x1B[39m(Axes.plot)\n' +
+      '\x1B[32m   4036\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mplot\x1B[39m(\n' +
+      '\x1B[32m   4037\x1B[39m     *args: \x1B[38;5;28mfloat\x1B[39m | ArrayLike | \x1B[38;5;28mstr\x1B[39m,\n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m   4041\x1B[39m     **kwargs,\n' +
+      '\x1B[32m   4042\x1B[39m ) -> \x1B[38;5;28mlist\x1B[39m[Line2D]:\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m4043\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mgca\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mplot\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m   4044\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43margs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4045\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43mscalex\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mscalex\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4046\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43mscaley\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mscaley\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4047\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m{\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43mdata\x1B[39;49m\x1B[30;43m"\x1B[39;49m\x1B[30;43m:\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mdata\x1B[39;49m\x1B[30;43m}\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mif\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43mdata\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mis\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mnot\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mNone\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43;01melse\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43m{\x1B[39;49m\x1B[30;43m}\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4048\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m   4049\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_axes.py:1792\x1B[39m, in \x1B[36mAxes.plot\x1B[39m\x1B[34m(self, scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   1549\x1B[39m \x1B[38;5;250m\x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1550\x1B[39m \x1B[33;03mPlot y versus x as lines and/or markers.\x1B[39;00m\n' +
+      '\x1B[32m   1551\x1B[39m \n' +
+      "\x1B[32m   (...)\x1B[39m\x1B[32m   1789\x1B[39m \x1B[33;03m(``'green'``) or hex strings (``'#008000'``).\x1B[39;00m\n" +
+      '\x1B[32m   1790\x1B[39m \x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1791\x1B[39m kwargs = cbook.normalize_kwargs(kwargs, mlines.Line2D)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1792\x1B[39m lines = [*\x1B[38;5;28mself\x1B[39m._get_lines(\x1B[38;5;28mself\x1B[39m, *args, data=data, **kwargs)]\n' +
+      '\x1B[32m   1793\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m line \x1B[38;5;129;01min\x1B[39;00m lines:\n' +
+      '\x1B[32m   1794\x1B[39m     \x1B[38;5;28mself\x1B[39m.add_line(line)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:331\x1B[39m, in \x1B[36m_process_plot_var_args.__call__\x1B[39m\x1B[34m(self, axes, data, return_kwargs, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m    329\x1B[39m     this += args[\x1B[32m0\x1B[39m],\n' +
+      '\x1B[32m    330\x1B[39m     args = args[\x1B[32m1\x1B[39m:]\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m331\x1B[39m \x1B[38;5;28;01myield from\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_plot_args\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m    332\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43maxes\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mthis\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m    333\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\n' +
+      '\x1B[32m    334\x1B[39m \x1B[30;43m\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:459\x1B[39m, in \x1B[36m_process_plot_var_args._plot_args\x1B[39m\x1B[34m(self, axes, tup, kwargs, return_kwargs, ambiguous_fmt_datakey)\x1B[39m\n' +
+      '\x1B[32m    456\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(tup) > \x1B[32m1\x1B[39m \x1B[38;5;129;01mand\x1B[39;00m \x1B[38;5;28misinstance\x1B[39m(tup[-\x1B[32m1\x1B[39m], \x1B[38;5;28mstr\x1B[39m):\n' +
+      '\x1B[32m    457\x1B[39m     \x1B[38;5;66;03m# xy is tup with fmt stripped (could still be (y,) only)\x1B[39;00m\n' +
+      '\x1B[32m    458\x1B[39m     *xy, fmt = tup\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m459\x1B[39m     linestyle, marker, color = \x1B[30;43m_process_plot_format\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m    460\x1B[39m \x1B[30;43m        \x1B[39;49m\x1B[30;43mfmt\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    461\x1B[39m \x1B[38;5;28;01melif\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(tup) == \x1B[32m3\x1B[39m:\n' +
+      "\x1B[32m    462\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33m'\x1B[39m\x1B[33mthird arg must be a format string\x1B[39m\x1B[33m'\x1B[39m)\n",
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:168\x1B[39m, in \x1B[36m_process_plot_format\x1B[39m\x1B[34m(fmt, ambiguous_fmt_datakey)\x1B[39m\n' +
+      '\x1B[32m    166\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m fmt[i:i+\x1B[32m2\x1B[39m] \x1B[38;5;129;01min\x1B[39;00m mlines.lineStyles:  \x1B[38;5;66;03m# First, the two-char styles.\x1B[39;00m\n' +
+      '\x1B[32m    167\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m linestyle \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m168\x1B[39m         \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(errfmt.format(fmt, \x1B[33m"\x1B[39m\x1B[33mtwo linestyle symbols\x1B[39m\x1B[33m"\x1B[39m))\n' +
+      '\x1B[32m    169\x1B[39m     linestyle = fmt[i:i+\x1B[32m2\x1B[39m]\n' +
+      '\x1B[32m    170\x1B[39m     i += \x1B[32m2\x1B[39m\n',
+    "\x1B[31mValueError\x1B[39m: '-o-' is not a valid format string (two linestyle symbols)"
+  ]
+}
+12:20:34.020 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb
+12:20:34.593 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:20:34.621 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3445eb88c625f8a7655e6e4a0e637894c72eba0ea.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+12:20:37.051 [info] Restarted 5ea64608-0574-4de5-af2c-d30b4e82a062
+12:25:56.451 [info] Interrupt kernel execution
+12:25:56.452 [info] Interrupt requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb
+12:25:56.454 [info] Interrupt kernel execution
+12:25:56.454 [info] Interrupting kernel: python3144jvsc74a57bd091a68fcde2d23bab329ef993d55130d0e12dab49717beab3f66c1e87a3c49194
+12:25:56.454 [info] Interrupting kernel via SIGINT
+12:26:00.025 [warn] Cell completed with errors (cancelled)
+12:26:00.027 [warn] Cancel all remaining cells due to cancellation or failure in execution
+12:26:00.028 [info] Interrupt requested & sent for /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb in notebookEditor.
+12:26:06.690 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 157 but size of corresponding boolean axis is 201
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 157 but size of corresponding boolean axis is 201',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[8]\x1B[39m\x1B[32m, line 19\x1B[39m\n' +
+      '\x1B[32m     15\x1B[39m \x1B[38;5;66;03m#         impact_parameter.append(x - 41.74)\x1B[39;00m\n' +
+      '\x1B[32m     16\x1B[39m \n' +
+      '\x1B[32m     17\x1B[39m impact_parameter = np.array(impact_parameter)\n' +
+      '\x1B[32m     18\x1B[39m \x1B[38;5;66;03m# params = np.polyfit(impact_parameter[mask][position_mask], fractions[mask][position_mask], 1)\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m19\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     20\x1B[39m \n' +
+      '\x1B[32m     21\x1B[39m print(params)\n' +
+      '\x1B[32m     22\x1B[39m \n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 157 but size of corresponding boolean axis is 201'
+  ]
+}
+12:56:53.692 [warn] Cell completed with errors [Iu [Error]: polyfit() missing 2 required positional arguments: 'y' and 'deg'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: "polyfit() missing 2 required positional arguments: 'y' and 'deg'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[19]\x1B[39m\x1B[32m, line 20\x1B[39m\n' +
+      '\x1B[32m     16\x1B[39m \n' +
+      '\x1B[32m     17\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m i \x1B[38;5;28;01min\x1B[39;00m range(len(total_range)):\n' +
+      '\x1B[32m     18\x1B[39m     r = (total_range[i], total_range[i]+\x1B[32m0.2\x1B[39m)\n' +
+      '\x1B[32m     19\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m20\x1B[39m     p = np.polyfit(mean_amps_0[peak_range_sel])\n' +
+      '\x1B[32m     21\x1B[39m     fit_y = np.polyval(total_range[peak_range_sel], p)\n' +
+      '\x1B[32m     22\x1B[39m     ax.plot(total_range[peak_range_sel], fit_y, label = f"Channel {i+\x1B[32m1\x1B[39m} fit: {p}", marker = \x1B[33m"-"\x1B[39m)\n' +
+      '\x1B[32m     23\x1B[39m \n',
+    "\x1B[31mTypeError\x1B[39m: polyfit() missing 2 required positional arguments: 'y' and 'deg'"
+  ]
+}
+12:57:18.657 [warn] Cell completed with errors [Iu [Error]: x and y must have same first dimension, but have shapes (49,) and (3,)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'x and y must have same first dimension, but have shapes (49,) and (3,)',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[20]\x1B[39m\x1B[32m, line 22\x1B[39m\n' +
+      '\x1B[32m     18\x1B[39m     r = (total_range[i], total_range[i]+\x1B[32m0.2\x1B[39m)\n' +
+      '\x1B[32m     19\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m     20\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps_0[peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     21\x1B[39m     fit_y = np.polyval(total_range[peak_range_sel], p)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m22\x1B[39m     ax.plot(total_range[peak_range_sel], fit_y, label = f"Channel {i+\x1B[32m1\x1B[39m} fit: {p}", marker = \x1B[33m"-"\x1B[39m)\n' +
+      '\x1B[32m     23\x1B[39m \n' +
+      '\x1B[32m     24\x1B[39m \n' +
+      '\x1B[32m     25\x1B[39m ax.plot(total_range, mean_amps_0, mean_amps_0_err, label = \x1B[33m"Channel 1"\x1B[39m, marker= \x1B[33m"o"\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_axes.py:1792\x1B[39m, in \x1B[36mAxes.plot\x1B[39m\x1B[34m(self, scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   1549\x1B[39m \x1B[38;5;250m\x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1550\x1B[39m \x1B[33;03mPlot y versus x as lines and/or markers.\x1B[39;00m\n' +
+      '\x1B[32m   1551\x1B[39m \n' +
+      "\x1B[32m   (...)\x1B[39m\x1B[32m   1789\x1B[39m \x1B[33;03m(``'green'``) or hex strings (``'#008000'``).\x1B[39;00m\n" +
+      '\x1B[32m   1790\x1B[39m \x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1791\x1B[39m kwargs = cbook.normalize_kwargs(kwargs, mlines.Line2D)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1792\x1B[39m lines = [*\x1B[38;5;28mself\x1B[39m._get_lines(\x1B[38;5;28mself\x1B[39m, *args, data=data, **kwargs)]\n' +
+      '\x1B[32m   1793\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m line \x1B[38;5;129;01min\x1B[39;00m lines:\n' +
+      '\x1B[32m   1794\x1B[39m     \x1B[38;5;28mself\x1B[39m.add_line(line)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:331\x1B[39m, in \x1B[36m_process_plot_var_args.__call__\x1B[39m\x1B[34m(self, axes, data, return_kwargs, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m    329\x1B[39m     this += args[\x1B[32m0\x1B[39m],\n' +
+      '\x1B[32m    330\x1B[39m     args = args[\x1B[32m1\x1B[39m:]\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m331\x1B[39m \x1B[38;5;28;01myield from\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_plot_args\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m    332\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43maxes\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mthis\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m    333\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\n' +
+      '\x1B[32m    334\x1B[39m \x1B[30;43m\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:509\x1B[39m, in \x1B[36m_process_plot_var_args._plot_args\x1B[39m\x1B[34m(self, axes, tup, kwargs, return_kwargs, ambiguous_fmt_datakey)\x1B[39m\n' +
+      '\x1B[32m    506\x1B[39m     axes.yaxis.update_units(y)\n' +
+      '\x1B[32m    508\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.shape[\x1B[32m0\x1B[39m] != y.shape[\x1B[32m0\x1B[39m]:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m509\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y must have same first dimension, but \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    510\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mhave shapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    511\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.ndim > \x1B[32m2\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    512\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y can be no greater than 2D, but have \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    513\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mshapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mValueError\x1B[39m: x and y must have same first dimension, but have shapes (49,) and (3,)'
+  ]
+}
+12:58:31.037 [warn] Cell completed with errors [Iu [Error]: x and y must have same first dimension, but have shapes (49,) and (3,)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'x and y must have same first dimension, but have shapes (49,) and (3,)',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[21]\x1B[39m\x1B[32m, line 24\x1B[39m\n' +
+      '\x1B[32m     20\x1B[39m     r = (total_range[i], total_range[i]+\x1B[32m0.2\x1B[39m)\n' +
+      '\x1B[32m     21\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m     22\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     23\x1B[39m     fit_y = np.polyval(total_range[peak_range_sel], p)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m24\x1B[39m     ax.plot(total_range[peak_range_sel], fit_y, label = f"Channel {i+\x1B[32m1\x1B[39m} fit: {p}", marker = \x1B[33m"-"\x1B[39m)\n' +
+      '\x1B[32m     25\x1B[39m \n' +
+      '\x1B[32m     26\x1B[39m \n' +
+      '\x1B[32m     27\x1B[39m ax.plot(total_range, mean_amps_0, mean_amps_0_err, label = \x1B[33m"Channel 1"\x1B[39m, marker= \x1B[33m"o"\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_axes.py:1792\x1B[39m, in \x1B[36mAxes.plot\x1B[39m\x1B[34m(self, scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   1549\x1B[39m \x1B[38;5;250m\x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1550\x1B[39m \x1B[33;03mPlot y versus x as lines and/or markers.\x1B[39;00m\n' +
+      '\x1B[32m   1551\x1B[39m \n' +
+      "\x1B[32m   (...)\x1B[39m\x1B[32m   1789\x1B[39m \x1B[33;03m(``'green'``) or hex strings (``'#008000'``).\x1B[39;00m\n" +
+      '\x1B[32m   1790\x1B[39m \x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1791\x1B[39m kwargs = cbook.normalize_kwargs(kwargs, mlines.Line2D)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1792\x1B[39m lines = [*\x1B[38;5;28mself\x1B[39m._get_lines(\x1B[38;5;28mself\x1B[39m, *args, data=data, **kwargs)]\n' +
+      '\x1B[32m   1793\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m line \x1B[38;5;129;01min\x1B[39;00m lines:\n' +
+      '\x1B[32m   1794\x1B[39m     \x1B[38;5;28mself\x1B[39m.add_line(line)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:331\x1B[39m, in \x1B[36m_process_plot_var_args.__call__\x1B[39m\x1B[34m(self, axes, data, return_kwargs, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m    329\x1B[39m     this += args[\x1B[32m0\x1B[39m],\n' +
+      '\x1B[32m    330\x1B[39m     args = args[\x1B[32m1\x1B[39m:]\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m331\x1B[39m \x1B[38;5;28;01myield from\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_plot_args\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m    332\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43maxes\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mthis\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m    333\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\n' +
+      '\x1B[32m    334\x1B[39m \x1B[30;43m\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:509\x1B[39m, in \x1B[36m_process_plot_var_args._plot_args\x1B[39m\x1B[34m(self, axes, tup, kwargs, return_kwargs, ambiguous_fmt_datakey)\x1B[39m\n' +
+      '\x1B[32m    506\x1B[39m     axes.yaxis.update_units(y)\n' +
+      '\x1B[32m    508\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.shape[\x1B[32m0\x1B[39m] != y.shape[\x1B[32m0\x1B[39m]:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m509\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y must have same first dimension, but \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    510\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mhave shapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    511\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.ndim > \x1B[32m2\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    512\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y can be no greater than 2D, but have \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    513\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mshapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mValueError\x1B[39m: x and y must have same first dimension, but have shapes (49,) and (3,)'
+  ]
+}
+12:59:19.113 [warn] Cell completed with errors [Iu [Error]: x and y must have same first dimension, but have shapes (49,) and (3,)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'x and y must have same first dimension, but have shapes (49,) and (3,)',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[22]\x1B[39m\x1B[32m, line 26\x1B[39m\n' +
+      '\x1B[32m     22\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     23\x1B[39m     fit_y = np.polyval(total_range[peak_range_sel], p)\n' +
+      '\x1B[32m     24\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     25\x1B[39m     print(total_range[peak_range_sel])\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m26\x1B[39m     ax.plot(total_range[peak_range_sel], fit_y, label = f"Channel {i+\x1B[32m1\x1B[39m} fit: {p}", marker = \x1B[33m"-"\x1B[39m)\n' +
+      '\x1B[32m     27\x1B[39m \n' +
+      '\x1B[32m     28\x1B[39m \n' +
+      '\x1B[32m     29\x1B[39m ax.plot(total_range, mean_amps_0, mean_amps_0_err, label = \x1B[33m"Channel 1"\x1B[39m, marker= \x1B[33m"o"\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_axes.py:1792\x1B[39m, in \x1B[36mAxes.plot\x1B[39m\x1B[34m(self, scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   1549\x1B[39m \x1B[38;5;250m\x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1550\x1B[39m \x1B[33;03mPlot y versus x as lines and/or markers.\x1B[39;00m\n' +
+      '\x1B[32m   1551\x1B[39m \n' +
+      "\x1B[32m   (...)\x1B[39m\x1B[32m   1789\x1B[39m \x1B[33;03m(``'green'``) or hex strings (``'#008000'``).\x1B[39;00m\n" +
+      '\x1B[32m   1790\x1B[39m \x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1791\x1B[39m kwargs = cbook.normalize_kwargs(kwargs, mlines.Line2D)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1792\x1B[39m lines = [*\x1B[38;5;28mself\x1B[39m._get_lines(\x1B[38;5;28mself\x1B[39m, *args, data=data, **kwargs)]\n' +
+      '\x1B[32m   1793\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m line \x1B[38;5;129;01min\x1B[39;00m lines:\n' +
+      '\x1B[32m   1794\x1B[39m     \x1B[38;5;28mself\x1B[39m.add_line(line)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:331\x1B[39m, in \x1B[36m_process_plot_var_args.__call__\x1B[39m\x1B[34m(self, axes, data, return_kwargs, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m    329\x1B[39m     this += args[\x1B[32m0\x1B[39m],\n' +
+      '\x1B[32m    330\x1B[39m     args = args[\x1B[32m1\x1B[39m:]\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m331\x1B[39m \x1B[38;5;28;01myield from\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_plot_args\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m    332\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43maxes\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mthis\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m    333\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\n' +
+      '\x1B[32m    334\x1B[39m \x1B[30;43m\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:509\x1B[39m, in \x1B[36m_process_plot_var_args._plot_args\x1B[39m\x1B[34m(self, axes, tup, kwargs, return_kwargs, ambiguous_fmt_datakey)\x1B[39m\n' +
+      '\x1B[32m    506\x1B[39m     axes.yaxis.update_units(y)\n' +
+      '\x1B[32m    508\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.shape[\x1B[32m0\x1B[39m] != y.shape[\x1B[32m0\x1B[39m]:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m509\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y must have same first dimension, but \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    510\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mhave shapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    511\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.ndim > \x1B[32m2\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    512\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y can be no greater than 2D, but have \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    513\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mshapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mValueError\x1B[39m: x and y must have same first dimension, but have shapes (49,) and (3,)'
+  ]
+}
+13:01:01.484 [warn] Cell completed with errors [Iu [Error]: Unrecognized marker style '-'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: "Unrecognized marker style '-'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/markers.py:325\x1B[39m, in \x1B[36mMarkerStyle._set_marker\x1B[39m\x1B[34m(self, marker)\x1B[39m\n' +
+      '\x1B[32m    324\x1B[39m \x1B[38;5;28;01mtry\x1B[39;00m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m325\x1B[39m     \x1B[30;43mPath\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mmarker\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    326\x1B[39m     \x1B[38;5;28mself\x1B[39m._marker_function = \x1B[38;5;28mself\x1B[39m._set_vertices\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/path.py:128\x1B[39m, in \x1B[36mPath.__init__\x1B[39m\x1B[34m(self, vertices, codes, _interpolation_steps, closed, readonly)\x1B[39m\n' +
+      '\x1B[32m    100\x1B[39m \x1B[38;5;250m\x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    101\x1B[39m \x1B[33;03mCreate a new path with the given vertices and codes.\x1B[39;00m\n' +
+      '\x1B[32m    102\x1B[39m \n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m    126\x1B[39m \x1B[33;03m    and codes as read-only arrays.\x1B[39;00m\n' +
+      '\x1B[32m    127\x1B[39m \x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m128\x1B[39m vertices = \x1B[30;43m_to_unmasked_float_array\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mvertices\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    129\x1B[39m _api.check_shape((\x1B[38;5;28;01mNone\x1B[39;00m, \x1B[32m2\x1B[39m), vertices=vertices)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/cbook.py:1408\x1B[39m, in \x1B[36m_to_unmasked_float_array\x1B[39m\x1B[34m(x)\x1B[39m\n' +
+      '\x1B[32m   1407\x1B[39m \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1408\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mnp\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43masanyarray\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mx\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mfloat\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    "\x1B[31mValueError\x1B[39m: could not convert string to float: '-'",
+    '\nThe above exception was the direct cause of the following exception:\n',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[23]\x1B[39m\x1B[32m, line 26\x1B[39m\n' +
+      '\x1B[32m     22\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     23\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     24\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     25\x1B[39m     print(total_range[peak_range_sel])\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m26\x1B[39m     ax.plot(total_range[peak_range_sel], fit_y, label = f"Channel {i+\x1B[32m1\x1B[39m} fit: {p}", marker = \x1B[33m"-"\x1B[39m)\n' +
+      '\x1B[32m     27\x1B[39m \n' +
+      '\x1B[32m     28\x1B[39m \n' +
+      '\x1B[32m     29\x1B[39m ax.plot(total_range, mean_amps_0, mean_amps_0_err, label = \x1B[33m"Channel 1"\x1B[39m, marker= \x1B[33m"o"\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_axes.py:1792\x1B[39m, in \x1B[36mAxes.plot\x1B[39m\x1B[34m(self, scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   1549\x1B[39m \x1B[38;5;250m\x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1550\x1B[39m \x1B[33;03mPlot y versus x as lines and/or markers.\x1B[39;00m\n' +
+      '\x1B[32m   1551\x1B[39m \n' +
+      "\x1B[32m   (...)\x1B[39m\x1B[32m   1789\x1B[39m \x1B[33;03m(``'green'``) or hex strings (``'#008000'``).\x1B[39;00m\n" +
+      '\x1B[32m   1790\x1B[39m \x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1791\x1B[39m kwargs = cbook.normalize_kwargs(kwargs, mlines.Line2D)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1792\x1B[39m lines = [*\x1B[38;5;28mself\x1B[39m._get_lines(\x1B[38;5;28mself\x1B[39m, *args, data=data, **kwargs)]\n' +
+      '\x1B[32m   1793\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m line \x1B[38;5;129;01min\x1B[39;00m lines:\n' +
+      '\x1B[32m   1794\x1B[39m     \x1B[38;5;28mself\x1B[39m.add_line(line)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:331\x1B[39m, in \x1B[36m_process_plot_var_args.__call__\x1B[39m\x1B[34m(self, axes, data, return_kwargs, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m    329\x1B[39m     this += args[\x1B[32m0\x1B[39m],\n' +
+      '\x1B[32m    330\x1B[39m     args = args[\x1B[32m1\x1B[39m:]\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m331\x1B[39m \x1B[38;5;28;01myield from\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_plot_args\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m    332\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43maxes\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mthis\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m    333\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\n' +
+      '\x1B[32m    334\x1B[39m \x1B[30;43m\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:554\x1B[39m, in \x1B[36m_process_plot_var_args._plot_args\x1B[39m\x1B[34m(self, axes, tup, kwargs, return_kwargs, ambiguous_fmt_datakey)\x1B[39m\n' +
+      '\x1B[32m    552\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[38;5;28mlist\x1B[39m(result)\n' +
+      '\x1B[32m    553\x1B[39m \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m554\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43m[\x1B[39;49m\x1B[30;43ml\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m0\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43;01mfor\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43ml\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43;01min\x1B[39;49;00m\x1B[30;43m \x1B[39;49m\x1B[30;43mresult\x1B[39;49m\x1B[30;43m]\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:547\x1B[39m, in \x1B[36m<genexpr>\x1B[39m\x1B[34m(.0)\x1B[39m\n' +
+      '\x1B[32m    542\x1B[39m \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m    543\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\n' +
+      '\x1B[32m    544\x1B[39m         \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mlabel must be scalar or have the same length as the input \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    545\x1B[39m         \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mdata, but found \x1B[39m\x1B[38;5;132;01m{\x1B[39;00m\x1B[38;5;28mlen\x1B[39m(label)\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m for \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mn_datasets\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m datasets.\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m547\x1B[39m result = (\x1B[30;43mmake_artist\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43maxes\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mx\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m:\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mj\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43m%\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mncx\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43my\x1B[39;49m\x1B[30;43m[\x1B[39;49m\x1B[30;43m:\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mj\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43m%\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mncy\x1B[39;49m\x1B[30;43m]\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mkw\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      "\x1B[32m    548\x1B[39m \x1B[30;43m                      \x1B[39;49m\x1B[30;43m{\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43m'\x1B[39;49m\x1B[30;43mlabel\x1B[39;49m\x1B[30;43m'\x1B[39;49m\x1B[30;43m:\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mlabel\x1B[39;49m\x1B[30;43m}\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n" +
+      '\x1B[32m    549\x1B[39m           \x1B[38;5;28;01mfor\x1B[39;00m j, label \x1B[38;5;129;01min\x1B[39;00m \x1B[38;5;28menumerate\x1B[39m(labels))\n' +
+      '\x1B[32m    551\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m return_kwargs:\n' +
+      '\x1B[32m    552\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[38;5;28mlist\x1B[39m(result)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:353\x1B[39m, in \x1B[36m_process_plot_var_args._make_line\x1B[39m\x1B[34m(self, axes, x, y, kw, kwargs)\x1B[39m\n' +
+      "\x1B[32m    351\x1B[39m kw = {**kw, **kwargs}  \x1B[38;5;66;03m# Don't modify the original kw.\x1B[39;00m\n" +
+      '\x1B[32m    352\x1B[39m \x1B[38;5;28mself\x1B[39m._setdefaults(\x1B[38;5;28mself\x1B[39m._prop_cycle.getdefaults(kw), kw)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m353\x1B[39m seg = \x1B[30;43mmlines\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mLine2D\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mx\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43my\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mkw\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    354\x1B[39m \x1B[38;5;28;01mreturn\x1B[39;00m seg, kw\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/lines.py:404\x1B[39m, in \x1B[36mLine2D.__init__\x1B[39m\x1B[34m(self, xdata, ydata, linewidth, linestyle, color, gapcolor, marker, markersize, markeredgewidth, markeredgecolor, markerfacecolor, markerfacecoloralt, fillstyle, antialiased, dash_capstyle, solid_capstyle, dash_joinstyle, solid_joinstyle, pickradius, drawstyle, markevery, **kwargs)\x1B[39m\n' +
+      "\x1B[32m    402\x1B[39m     marker = \x1B[33m'\x1B[39m\x1B[33mnone\x1B[39m\x1B[33m'\x1B[39m  \x1B[38;5;66;03m# Default.\x1B[39;00m\n" +
+      '\x1B[32m    403\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28misinstance\x1B[39m(marker, MarkerStyle):\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m404\x1B[39m     \x1B[38;5;28mself\x1B[39m._marker = \x1B[30;43mMarkerStyle\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mmarker\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mfillstyle\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m    405\x1B[39m \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[32m    406\x1B[39m     \x1B[38;5;28mself\x1B[39m._marker = marker\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/markers.py:248\x1B[39m, in \x1B[36mMarkerStyle.__init__\x1B[39m\x1B[34m(self, marker, fillstyle, transform, capstyle, joinstyle)\x1B[39m\n' +
+      '\x1B[32m    246\x1B[39m \x1B[38;5;28mself\x1B[39m._user_joinstyle = JoinStyle(joinstyle) \x1B[38;5;28;01mif\x1B[39;00m joinstyle \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m \x1B[38;5;28;01melse\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m\n' +
+      '\x1B[32m    247\x1B[39m \x1B[38;5;28mself\x1B[39m._set_fillstyle(fillstyle)\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m248\x1B[39m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_set_marker\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mmarker\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/markers.py:328\x1B[39m, in \x1B[36mMarkerStyle._set_marker\x1B[39m\x1B[34m(self, marker)\x1B[39m\n' +
+      '\x1B[32m    326\x1B[39m         \x1B[38;5;28mself\x1B[39m._marker_function = \x1B[38;5;28mself\x1B[39m._set_vertices\n' +
+      '\x1B[32m    327\x1B[39m     \x1B[38;5;28;01mexcept\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m \x1B[38;5;28;01mas\x1B[39;00m err:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m328\x1B[39m         \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\n' +
+      "\x1B[32m    329\x1B[39m             \x1B[33mf\x1B[39m\x1B[33m'\x1B[39m\x1B[33mUnrecognized marker style \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mmarker\x1B[38;5;132;01m!r}\x1B[39;00m\x1B[33m'\x1B[39m) \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34;01merr\x1B[39;00m\n" +
+      '\x1B[32m    331\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28misinstance\x1B[39m(marker, MarkerStyle):\n' +
+      '\x1B[32m    332\x1B[39m     \x1B[38;5;28mself\x1B[39m._marker = marker\n',
+    "\x1B[31mValueError\x1B[39m: Unrecognized marker style '-'"
+  ]
+}
+13:01:15.779 [warn] Cell completed with errors [Iu [Error]: list index out of range
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'list index out of range',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[24]\x1B[39m\x1B[32m, line 22\x1B[39m\n' +
+      '\x1B[32m     18\x1B[39m \n' +
+      '\x1B[32m     19\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m i \x1B[38;5;28;01min\x1B[39;00m range(len(total_range)):\n' +
+      '\x1B[32m     20\x1B[39m     r = (total_range[i], total_range[i]+\x1B[32m0.2\x1B[39m)\n' +
+      '\x1B[32m     21\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m22\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     23\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     24\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     25\x1B[39m     print(total_range[peak_range_sel])\n',
+    '\x1B[31mIndexError\x1B[39m: list index out of range'
+  ]
+}
+13:02:55.268 [warn] Cell completed with errors [Iu [Error]: object of type 'int' has no len()
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: "object of type 'int' has no len()",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[25]\x1B[39m\x1B[32m, line 18\x1B[39m\n' +
+      '\x1B[32m     14\x1B[39m ax.errorbar(total_range, mean_amps_4, mean_amps_4_err, label = \x1B[33m"Channel 5"\x1B[39m, marker= \x1B[33m"o"\x1B[39m)\n' +
+      '\x1B[32m     15\x1B[39m ax.errorbar(total_range, mean_amps_5, mean_amps_5_err, label = \x1B[33m"Channel 6"\x1B[39m, marker= \x1B[33m"o"\x1B[39m)\n' +
+      '\x1B[32m     16\x1B[39m ax.errorbar(total_range, mean_amps_6, mean_amps_6_err, label = \x1B[33m"Channel 7"\x1B[39m, marker= \x1B[33m"o"\x1B[39m)\n' +
+      '\x1B[32m     17\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m18\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m i \x1B[38;5;28;01min\x1B[39;00m range(len(\x1B[32m7\x1B[39m)):\n' +
+      '\x1B[32m     19\x1B[39m     r = (total_range[i], total_range[i]+\x1B[32m0.2\x1B[39m)\n' +
+      '\x1B[32m     20\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m     21\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n',
+    "\x1B[31mTypeError\x1B[39m: object of type 'int' has no len()"
+  ]
+}
+13:09:13.805 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[32]\x1B[39m\x1B[32m, line 25\x1B[39m\n' +
+      '\x1B[32m     21\x1B[39m     assumed_mean = np.mean(mean_amps[i])\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m     23\x1B[39m     r = (assumed_mean+\x1B[32m0.1\x1B[39m*i, assumed_mean+\x1B[32m0.1\x1B[39m*(i+\x1B[32m1\x1B[39m))\n' +
+      '\x1B[32m     24\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m25\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     26\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     27\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     28\x1B[39m     print(total_range[peak_range_sel])\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+13:09:52.726 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[33]\x1B[39m\x1B[32m, line 25\x1B[39m\n' +
+      '\x1B[32m     21\x1B[39m     assumed_mean = np.mean(mean_amps[i])\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m     23\x1B[39m     r = (assumed_mean-\x1B[32m0.1\x1B[39m*(i+\x1B[32m1\x1B[39m), assumed_mean+\x1B[32m0.1\x1B[39m*(i+\x1B[32m1\x1B[39m))\n' +
+      '\x1B[32m     24\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m25\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     26\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     27\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     28\x1B[39m     print(total_range[peak_range_sel])\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}

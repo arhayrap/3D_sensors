@@ -1,4 +1,5 @@
 import matplotlib.pyplot as plt
+import matplotlib
 import numpy as np
 import pandas as pd
 from scipy.optimize import curve_fit
@@ -89,9 +90,14 @@ fields = [
     # 'linear_RE__200mV'
 ]
 
-def find_files_old(path, sensor, tag, nevents):
+def find_files_old(path, sensor, tag, laser_tune, nevents):
     # proc_F_AC_LGAD_40um_strip_NEv500_BV115000mV_Laser20pc_Temp16C_Zpos*_Xpos*00000.root
-    all_files = glob.glob(f"{path}proc_F_{sensor}_NEv{nevents}_BV115000mV_Laser20pc_Temp16C_Zpos41.5_Xpos*00000.root")
+    # all_files = glob.glob(f"{path}proc_F_{sensor}_NEv{nevents}_BV115000mV_Laser{laser_tune}pc_Temp16C_Zpos*_Xpos*00000.root")
+    # all_files = glob.glob(f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser{laser_tune}pc_Temp16C_Zpos42.4_Xpos*_Ypos104.200000.root")
+    # filename_pattern = f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser{laser_tune}pc_Temp16C_Zpos41.5_Xpos*00000.root"
+    filename_pattern = f"{path}proc_F_{sensor}_NEv{nevents}_BV115000mV_Laser{laser_tune}pc_Temp16C_Zpos41.5_Xpos*00000.root"
+    print(filename_pattern)
+    all_files = glob.glob(filename_pattern)
     print(all_files)
     files = []
     Z_range = []
@@ -108,12 +114,19 @@ def find_files_old(path, sensor, tag, nevents):
 
         if "Zpos" not in filename or "Xpos" not in filename: 
             continue
+        
+        # if "Ypos" not in filename:
+        #     continue
+
         if "Ypos" in filename:
             continue
 
         files.append(f"{path}{filename}")
+        print(filename)
         x_pos = float(filename.split("Xpos")[1].split("00000.root")[0])
-        y_pos = 100 # float(filename.split("Ypos")[1].split("_")[0])
+        # x_pos = float(filename.split("Xpos")[1].split("_")[0])
+        y_pos = 100 # float(filename.split("Ypos")[1].split("00000.root")[0])
+        # y_pos = float(filename.split("Ypos")[1].split("00000.root")[0])
         z_pos = float(filename.split("Zpos")[1].split("_")[0])
         lt = float(filename.split("mV_Laser")[1].split("pc_")[0])
         
@@ -133,7 +146,7 @@ def find_files_old(path, sensor, tag, nevents):
     plt.show()
     return files, X_range, Y_range, Z_range, laser_tune
 
-def find_files(path, sensor, tag, nevents):
+def find_files(path, sensor, tag, laser_tune, nevents):
     full_path = f"{path}proc_F_{sensor}_{tag}_NEv{nevents}_BV115000mV_Laser*pc_Temp16C_Zpos*_Xpos*_Ypos*00000.root"
     print(full_path)
     files = glob.glob(full_path)
@@ -287,13 +300,28 @@ def pos_frac_fit(pos, frac):
     plt.grid()
     plt.show()
 
+# def expected_resolution(amp, noise, dhdf, pitch = 100):
+#     leading_strips = np.sort(amp, axis=1)[:, -2::]
+#     # print(leading_strips)
+#     leading = np.max(leading_strips, axis = 1)
+#     subleading = np.min(leading_strips, axis = 1)
+
+#     print("----------> ", pitch, np.std(noise[np.argsort(amp)]), dhdf, np.sqrt(leading**2 + subleading**2), (leading + subleading)**2)
+
+#     expected_res = pitch * np.std(noise[np.argsort(amp)]) * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
+#     return expected_res
+
 def expected_resolution(amp, noise, dhdf, pitch = 100):
     leading_strips = np.sort(amp, axis=1)[:, -2::]
-    print(leading_strips)
     leading = np.max(leading_strips, axis = 1)
     subleading = np.min(leading_strips, axis = 1)
-
-    print("----------> ", pitch, np.max(noise[np.argsort(amp)]), dhdf, np.sqrt(leading**2 + subleading**2), (leading + subleading)**2)
-
-    expected_res = pitch * np.max(noise[np.argsort(amp)]) * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
+    print("----------> ", pitch, np.std(noise[np.argsort(amp)]), dhdf, np.sqrt(leading**2 + subleading**2), (leading + subleading)**2)
+    expected_res = pitch * np.std(noise[np.argsort(amp)]) * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
     return expected_res
+
+def draw_grid(ax, center, width, pitch = 100):
+    x0 = (center - width/2)
+    upper_prediction = 60 # pitch / np.sqrt(12)
+    rect = matplotlib.patches.Rectangle((x0, 0), width = width, height = upper_prediction, color = "gray", alpha = 0.3)
+    ax.add_patch(rect)
+    return ax

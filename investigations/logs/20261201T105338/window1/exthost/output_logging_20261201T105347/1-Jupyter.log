@@ -1,0 +1,48 @@
+Visual Studio Code (1.145.0, undefined, desktop)
+Jupyter Extension Version: 2025.9.1.
+Python Extension Version: 2026.10.0.
+Python Environment Extension Version: 1.44.0.
+Pylance Extension Version: 2026.4.1.
+Platform: linux (x64).
+Home = /root
+Temp Storage folder /home/daq/3D_sensors/investigations/User/globalStorage/ms-toolsai.jupyter/version-2025.9.1
+Workspace folder /home/daq/3D_sensors/investigations
+10:54:00.661 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb' (disableUI=true)
+10:54:02.053 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+10:54:02.077 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v32801e4616747f41ee521731909d3a8122f10cfc6.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+10:54:02.111 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+10:54:07.028 [info] Kernel successfully started
+10:54:07.151 [info] Process Execution: /home/daq/my_venv/bin/python ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/pythonFiles/printJupyterDataDir.py
+10:55:46.373 [warn] Cell completed with errors [Iu [Error]: name 'X_range' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'X_range' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 16\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \x1B[38;5;66;03m# X_range = np.unique(X_range) # [(X_range >= 40.8)]\x1B[39;00m\n' +
+      '\x1B[32m     13\x1B[39m \x1B[38;5;66;03m# Y_range = np.unique(Y_range) # [(X_range >= 40.8)]\x1B[39;00m\n' +
+      '\x1B[32m     14\x1B[39m \x1B[38;5;66;03m# Z_range = np.unique(Z_range) # [(X_range >= 40.8)]\x1B[39;00m\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m16\x1B[39m print(X_range)\n' +
+      '\x1B[32m     17\x1B[39m \n' +
+      '\x1B[32m     18\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m f_i, f \x1B[38;5;28;01min\x1B[39;00m enumerate(files):\n' +
+      '\x1B[32m     19\x1B[39m     \x1B[38;5;66;03m# if X_range[f_i] < 40.8: continue\x1B[39;00m\n',
+    "\x1B[31mNameError\x1B[39m: name 'X_range' is not defined"
+  ]
+}
+11:02:58.864 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb
+11:02:58.990 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+11:02:59.197 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3f18483fb6d9a5f542bdd610cd32c8d7b3a23b400.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+11:03:00.548 [info] Restarted a93350a6-9cea-4210-9014-986f1cc970bb
+11:19:43.568 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb' (disableUI=true)
+11:19:44.298 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+11:19:44.321 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+11:19:44.357 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v351dc7fba88ac9d4ae302bc02944aa75a131091c4.json
+    > cwd: /home/daq/3D_sensors/investigations/DJ_LGAD_XScan
+11:19:48.114 [info] Kernel successfully started
+07:59:25.257 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb' associated with '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb'
+07:59:27.163 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb' associated with '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb'

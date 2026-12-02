@@ -1,0 +1,21 @@
+2026-12-01 10:53:39.024 [info] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: /usr/share/code/resources/app/node-compile-cache/main, active: /usr/share/code/resources/app/node-compile-cache/main/v24.22.1-x64-60e4fe36)
+2026-12-01 10:53:39.052 [info] StorageMainService: creating application shared storage
+2026-12-01 10:53:39.454 [info] [shared storage] Creating shared storage database at '/root/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-12-01 10:53:39.454 [info] [shared storage] Initializing fallback application storage (path: /home/daq/3D_sensors/investigations/User/globalStorage/state.vscdb)
+2026-12-01 10:53:40.140 [info] [shared storage] Fallback application storage initialized with 99 items
+2026-12-01 10:53:41.317 [info] update#setState idle
+2026-12-01 10:53:41.409 [info] AgentHostProcessManager: agent host started
+2026-12-01 10:53:49.553 [error] [AgentHost:stderr] (node:2616688) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-12-01 10:54:11.323 [info] update#setState checking for updates
+2026-12-01 10:54:11.455 [info] update#setState available for download
+2026-12-02 07:57:40.890 [error] CodeWindow: detected unresponsive
+2026-12-02 07:57:59.868 [error] CodeWindow: recovered from unresponsive
+2026-12-02 07:58:00.429 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-02 07:59:20.712 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-02 07:59:33.025 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-02 07:59:33.442 [info] Extension host with pid 2616720 exited with code: 0, signal: unknown.
+2026-12-02 07:59:45.242 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-02 07:59:46.932 [error] Blocked vscode-file request vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.css
+2026-12-02 07:59:47.053 [error] Blocked vscode-file request vscode-file://vscode-app/usr/share/code/resources/app/out/vs/code/electron-browser/workbench/workbench.js

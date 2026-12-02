@@ -1,0 +1,316 @@
+Visual Studio Code (1.145.0, undefined, desktop)
+Jupyter Extension Version: 2025.9.1.
+Python Extension Version: 2026.10.0.
+Python Environment Extension Version: 1.44.0.
+Pylance Extension Version: 2026.4.1.
+Platform: linux (x64).
+Home = /root
+Temp Storage folder /home/daq/3D_sensors/investigations/User/globalStorage/ms-toolsai.jupyter/version-2025.9.1
+Workspace folder /home/daq/3D_sensors/investigations
+13:12:52.476 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb' (disableUI=true)
+13:12:55.269 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+13:12:55.296 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+13:12:59.003 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3dd3d820c1bfcaa3c3e72a113d774ad8a339c9f72.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+13:13:01.099 [info] Kernel successfully started
+13:13:01.156 [info] Process Execution: /home/daq/my_venv/bin/python ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/pythonFiles/printJupyterDataDir.py
+13:13:09.166 [warn] Cell completed with errors [Iu [Error]: expected an indented block after function definition on line 313 (utils.py, line 314)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndentationError',
+  evalue: 'expected an indented block after function definition on line 313 (utils.py, line 314)',
+  traceback: [
+    'Traceback \x1B[36m(most recent call last)\x1B[39m:\n',
+    '  File \x1B[92m/home/daq/my_venv/lib/python3.14/site-packages/IPython/core/interactiveshell.py:3823\x1B[39m in \x1B[95mrun_code\x1B[39m\n' +
+      '    exec(code_obj, self.user_global_ns, self.user_ns)\n',
+    '\x1B[36m  \x1B[39m\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[1]\x1B[39m\x1B[32m, line 11\x1B[39m\n' +
+      '\x1B[31m    \x1B[39m\x1B[31mfrom Analysis_package_draft.utils import *\x1B[39m\n',
+    '  \x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:314\x1B[39m\n' +
+      '\x1B[31m    \x1B[39m\n' +
+      '    ^\n' +
+      '\x1B[31mIndentationError\x1B[39m\x1B[31m:\x1B[39m expected an indented block after function definition on line 313\n'
+  ]
+}
+13:13:09.184 [warn] Cancel all remaining cells due to cancellation or failure in execution
+13:34:41.084 [warn] Cell completed with errors [Iu [Error]: name 'X_positions' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'X_positions' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[2]\x1B[39m\x1B[32m, line 1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m1\x1B[39m plt.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      2\x1B[39m plt.plot(X_positions[indices], mean_sigma_x, \x1B[33m"o"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      3\x1B[39m plt.ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m      4\x1B[39m plt.ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n',
+    "\x1B[31mNameError\x1B[39m: name 'X_positions' is not defined"
+  ]
+}
+13:34:46.352 [warn] Cell completed with errors [Iu [Error]: name 'params' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'params' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[3]\x1B[39m\x1B[32m, line 1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m1\x1B[39m dhdf = np.abs(params[\x1B[32m0\x1B[39m])\n' +
+      '\x1B[32m      2\x1B[39m mean_sigma_x = []\n' +
+      '\x1B[32m      3\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m key_i, key \x1B[38;5;28;01min\x1B[39;00m enumerate(sigma_x):\n' +
+      '\x1B[32m      4\x1B[39m     print(np.mean(sigma_x[key_i]))\n',
+    "\x1B[31mNameError\x1B[39m: name 'params' is not defined"
+  ]
+}
+13:34:50.110 [warn] Cell completed with errors [Iu [Error]: expected an indented block after function definition on line 313 (utils.py, line 314)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndentationError',
+  evalue: 'expected an indented block after function definition on line 313 (utils.py, line 314)',
+  traceback: [
+    'Traceback \x1B[36m(most recent call last)\x1B[39m:\n',
+    '  File \x1B[92m/home/daq/my_venv/lib/python3.14/site-packages/IPython/core/interactiveshell.py:3823\x1B[39m in \x1B[95mrun_code\x1B[39m\n' +
+      '    exec(code_obj, self.user_global_ns, self.user_ns)\n',
+    '\x1B[36m  \x1B[39m\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[4]\x1B[39m\x1B[32m, line 11\x1B[39m\n' +
+      '\x1B[31m    \x1B[39m\x1B[31mfrom Analysis_package_draft.utils import *\x1B[39m\n',
+    '  \x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:314\x1B[39m\n' +
+      '\x1B[31m    \x1B[39m\n' +
+      '    ^\n' +
+      '\x1B[31mIndentationError\x1B[39m\x1B[31m:\x1B[39m expected an indented block after function definition on line 313\n'
+  ]
+}
+13:34:50.114 [warn] Cancel all remaining cells due to cancellation or failure in execution
+13:41:14.114 [warn] Cell completed with errors [Iu [Error]: name 'plot_size' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'plot_size' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[5]\x1B[39m\x1B[32m, line 3\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m cols = \x1B[32m1\x1B[39m\n' +
+      '\x1B[32m      2\x1B[39m rows = \x1B[32m1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m3\x1B[39m fig, ax = plt.subplots(rows, cols, figsize = (plot_size*cols, plot_size*rows))\n' +
+      '\x1B[32m      4\x1B[39m \n' +
+      '\x1B[32m      5\x1B[39m total_range = np.unique(X_range)[sorting]\n' +
+      '\x1B[32m      6\x1B[39m \n',
+    "\x1B[31mNameError\x1B[39m: name 'plot_size' is not defined"
+  ]
+}
+13:41:36.142 [warn] Cell completed with errors [Iu [Error]: expected an indented block after function definition on line 313 (utils.py, line 314)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndentationError',
+  evalue: 'expected an indented block after function definition on line 313 (utils.py, line 314)',
+  traceback: [
+    'Traceback \x1B[36m(most recent call last)\x1B[39m:\n',
+    '  File \x1B[92m/home/daq/my_venv/lib/python3.14/site-packages/IPython/core/interactiveshell.py:3823\x1B[39m in \x1B[95mrun_code\x1B[39m\n' +
+      '    exec(code_obj, self.user_global_ns, self.user_ns)\n',
+    '\x1B[36m  \x1B[39m\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[6]\x1B[39m\x1B[32m, line 11\x1B[39m\n' +
+      '\x1B[31m    \x1B[39m\x1B[31mfrom Analysis_package_draft.utils import *\x1B[39m\n',
+    '  \x1B[36mFile \x1B[39m\x1B[32m/home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py:314\x1B[39m\n' +
+      '\x1B[31m    \x1B[39m\n' +
+      '    ^\n' +
+      '\x1B[31mIndentationError\x1B[39m\x1B[31m:\x1B[39m expected an indented block after function definition on line 313\n'
+  ]
+}
+13:42:32.357 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[12]\x1B[39m\x1B[32m, line 25\x1B[39m\n' +
+      '\x1B[32m     21\x1B[39m     assumed_mean = np.mean(mean_amps[i])\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m     23\x1B[39m     r = (assumed_mean-\x1B[32m0.1\x1B[39m, assumed_mean+\x1B[32m0.1\x1B[39m)\n' +
+      '\x1B[32m     24\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m25\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     26\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     27\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     28\x1B[39m     print(total_range[peak_range_sel])\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+13:42:32.362 [warn] Cancel all remaining cells due to cancellation or failure in execution
+13:45:16.014 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[13]\x1B[39m\x1B[32m, line 26\x1B[39m\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m     23\x1B[39m     r = (assumed_mean-\x1B[32m0.1\x1B[39m, assumed_mean+\x1B[32m0.1\x1B[39m)\n' +
+      '\x1B[32m     24\x1B[39m     print(r)\n' +
+      '\x1B[32m     25\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m26\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     27\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     28\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     29\x1B[39m     print(total_range[peak_range_sel])\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+13:45:34.906 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[14]\x1B[39m\x1B[32m, line 26\x1B[39m\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m     23\x1B[39m     r = (assumed_mean-\x1B[32m0.1\x1B[39m, assumed_mean+\x1B[32m0.1\x1B[39m)\n' +
+      '\x1B[32m     24\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m     25\x1B[39m     print(r, peak_range_sel)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m26\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     27\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     28\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     29\x1B[39m     print(total_range[peak_range_sel])\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+13:46:03.773 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[15]\x1B[39m\x1B[32m, line 26\x1B[39m\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m     23\x1B[39m     r = (assumed_mean-\x1B[32m0.1\x1B[39m*assumed_mean, assumed_mean+\x1B[32m0.1\x1B[39m*assumed_mean)\n' +
+      '\x1B[32m     24\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m     25\x1B[39m     print(r, peak_range_sel)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m26\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     27\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     28\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     29\x1B[39m     print(total_range[peak_range_sel])\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+13:47:37.116 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[16]\x1B[39m\x1B[32m, line 26\x1B[39m\n' +
+      '\x1B[32m     22\x1B[39m \n' +
+      '\x1B[32m     23\x1B[39m     r = (assumed_mean-\x1B[32m0.2\x1B[39m*assumed_mean, assumed_mean+\x1B[32m0.2\x1B[39m*assumed_mean)\n' +
+      '\x1B[32m     24\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m     25\x1B[39m     print(r, peak_range_sel)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m26\x1B[39m     p = np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], \x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     27\x1B[39m     fit_y = np.polyval(p, total_range[peak_range_sel])\n' +
+      '\x1B[32m     28\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     29\x1B[39m     print(total_range[peak_range_sel])\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+13:54:45.753 [warn] Cell completed with errors [Iu [Error]: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[20]\x1B[39m\x1B[32m, line 20\x1B[39m\n' +
+      '\x1B[32m     16\x1B[39m \x1B[38;5;66;03m# ax.errorbar(total_range, mean_amps_5, mean_amps_5_err, label = "Channel 6", marker= "o")\x1B[39;00m\n' +
+      '\x1B[32m     17\x1B[39m \x1B[38;5;66;03m# ax.errorbar(total_range, mean_amps_6, mean_amps_6_err, label = "Channel 7", marker= "o")\x1B[39;00m\n' +
+      '\x1B[32m     18\x1B[39m \n' +
+      '\x1B[32m     19\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m i \x1B[38;5;28;01min\x1B[39;00m [\x1B[32m3\x1B[39m]:\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m20\x1B[39m     assumed_mean = total_range[np.argmax(mean_amps[i])+\x1B[32m0.05\x1B[39m]\n' +
+      '\x1B[32m     21\x1B[39m     pc = \x1B[32m0.1\x1B[39m\n' +
+      '\x1B[32m     22\x1B[39m     r = (assumed_mean-pc, assumed_mean+pc)\n' +
+      '\x1B[32m     23\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n',
+    '\x1B[31mIndexError\x1B[39m: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices'
+  ]
+}
+14:01:48.283 [info] Too many pending requests 1 for kernel b3f0992a-fe05-47af-babe-a408e79e8458, waiting for it to be ready.
+14:03:32.124 [warn] Cell completed with errors [Iu [Error]: name 'poly' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'poly' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[28]\x1B[39m\x1B[32m, line 31\x1B[39m\n' +
+      '\x1B[32m     27\x1B[39m     r = (\x1B[32m40.2\x1B[39m, \x1B[32m40.4\x1B[39m) \x1B[38;5;66;03m# (assumed_mean-2*pc, assumed_mean+pc)\x1B[39;00m\n' +
+      '\x1B[32m     28\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m     29\x1B[39m     print(r, peak_range_sel)\n' +
+      '\x1B[32m     30\x1B[39m     p = curve_fit(poly2, total_range[peak_range_sel], mean_amps[i][peak_range_sel]) \x1B[38;5;66;03m# np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], 2)\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m31\x1B[39m     fit_y = np.array([poly(x, p[\x1B[32m0\x1B[39m], p[\x1B[32m1\x1B[39m], p[\x1B[32m2\x1B[39m]) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m total_range[peak_range_sel]]) \x1B[38;5;66;03m# np.polyval(p, total_range[peak_range_sel])\x1B[39;00m\n' +
+      '\x1B[32m     32\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     33\x1B[39m     print(total_range[peak_range_sel])\n' +
+      '\x1B[32m     34\x1B[39m     ax.errorbar(total_range, mean_amps[i], mean_amps_err[i], label = f"Channel {i+\x1B[32m1\x1B[39m}", marker= \x1B[33m"o"\x1B[39m)\n',
+    "\x1B[31mNameError\x1B[39m: name 'poly' is not defined"
+  ]
+}
+14:03:40.998 [warn] Cell completed with errors [Iu [Error]: tuple index out of range
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'tuple index out of range',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[29]\x1B[39m\x1B[32m, line 31\x1B[39m\n' +
+      '\x1B[32m     27\x1B[39m     r = (\x1B[32m40.2\x1B[39m, \x1B[32m40.4\x1B[39m) \x1B[38;5;66;03m# (assumed_mean-2*pc, assumed_mean+pc)\x1B[39;00m\n' +
+      '\x1B[32m     28\x1B[39m     peak_range_sel = ((total_range > r[\x1B[32m0\x1B[39m]) & (total_range < r[\x1B[32m1\x1B[39m]))\n' +
+      '\x1B[32m     29\x1B[39m     print(r, peak_range_sel)\n' +
+      '\x1B[32m     30\x1B[39m     p = curve_fit(poly2, total_range[peak_range_sel], mean_amps[i][peak_range_sel]) \x1B[38;5;66;03m# np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], 2)\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m31\x1B[39m     fit_y = np.array([poly2(x, p[\x1B[32m0\x1B[39m], p[\x1B[32m1\x1B[39m], p[\x1B[32m2\x1B[39m]) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m total_range[peak_range_sel]]) \x1B[38;5;66;03m# np.polyval(p, total_range[peak_range_sel])\x1B[39;00m\n' +
+      '\x1B[32m     32\x1B[39m     print(fit_y)\n' +
+      '\x1B[32m     33\x1B[39m     print(total_range[peak_range_sel])\n' +
+      '\x1B[32m     34\x1B[39m     ax.errorbar(total_range, mean_amps[i], mean_amps_err[i], label = f"Channel {i+\x1B[32m1\x1B[39m}", marker= \x1B[33m"o"\x1B[39m)\n',
+    '\x1B[31mIndexError\x1B[39m: tuple index out of range'
+  ]
+}
+14:19:12.645 [warn] Cell completed with errors [Iu [Error]: can't multiply sequence by non-int of type 'float'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: "can't multiply sequence by non-int of type 'float'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[48]\x1B[39m\x1B[32m, line 16\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m     [\x1B[32m0.000\x1B[39m, \x1B[32m0.447\x1B[39m, \x1B[32m0.698\x1B[39m],  \x1B[38;5;66;03m# Blue\x1B[39;00m\n' +
+      '\x1B[32m     13\x1B[39m     [\x1B[32m0.835\x1B[39m, \x1B[32m0.369\x1B[39m, \x1B[32m0.000\x1B[39m],  \x1B[38;5;66;03m# Vermilion (Red-Orange)\x1B[39;00m\n' +
+      '\x1B[32m     14\x1B[39m     [\x1B[32m0.800\x1B[39m, \x1B[32m0.475\x1B[39m, \x1B[32m0.655\x1B[39m],  \x1B[38;5;66;03m# Reddish Purple\x1B[39;00m\n' +
+      '\x1B[32m     15\x1B[39m ]\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m16\x1B[39m colors = colors * \x1B[32m0.65\x1B[39m\n' +
+      '\x1B[32m     17\x1B[39m \x1B[38;5;66;03m# cmap(np.linspace(0.2, 0.9, 7))\x1B[39;00m\n' +
+      '\x1B[32m     18\x1B[39m \n' +
+      '\x1B[32m     19\x1B[39m cols = \x1B[32m1\x1B[39m\n',
+    "\x1B[31mTypeError\x1B[39m: can't multiply sequence by non-int of type 'float'"
+  ]
+}

@@ -1,0 +1,565 @@
+Visual Studio Code (1.145.0, undefined, desktop)
+Jupyter Extension Version: 2025.9.1.
+Python Extension Version: 2026.10.0.
+Python Environment Extension Version: 1.44.0.
+Pylance Extension Version: 2026.4.1.
+Platform: linux (x64).
+Home = /root
+Temp Storage folder /home/daq/3D_sensors/investigations/User/globalStorage/ms-toolsai.jupyter/version-2025.9.1
+Workspace folder /home/daq/3D_sensors/investigations
+14:28:39.651 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb' (disableUI=true)
+14:28:42.884 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+14:28:44.601 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+14:28:45.393 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3f2814731ec250aef5b468a964fb7dae6089a8ff1.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+14:28:47.937 [info] Kernel successfully started
+14:28:48.079 [info] Process Execution: /home/daq/my_venv/bin/python ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/pythonFiles/printJupyterDataDir.py
+14:30:31.463 [warn] Cell completed with errors [Iu [Error]: name 'np' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'np' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[1]\x1B[39m\x1B[32m, line 7\x1B[39m\n' +
+      '\x1B[32m      3\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m poly2(x, a, b, c):\n' +
+      '\x1B[32m      4\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m a*x**\x1B[32m2\x1B[39m + b*x + c\n' +
+      '\x1B[32m      5\x1B[39m \n' +
+      "\x1B[32m      6\x1B[39m \x1B[38;5;66;03m# cmap = plt.get_cmap('Reds')\x1B[39;00m\n" +
+      '\x1B[32m----> \x1B[39m\x1B[32m7\x1B[39m colors = np.array([\n' +
+      '\x1B[32m      8\x1B[39m     [\x1B[32m0.902\x1B[39m, \x1B[32m0.624\x1B[39m, \x1B[32m0.000\x1B[39m],  \x1B[38;5;66;03m# Orange\x1B[39;00m\n' +
+      '\x1B[32m      9\x1B[39m     [\x1B[32m0.337\x1B[39m, \x1B[32m0.706\x1B[39m, \x1B[32m0.914\x1B[39m],  \x1B[38;5;66;03m# Sky Blue\x1B[39;00m\n' +
+      '\x1B[32m     10\x1B[39m     [\x1B[32m0.000\x1B[39m, \x1B[32m0.620\x1B[39m, \x1B[32m0.451\x1B[39m],  \x1B[38;5;66;03m# Bluish Green\x1B[39;00m\n',
+    "\x1B[31mNameError\x1B[39m: name 'np' is not defined"
+  ]
+}
+14:35:20.516 [warn] Cell completed with errors [Iu [Error]: 'Axes' object is not subscriptable
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: "'Axes' object is not subscriptable",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[14]\x1B[39m\x1B[32m, line 75\x1B[39m\n' +
+      '\x1B[32m     71\x1B[39m \x1B[38;5;66;03m# ax[1].errorbar(np.unique(X_range)[sorting], mean_time_6, mean_time_6_err, label = "Channel 7", marker= "o")\x1B[39;00m\n' +
+      '\x1B[32m     72\x1B[39m \x1B[38;5;66;03m# ax[1].errorbar(np.unique(X_range)[sorting], mean_time_7, mean_time_7_err, label = "Channel 8", marker= "o")\x1B[39;00m\n' +
+      '\x1B[32m     73\x1B[39m \n' +
+      '\x1B[32m     74\x1B[39m \x1B[38;5;66;03m# ax[0].set_xlim(41.5, 41.8)\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m75\x1B[39m ax[\x1B[32m0\x1B[39m].set_ylim(\x1B[32m0\x1B[39m, \x1B[32m60\x1B[39m)\n' +
+      '\x1B[32m     76\x1B[39m \n' +
+      '\x1B[32m     77\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n' +
+      '\x1B[32m     78\x1B[39m ax.set_ylabel(\x1B[33m"Mean amplitude [mV]"\x1B[39m)\n',
+    "\x1B[31mTypeError\x1B[39m: 'Axes' object is not subscriptable"
+  ]
+}
+14:48:53.638 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb' (disableUI=true)
+14:48:54.646 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+14:48:55.368 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+14:48:55.465 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v399877bce8a8f6bdab45d4455bad50359a68c2df0.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+14:49:01.756 [info] Kernel successfully started
+14:50:51.769 [warn] Cell completed with errors [Iu [Error]: name 'matplotlib' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'matplotlib' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[21]\x1B[39m\x1B[32m, line 65\x1B[39m\n' +
+      '\x1B[32m     61\x1B[39m     \x1B[38;5;66;03m# ax.plot([total_range[peak_range_sel][np.argmax(fit_y)], total_range[peak_range_sel][np.argmax(fit_y)]], [0, 60], "--", color = colors[i])\x1B[39;00m\n' +
+      '\x1B[32m     62\x1B[39m     ax.errorbar(total_range, mean_amps[i], mean_amps_err[i], label = f"Channel {i+\x1B[32m1\x1B[39m}", marker= \x1B[33m"o"\x1B[39m, color = colors[i])\n' +
+      '\x1B[32m     63\x1B[39m     ax.plot(total_range[peak_range_sel], fit_y, label = f"Channel {i+\x1B[32m1\x1B[39m}", color = colors[i]) \x1B[38;5;66;03m# fit: {p}")\x1B[39;00m\n' +
+      '\x1B[32m     64\x1B[39m     \x1B[38;5;66;03m# ax.plot(total_range, mean_amps[i], mean_amps_err[i], label = f"Channel {i+1}", marker= "o")\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m65\x1B[39m     draw_grid(ax, total_range[peak_range_sel][np.argmax(fit_y)], \x1B[32m40\x1B[39m)\n' +
+      '\x1B[32m     66\x1B[39m \n' +
+      '\x1B[32m     67\x1B[39m \x1B[38;5;66;03m# ax.plot(total_range, mean_amps_0, mean_amps_0_err, label = "Channel 1", marker= "o")\x1B[39;00m\n' +
+      '\x1B[32m     68\x1B[39m \x1B[38;5;66;03m# ax.plot(total_range, mean_amps_1, mean_amps_1_err, label = "Channel 2", marker= "o")\x1B[39;00m\n',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[21]\x1B[39m\x1B[32m, line 9\x1B[39m, in \x1B[36mdraw_grid\x1B[39m\x1B[34m(ax, center, width, pitch)\x1B[39m\n' +
+      '\x1B[32m      6\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m draw_grid(ax, center, width, pitch = \x1B[32m100\x1B[39m):\n' +
+      '\x1B[32m      7\x1B[39m     x0 = center*(pitch - width/\x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m      8\x1B[39m     upper_prediction = pitch / np.sqrt(\x1B[32m12\x1B[39m)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2\x1B[39m, height = upper_prediction, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m     ax.add_patch(rect)\n' +
+      '\x1B[32m     11\x1B[39m     x0 = center*(pitch + width/\x1B[32m2\x1B[39m)\n' +
+      '\x1B[32m     12\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2\x1B[39m, height = upper_prediction, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n',
+    "\x1B[31mNameError\x1B[39m: name 'matplotlib' is not defined"
+  ]
+}
+15:15:32.525 [warn] Cell completed with errors [Iu [Error]: invalid syntax (2712359698.py, line 41)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'SyntaxError',
+  evalue: 'invalid syntax (2712359698.py, line 41)',
+  traceback: [
+    '  \x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[29]\x1B[39m\x1B[32m, line 41\x1B[39m\n' +
+      '\x1B[31m    \x1B[39m\x1B[31mmean_amps_ratio =\x1B[39m\n' +
+      '                      ^\n' +
+      '\x1B[31mSyntaxError\x1B[39m\x1B[31m:\x1B[39m invalid syntax\n'
+  ]
+}
+15:20:25.244 [warn] Cell completed with errors [Iu [Error]: too many indices for array: array is 1-dimensional, but 2 were indexed
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'too many indices for array: array is 1-dimensional, but 2 were indexed',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[32]\x1B[39m\x1B[32m, line 71\x1B[39m\n' +
+      '\x1B[32m     67\x1B[39m     ax.plot([total_range[peak_range_sel][np.argmax(fit_y)], total_range[peak_range_sel][np.argmax(fit_y)]], [\x1B[32m0\x1B[39m, \x1B[32m60\x1B[39m], \x1B[33m"--"\x1B[39m, color = colors[i])\n' +
+      '\x1B[32m     68\x1B[39m \n' +
+      '\x1B[32m     69\x1B[39m     \x1B[38;5;66;03m# ax.plot([total_range[peak_range_sel][np.argmax(fit_y)], total_range[peak_range_sel][np.argmax(fit_y)]], [0, 60], "--", color = colors[i])\x1B[39;00m\n' +
+      '\x1B[32m     70\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m71\x1B[39m     ax.errorbar(total_range[amp_ratio_mask], mean_amps[i][amp_ratio_mask], mean_amps_err[i][amp_ratio_mask], label = f"Channel {i+\x1B[32m1\x1B[39m}", marker= \x1B[33m"o"\x1B[39m, color = colors[i])\n' +
+      '\x1B[32m     72\x1B[39m     ax.plot(total_range[peak_range_sel], fit_y, label = f"Channel {i+\x1B[32m1\x1B[39m}", color = colors[i]) \x1B[38;5;66;03m# fit: {p}")\x1B[39;00m\n' +
+      '\x1B[32m     73\x1B[39m \n' +
+      '\x1B[32m     74\x1B[39m     \x1B[38;5;66;03m# ax.plot(total_range, mean_amps[i], mean_amps_err[i], label = f"Channel {i+1}", marker= "o")\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: too many indices for array: array is 1-dimensional, but 2 were indexed'
+  ]
+}
+15:21:15.179 [warn] Cell completed with errors [Iu [Error]: too many indices for array: array is 1-dimensional, but 2 were indexed
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'too many indices for array: array is 1-dimensional, but 2 were indexed',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[33]\x1B[39m\x1B[32m, line 71\x1B[39m\n' +
+      '\x1B[32m     67\x1B[39m     ax.plot([total_range[peak_range_sel][np.argmax(fit_y)], total_range[peak_range_sel][np.argmax(fit_y)]], [\x1B[32m0\x1B[39m, \x1B[32m60\x1B[39m], \x1B[33m"--"\x1B[39m, color = colors[i])\n' +
+      '\x1B[32m     68\x1B[39m \n' +
+      '\x1B[32m     69\x1B[39m     \x1B[38;5;66;03m# ax.plot([total_range[peak_range_sel][np.argmax(fit_y)], total_range[peak_range_sel][np.argmax(fit_y)]], [0, 60], "--", color = colors[i])\x1B[39;00m\n' +
+      '\x1B[32m     70\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m71\x1B[39m     ax.errorbar(total_range[amp_ratio_mask], mean_amps[i][amp_ratio_mask], mean_amps_err[i][amp_ratio_mask], label = f"Channel {i+\x1B[32m1\x1B[39m}", marker= \x1B[33m"o"\x1B[39m, color = colors[i])\n' +
+      '\x1B[32m     72\x1B[39m     ax.plot(total_range[peak_range_sel], fit_y, label = f"Channel {i+\x1B[32m1\x1B[39m}", color = colors[i]) \x1B[38;5;66;03m# fit: {p}")\x1B[39;00m\n' +
+      '\x1B[32m     73\x1B[39m \n' +
+      '\x1B[32m     74\x1B[39m     \x1B[38;5;66;03m# ax.plot(total_range, mean_amps[i], mean_amps_err[i], label = f"Channel {i+1}", marker= "o")\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: too many indices for array: array is 1-dimensional, but 2 were indexed'
+  ]
+}
+15:35:44.851 [warn] Cell completed with errors [Iu [Error]: unsupported operand type(s) for -: 'list' and 'float'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: "unsupported operand type(s) for -: 'list' and 'float'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[37]\x1B[39m\x1B[32m, line 4\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m fig, ax = plt.subplots(\x1B[32m1\x1B[39m, \x1B[32m1\x1B[39m, figsize = (plot_size, plot_size))\n' +
+      '\x1B[32m      2\x1B[39m \n' +
+      '\x1B[32m      3\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m4\x1B[39m draw_grid(ax, center_positions, \x1B[32m40\x1B[39m)\n' +
+      '\x1B[32m      5\x1B[39m \n' +
+      '\x1B[32m      6\x1B[39m plt.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m plt.plot(X_positions[indices], mean_sigma_x, \x1B[33m"o"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[35]\x1B[39m\x1B[32m, line 8\x1B[39m, in \x1B[36mdraw_grid\x1B[39m\x1B[34m(ax, center, width, pitch)\x1B[39m\n' +
+      '\x1B[32m      7\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m draw_grid(ax, center, width, pitch = \x1B[32m100\x1B[39m):\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m8\x1B[39m     x0 = (center - width/\x1B[32m2000\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m     upper_prediction = (pitch/\x1B[32m1000\x1B[39m) / np.sqrt(\x1B[32m12\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m     11\x1B[39m     ax.add_patch(rect)\n',
+    "\x1B[31mTypeError\x1B[39m: unsupported operand type(s) for -: 'list' and 'float'"
+  ]
+}
+15:36:21.426 [warn] Cell completed with errors [Iu [Error]: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[39]\x1B[39m\x1B[32m, line 3\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m fig, ax = plt.subplots(\x1B[32m1\x1B[39m, \x1B[32m1\x1B[39m, figsize = (plot_size, plot_size))\n' +
+      '\x1B[32m      2\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m3\x1B[39m draw_grid(ax, np.array(center_positions), \x1B[32m40\x1B[39m)\n' +
+      '\x1B[32m      4\x1B[39m \n' +
+      '\x1B[32m      5\x1B[39m plt.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m plt.plot(X_positions[indices], mean_sigma_x, \x1B[33m"o"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[35]\x1B[39m\x1B[32m, line 11\x1B[39m, in \x1B[36mdraw_grid\x1B[39m\x1B[34m(ax, center, width, pitch)\x1B[39m\n' +
+      '\x1B[32m      7\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m draw_grid(ax, center, width, pitch = \x1B[32m100\x1B[39m):\n' +
+      '\x1B[32m      8\x1B[39m     x0 = (center - width/\x1B[32m2000\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m     upper_prediction = (pitch/\x1B[32m1000\x1B[39m) / np.sqrt(\x1B[32m12\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m11\x1B[39m     ax.add_patch(rect)\n' +
+      '\x1B[32m     12\x1B[39m     x0 = (center)\n' +
+      '\x1B[32m     13\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m     ax.add_patch(rect)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2566\x1B[39m, in \x1B[36m_AxesBase.add_patch\x1B[39m\x1B[34m(self, p)\x1B[39m\n' +
+      '\x1B[32m   2564\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m p.get_clip_path() \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m   2565\x1B[39m     p.set_clip_path(\x1B[38;5;28mself\x1B[39m.patch)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2566\x1B[39m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_update_patch_limits\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mp\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2567\x1B[39m \x1B[38;5;28mself\x1B[39m._children.append(p)\n' +
+      '\x1B[32m   2568\x1B[39m p._remove_method = \x1B[38;5;28mself\x1B[39m._children.remove\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2598\x1B[39m, in \x1B[36m_AxesBase._update_patch_limits\x1B[39m\x1B[34m(self, patch)\x1B[39m\n' +
+      '\x1B[32m   2595\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(vertices):\n' +
+      '\x1B[32m   2596\x1B[39m     vertices = np.vstack(vertices)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2598\x1B[39m patch_trf = \x1B[30;43mpatch\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2599\x1B[39m updatex, updatey = patch_trf.contains_branch_separately(\x1B[38;5;28mself\x1B[39m.transData)\n' +
+      '\x1B[32m   2600\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m (updatex \x1B[38;5;129;01mor\x1B[39;00m updatey):\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:315\x1B[39m, in \x1B[36mPatch.get_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    313\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    314\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `~.transforms.Transform` applied to the `Patch`."""\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m315\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_patch_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m + artist.Artist.get_transform(\x1B[38;5;28mself\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:914\x1B[39m, in \x1B[36mRectangle.get_patch_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    909\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_patch_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    910\x1B[39m     \x1B[38;5;66;03m# Note: This cannot be called until after this has been added to\x1B[39;00m\n' +
+      '\x1B[32m    911\x1B[39m     \x1B[38;5;66;03m# an Axes, otherwise unit conversion will fail. This makes it very\x1B[39;00m\n' +
+      '\x1B[32m    912\x1B[39m     \x1B[38;5;66;03m# important to call the accessor method and not directly access the\x1B[39;00m\n' +
+      '\x1B[32m    913\x1B[39m     \x1B[38;5;66;03m# transformation member variable.\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m914\x1B[39m     bbox = \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_bbox\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      "\x1B[32m    915\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mself\x1B[39m.rotation_point == \x1B[33m'\x1B[39m\x1B[33mcenter\x1B[39m\x1B[33m'\x1B[39m:\n" +
+      '\x1B[32m    916\x1B[39m         width, height = bbox.x1 - bbox.x0, bbox.y1 - bbox.y0\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:1045\x1B[39m, in \x1B[36mRectangle.get_bbox\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m   1043\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_bbox\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m   1044\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `.Bbox`."""\x1B[39;00m\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1045\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mtransforms\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mBbox\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mfrom_extents\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_convert_units\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/transforms.py:844\x1B[39m, in \x1B[36mBbox.from_extents\x1B[39m\x1B[34m(minpos, *args)\x1B[39m\n' +
+      '\x1B[32m    828\x1B[39m \x1B[38;5;129m@staticmethod\x1B[39m\n' +
+      '\x1B[32m    829\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mfrom_extents\x1B[39m(*args, minpos=\x1B[38;5;28;01mNone\x1B[39;00m):\n' +
+      '\x1B[32m    830\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    831\x1B[39m \x1B[33;03m    Create a new Bbox from *left*, *bottom*, *right* and *top*.\x1B[39;00m\n' +
+      '\x1B[32m    832\x1B[39m \n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m    842\x1B[39m \x1B[33;03m        scales where negative bounds result in floating point errors.\x1B[39;00m\n' +
+      '\x1B[32m    843\x1B[39m \x1B[33;03m    """\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m844\x1B[39m     bbox = Bbox(\x1B[30;43mnp\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43masarray\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43margs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mdtype\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mfloat\x1B[39;49m\x1B[30;43m)\x1B[39;49m.reshape((\x1B[32m2\x1B[39m, \x1B[32m2\x1B[39m)))\n' +
+      '\x1B[32m    845\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m minpos \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m    846\x1B[39m         bbox._minpos[:] = minpos\n',
+    '\x1B[31mValueError\x1B[39m: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.'
+  ]
+}
+15:37:24.935 [warn] Cell completed with errors [Iu [Error]: 'Axes' object has no attribute 'ylim'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'AttributeError',
+  evalue: "'Axes' object has no attribute 'ylim'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mAttributeError\x1B[39m                            Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[40]\x1B[39m\x1B[32m, line 5\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m fig, ax = plt.subplots(\x1B[32m1\x1B[39m, \x1B[32m1\x1B[39m, figsize = (plot_size, plot_size))\n' +
+      '\x1B[32m      2\x1B[39m \n' +
+      '\x1B[32m      3\x1B[39m ax.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      4\x1B[39m ax.plot(X_positions[indices], mean_sigma_x, \x1B[33m"o"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m5\x1B[39m ax.ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m ax.ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m ax.xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n' +
+      '\x1B[32m      8\x1B[39m \n',
+    "\x1B[31mAttributeError\x1B[39m: 'Axes' object has no attribute 'ylim'"
+  ]
+}
+15:37:34.855 [warn] Cell completed with errors [Iu [Error]: 'Axes' object has no attribute 'ylabel'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'AttributeError',
+  evalue: "'Axes' object has no attribute 'ylabel'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mAttributeError\x1B[39m                            Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[41]\x1B[39m\x1B[32m, line 6\x1B[39m\n' +
+      '\x1B[32m      2\x1B[39m \n' +
+      '\x1B[32m      3\x1B[39m ax.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      4\x1B[39m ax.plot(X_positions[indices], mean_sigma_x, \x1B[33m"o"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      5\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m6\x1B[39m ax.ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m ax.xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m      9\x1B[39m draw_grid(ax, np.array(center_positions), \x1B[32m40\x1B[39m)\n',
+    "\x1B[31mAttributeError\x1B[39m: 'Axes' object has no attribute 'ylabel'"
+  ]
+}
+15:37:44.208 [warn] Cell completed with errors [Iu [Error]: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[42]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m ax.set_ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m draw_grid(ax, np.array(center_positions), \x1B[32m40\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m ax.grid()\n' +
+      '\x1B[32m     12\x1B[39m ax.legend()\n',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[35]\x1B[39m\x1B[32m, line 11\x1B[39m, in \x1B[36mdraw_grid\x1B[39m\x1B[34m(ax, center, width, pitch)\x1B[39m\n' +
+      '\x1B[32m      7\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m draw_grid(ax, center, width, pitch = \x1B[32m100\x1B[39m):\n' +
+      '\x1B[32m      8\x1B[39m     x0 = (center - width/\x1B[32m2000\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m     upper_prediction = (pitch/\x1B[32m1000\x1B[39m) / np.sqrt(\x1B[32m12\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m11\x1B[39m     ax.add_patch(rect)\n' +
+      '\x1B[32m     12\x1B[39m     x0 = (center)\n' +
+      '\x1B[32m     13\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m     ax.add_patch(rect)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2566\x1B[39m, in \x1B[36m_AxesBase.add_patch\x1B[39m\x1B[34m(self, p)\x1B[39m\n' +
+      '\x1B[32m   2564\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m p.get_clip_path() \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m   2565\x1B[39m     p.set_clip_path(\x1B[38;5;28mself\x1B[39m.patch)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2566\x1B[39m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_update_patch_limits\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mp\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2567\x1B[39m \x1B[38;5;28mself\x1B[39m._children.append(p)\n' +
+      '\x1B[32m   2568\x1B[39m p._remove_method = \x1B[38;5;28mself\x1B[39m._children.remove\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2598\x1B[39m, in \x1B[36m_AxesBase._update_patch_limits\x1B[39m\x1B[34m(self, patch)\x1B[39m\n' +
+      '\x1B[32m   2595\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(vertices):\n' +
+      '\x1B[32m   2596\x1B[39m     vertices = np.vstack(vertices)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2598\x1B[39m patch_trf = \x1B[30;43mpatch\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2599\x1B[39m updatex, updatey = patch_trf.contains_branch_separately(\x1B[38;5;28mself\x1B[39m.transData)\n' +
+      '\x1B[32m   2600\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m (updatex \x1B[38;5;129;01mor\x1B[39;00m updatey):\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:315\x1B[39m, in \x1B[36mPatch.get_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    313\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    314\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `~.transforms.Transform` applied to the `Patch`."""\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m315\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_patch_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m + artist.Artist.get_transform(\x1B[38;5;28mself\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:914\x1B[39m, in \x1B[36mRectangle.get_patch_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    909\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_patch_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    910\x1B[39m     \x1B[38;5;66;03m# Note: This cannot be called until after this has been added to\x1B[39;00m\n' +
+      '\x1B[32m    911\x1B[39m     \x1B[38;5;66;03m# an Axes, otherwise unit conversion will fail. This makes it very\x1B[39;00m\n' +
+      '\x1B[32m    912\x1B[39m     \x1B[38;5;66;03m# important to call the accessor method and not directly access the\x1B[39;00m\n' +
+      '\x1B[32m    913\x1B[39m     \x1B[38;5;66;03m# transformation member variable.\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m914\x1B[39m     bbox = \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_bbox\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      "\x1B[32m    915\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mself\x1B[39m.rotation_point == \x1B[33m'\x1B[39m\x1B[33mcenter\x1B[39m\x1B[33m'\x1B[39m:\n" +
+      '\x1B[32m    916\x1B[39m         width, height = bbox.x1 - bbox.x0, bbox.y1 - bbox.y0\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:1045\x1B[39m, in \x1B[36mRectangle.get_bbox\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m   1043\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_bbox\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m   1044\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `.Bbox`."""\x1B[39;00m\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1045\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mtransforms\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mBbox\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mfrom_extents\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_convert_units\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/transforms.py:844\x1B[39m, in \x1B[36mBbox.from_extents\x1B[39m\x1B[34m(minpos, *args)\x1B[39m\n' +
+      '\x1B[32m    828\x1B[39m \x1B[38;5;129m@staticmethod\x1B[39m\n' +
+      '\x1B[32m    829\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mfrom_extents\x1B[39m(*args, minpos=\x1B[38;5;28;01mNone\x1B[39;00m):\n' +
+      '\x1B[32m    830\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    831\x1B[39m \x1B[33;03m    Create a new Bbox from *left*, *bottom*, *right* and *top*.\x1B[39;00m\n' +
+      '\x1B[32m    832\x1B[39m \n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m    842\x1B[39m \x1B[33;03m        scales where negative bounds result in floating point errors.\x1B[39;00m\n' +
+      '\x1B[32m    843\x1B[39m \x1B[33;03m    """\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m844\x1B[39m     bbox = Bbox(\x1B[30;43mnp\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43masarray\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43margs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mdtype\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mfloat\x1B[39;49m\x1B[30;43m)\x1B[39;49m.reshape((\x1B[32m2\x1B[39m, \x1B[32m2\x1B[39m)))\n' +
+      '\x1B[32m    845\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m minpos \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m    846\x1B[39m         bbox._minpos[:] = minpos\n',
+    '\x1B[31mValueError\x1B[39m: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.'
+  ]
+}
+15:38:03.644 [warn] Cell completed with errors [Iu [Error]: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[43]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m ax.set_ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m draw_grid(ax, np.array(center_positions), \x1B[32m40\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m ax.grid()\n' +
+      '\x1B[32m     12\x1B[39m ax.legend()\n',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[35]\x1B[39m\x1B[32m, line 11\x1B[39m, in \x1B[36mdraw_grid\x1B[39m\x1B[34m(ax, center, width, pitch)\x1B[39m\n' +
+      '\x1B[32m      7\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m draw_grid(ax, center, width, pitch = \x1B[32m100\x1B[39m):\n' +
+      '\x1B[32m      8\x1B[39m     x0 = (center - width/\x1B[32m2000\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m     upper_prediction = (pitch/\x1B[32m1000\x1B[39m) / np.sqrt(\x1B[32m12\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m11\x1B[39m     ax.add_patch(rect)\n' +
+      '\x1B[32m     12\x1B[39m     x0 = (center)\n' +
+      '\x1B[32m     13\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m     ax.add_patch(rect)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2566\x1B[39m, in \x1B[36m_AxesBase.add_patch\x1B[39m\x1B[34m(self, p)\x1B[39m\n' +
+      '\x1B[32m   2564\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m p.get_clip_path() \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m   2565\x1B[39m     p.set_clip_path(\x1B[38;5;28mself\x1B[39m.patch)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2566\x1B[39m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_update_patch_limits\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mp\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2567\x1B[39m \x1B[38;5;28mself\x1B[39m._children.append(p)\n' +
+      '\x1B[32m   2568\x1B[39m p._remove_method = \x1B[38;5;28mself\x1B[39m._children.remove\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2598\x1B[39m, in \x1B[36m_AxesBase._update_patch_limits\x1B[39m\x1B[34m(self, patch)\x1B[39m\n' +
+      '\x1B[32m   2595\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(vertices):\n' +
+      '\x1B[32m   2596\x1B[39m     vertices = np.vstack(vertices)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2598\x1B[39m patch_trf = \x1B[30;43mpatch\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2599\x1B[39m updatex, updatey = patch_trf.contains_branch_separately(\x1B[38;5;28mself\x1B[39m.transData)\n' +
+      '\x1B[32m   2600\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m (updatex \x1B[38;5;129;01mor\x1B[39;00m updatey):\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:315\x1B[39m, in \x1B[36mPatch.get_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    313\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    314\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `~.transforms.Transform` applied to the `Patch`."""\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m315\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_patch_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m + artist.Artist.get_transform(\x1B[38;5;28mself\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:914\x1B[39m, in \x1B[36mRectangle.get_patch_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    909\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_patch_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    910\x1B[39m     \x1B[38;5;66;03m# Note: This cannot be called until after this has been added to\x1B[39;00m\n' +
+      '\x1B[32m    911\x1B[39m     \x1B[38;5;66;03m# an Axes, otherwise unit conversion will fail. This makes it very\x1B[39;00m\n' +
+      '\x1B[32m    912\x1B[39m     \x1B[38;5;66;03m# important to call the accessor method and not directly access the\x1B[39;00m\n' +
+      '\x1B[32m    913\x1B[39m     \x1B[38;5;66;03m# transformation member variable.\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m914\x1B[39m     bbox = \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_bbox\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      "\x1B[32m    915\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mself\x1B[39m.rotation_point == \x1B[33m'\x1B[39m\x1B[33mcenter\x1B[39m\x1B[33m'\x1B[39m:\n" +
+      '\x1B[32m    916\x1B[39m         width, height = bbox.x1 - bbox.x0, bbox.y1 - bbox.y0\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:1045\x1B[39m, in \x1B[36mRectangle.get_bbox\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m   1043\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_bbox\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m   1044\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `.Bbox`."""\x1B[39;00m\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1045\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mtransforms\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mBbox\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mfrom_extents\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_convert_units\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/transforms.py:844\x1B[39m, in \x1B[36mBbox.from_extents\x1B[39m\x1B[34m(minpos, *args)\x1B[39m\n' +
+      '\x1B[32m    828\x1B[39m \x1B[38;5;129m@staticmethod\x1B[39m\n' +
+      '\x1B[32m    829\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mfrom_extents\x1B[39m(*args, minpos=\x1B[38;5;28;01mNone\x1B[39;00m):\n' +
+      '\x1B[32m    830\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    831\x1B[39m \x1B[33;03m    Create a new Bbox from *left*, *bottom*, *right* and *top*.\x1B[39;00m\n' +
+      '\x1B[32m    832\x1B[39m \n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m    842\x1B[39m \x1B[33;03m        scales where negative bounds result in floating point errors.\x1B[39;00m\n' +
+      '\x1B[32m    843\x1B[39m \x1B[33;03m    """\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m844\x1B[39m     bbox = Bbox(\x1B[30;43mnp\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43masarray\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43margs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mdtype\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mfloat\x1B[39;49m\x1B[30;43m)\x1B[39;49m.reshape((\x1B[32m2\x1B[39m, \x1B[32m2\x1B[39m)))\n' +
+      '\x1B[32m    845\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m minpos \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m    846\x1B[39m         bbox._minpos[:] = minpos\n',
+    '\x1B[31mValueError\x1B[39m: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.'
+  ]
+}
+15:38:31.976 [warn] Cell completed with errors [Iu [Error]: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[44]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m ax.set_ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m draw_grid(ax, np.array(center_positions), \x1B[32m40\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m ax.grid()\n' +
+      '\x1B[32m     12\x1B[39m ax.legend()\n',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[35]\x1B[39m\x1B[32m, line 11\x1B[39m, in \x1B[36mdraw_grid\x1B[39m\x1B[34m(ax, center, width, pitch)\x1B[39m\n' +
+      '\x1B[32m      7\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m draw_grid(ax, center, width, pitch = \x1B[32m100\x1B[39m):\n' +
+      '\x1B[32m      8\x1B[39m     x0 = (center - width/\x1B[32m2000\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m     upper_prediction = (pitch/\x1B[32m1000\x1B[39m) / np.sqrt(\x1B[32m12\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m11\x1B[39m     ax.add_patch(rect)\n' +
+      '\x1B[32m     12\x1B[39m     x0 = (center)\n' +
+      '\x1B[32m     13\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m     ax.add_patch(rect)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2566\x1B[39m, in \x1B[36m_AxesBase.add_patch\x1B[39m\x1B[34m(self, p)\x1B[39m\n' +
+      '\x1B[32m   2564\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m p.get_clip_path() \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m   2565\x1B[39m     p.set_clip_path(\x1B[38;5;28mself\x1B[39m.patch)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2566\x1B[39m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_update_patch_limits\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mp\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2567\x1B[39m \x1B[38;5;28mself\x1B[39m._children.append(p)\n' +
+      '\x1B[32m   2568\x1B[39m p._remove_method = \x1B[38;5;28mself\x1B[39m._children.remove\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2598\x1B[39m, in \x1B[36m_AxesBase._update_patch_limits\x1B[39m\x1B[34m(self, patch)\x1B[39m\n' +
+      '\x1B[32m   2595\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(vertices):\n' +
+      '\x1B[32m   2596\x1B[39m     vertices = np.vstack(vertices)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2598\x1B[39m patch_trf = \x1B[30;43mpatch\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2599\x1B[39m updatex, updatey = patch_trf.contains_branch_separately(\x1B[38;5;28mself\x1B[39m.transData)\n' +
+      '\x1B[32m   2600\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m (updatex \x1B[38;5;129;01mor\x1B[39;00m updatey):\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:315\x1B[39m, in \x1B[36mPatch.get_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    313\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    314\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `~.transforms.Transform` applied to the `Patch`."""\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m315\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_patch_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m + artist.Artist.get_transform(\x1B[38;5;28mself\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:914\x1B[39m, in \x1B[36mRectangle.get_patch_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    909\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_patch_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    910\x1B[39m     \x1B[38;5;66;03m# Note: This cannot be called until after this has been added to\x1B[39;00m\n' +
+      '\x1B[32m    911\x1B[39m     \x1B[38;5;66;03m# an Axes, otherwise unit conversion will fail. This makes it very\x1B[39;00m\n' +
+      '\x1B[32m    912\x1B[39m     \x1B[38;5;66;03m# important to call the accessor method and not directly access the\x1B[39;00m\n' +
+      '\x1B[32m    913\x1B[39m     \x1B[38;5;66;03m# transformation member variable.\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m914\x1B[39m     bbox = \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_bbox\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      "\x1B[32m    915\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mself\x1B[39m.rotation_point == \x1B[33m'\x1B[39m\x1B[33mcenter\x1B[39m\x1B[33m'\x1B[39m:\n" +
+      '\x1B[32m    916\x1B[39m         width, height = bbox.x1 - bbox.x0, bbox.y1 - bbox.y0\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:1045\x1B[39m, in \x1B[36mRectangle.get_bbox\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m   1043\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_bbox\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m   1044\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `.Bbox`."""\x1B[39;00m\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1045\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mtransforms\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mBbox\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mfrom_extents\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_convert_units\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/transforms.py:844\x1B[39m, in \x1B[36mBbox.from_extents\x1B[39m\x1B[34m(minpos, *args)\x1B[39m\n' +
+      '\x1B[32m    828\x1B[39m \x1B[38;5;129m@staticmethod\x1B[39m\n' +
+      '\x1B[32m    829\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mfrom_extents\x1B[39m(*args, minpos=\x1B[38;5;28;01mNone\x1B[39;00m):\n' +
+      '\x1B[32m    830\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    831\x1B[39m \x1B[33;03m    Create a new Bbox from *left*, *bottom*, *right* and *top*.\x1B[39;00m\n' +
+      '\x1B[32m    832\x1B[39m \n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m    842\x1B[39m \x1B[33;03m        scales where negative bounds result in floating point errors.\x1B[39;00m\n' +
+      '\x1B[32m    843\x1B[39m \x1B[33;03m    """\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m844\x1B[39m     bbox = Bbox(\x1B[30;43mnp\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43masarray\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43margs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mdtype\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mfloat\x1B[39;49m\x1B[30;43m)\x1B[39;49m.reshape((\x1B[32m2\x1B[39m, \x1B[32m2\x1B[39m)))\n' +
+      '\x1B[32m    845\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m minpos \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m    846\x1B[39m         bbox._minpos[:] = minpos\n',
+    '\x1B[31mValueError\x1B[39m: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.'
+  ]
+}
+15:40:46.887 [warn] Cell completed with errors [Iu [Error]: list indices must be integers or slices, not tuple
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'list indices must be integers or slices, not tuple',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[45]\x1B[39m\x1B[32m, line 1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m1\x1B[39m center_positions[:, \x1B[32m0\x1B[39m]\n',
+    '\x1B[31mTypeError\x1B[39m: list indices must be integers or slices, not tuple'
+  ]
+}
+15:41:42.997 [warn] Cell completed with errors [Iu [Error]: 'Figure' object has no attribute 'plot'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'AttributeError',
+  evalue: "'Figure' object has no attribute 'plot'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mAttributeError\x1B[39m                            Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[47]\x1B[39m\x1B[32m, line 3\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m ax, fig = plt.subplots(\x1B[32m1\x1B[39m, \x1B[32m1\x1B[39m, figsize = (plot_size*\x1B[32m3\x1B[39m/\x1B[32m4\x1B[39m, plot_size*\x1B[32m3\x1B[39m/\x1B[32m4\x1B[39m))\n' +
+      '\x1B[32m      2\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m3\x1B[39m ax.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      4\x1B[39m ax.plot(X_positions[indices], mean_sigma_x, \x1B[33m"o"\x1B[39m, color = \x1B[33m"black"\x1B[39m)\n' +
+      '\x1B[32m      5\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m ax.set_ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n',
+    "\x1B[31mAttributeError\x1B[39m: 'Figure' object has no attribute 'plot'"
+  ]
+}
+15:42:04.567 [warn] Cell completed with errors [Iu [Error]: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[48]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m30\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m ax.set_ylabel(\x1B[33m"Expected resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m draw_grid(ax, np.array(center_positions), \x1B[32m40\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m ax.grid()\n' +
+      '\x1B[32m     12\x1B[39m ax.legend()\n',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[35]\x1B[39m\x1B[32m, line 11\x1B[39m, in \x1B[36mdraw_grid\x1B[39m\x1B[34m(ax, center, width, pitch)\x1B[39m\n' +
+      '\x1B[32m      7\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m draw_grid(ax, center, width, pitch = \x1B[32m100\x1B[39m):\n' +
+      '\x1B[32m      8\x1B[39m     x0 = (center - width/\x1B[32m2000\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m     upper_prediction = (pitch/\x1B[32m1000\x1B[39m) / np.sqrt(\x1B[32m12\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m11\x1B[39m     ax.add_patch(rect)\n' +
+      '\x1B[32m     12\x1B[39m     x0 = (center)\n' +
+      '\x1B[32m     13\x1B[39m     rect = matplotlib.patches.Rectangle((x0, \x1B[32m0\x1B[39m), width = width/\x1B[32m2000\x1B[39m, height = \x1B[32m60\x1B[39m, color = \x1B[33m"gray"\x1B[39m, alpha = \x1B[32m0.3\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m     ax.add_patch(rect)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2566\x1B[39m, in \x1B[36m_AxesBase.add_patch\x1B[39m\x1B[34m(self, p)\x1B[39m\n' +
+      '\x1B[32m   2564\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m p.get_clip_path() \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m   2565\x1B[39m     p.set_clip_path(\x1B[38;5;28mself\x1B[39m.patch)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2566\x1B[39m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_update_patch_limits\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mp\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2567\x1B[39m \x1B[38;5;28mself\x1B[39m._children.append(p)\n' +
+      '\x1B[32m   2568\x1B[39m p._remove_method = \x1B[38;5;28mself\x1B[39m._children.remove\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:2598\x1B[39m, in \x1B[36m_AxesBase._update_patch_limits\x1B[39m\x1B[34m(self, patch)\x1B[39m\n' +
+      '\x1B[32m   2595\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mlen\x1B[39m(vertices):\n' +
+      '\x1B[32m   2596\x1B[39m     vertices = np.vstack(vertices)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m2598\x1B[39m patch_trf = \x1B[30;43mpatch\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      '\x1B[32m   2599\x1B[39m updatex, updatey = patch_trf.contains_branch_separately(\x1B[38;5;28mself\x1B[39m.transData)\n' +
+      '\x1B[32m   2600\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m (updatex \x1B[38;5;129;01mor\x1B[39;00m updatey):\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:315\x1B[39m, in \x1B[36mPatch.get_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    313\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    314\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `~.transforms.Transform` applied to the `Patch`."""\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m315\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_patch_transform\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m + artist.Artist.get_transform(\x1B[38;5;28mself\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:914\x1B[39m, in \x1B[36mRectangle.get_patch_transform\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m    909\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_patch_transform\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m    910\x1B[39m     \x1B[38;5;66;03m# Note: This cannot be called until after this has been added to\x1B[39;00m\n' +
+      '\x1B[32m    911\x1B[39m     \x1B[38;5;66;03m# an Axes, otherwise unit conversion will fail. This makes it very\x1B[39;00m\n' +
+      '\x1B[32m    912\x1B[39m     \x1B[38;5;66;03m# important to call the accessor method and not directly access the\x1B[39;00m\n' +
+      '\x1B[32m    913\x1B[39m     \x1B[38;5;66;03m# transformation member variable.\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m914\x1B[39m     bbox = \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mget_bbox\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n' +
+      "\x1B[32m    915\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mself\x1B[39m.rotation_point == \x1B[33m'\x1B[39m\x1B[33mcenter\x1B[39m\x1B[33m'\x1B[39m:\n" +
+      '\x1B[32m    916\x1B[39m         width, height = bbox.x1 - bbox.x0, bbox.y1 - bbox.y0\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/patches.py:1045\x1B[39m, in \x1B[36mRectangle.get_bbox\x1B[39m\x1B[34m(self)\x1B[39m\n' +
+      '\x1B[32m   1043\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mget_bbox\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[32m   1044\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""Return the `.Bbox`."""\x1B[39;00m\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1045\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[30;43mtransforms\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mBbox\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43mfrom_extents\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m*\x1B[39;49m\x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_convert_units\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43m)\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/transforms.py:844\x1B[39m, in \x1B[36mBbox.from_extents\x1B[39m\x1B[34m(minpos, *args)\x1B[39m\n' +
+      '\x1B[32m    828\x1B[39m \x1B[38;5;129m@staticmethod\x1B[39m\n' +
+      '\x1B[32m    829\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mfrom_extents\x1B[39m(*args, minpos=\x1B[38;5;28;01mNone\x1B[39;00m):\n' +
+      '\x1B[32m    830\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    831\x1B[39m \x1B[33;03m    Create a new Bbox from *left*, *bottom*, *right* and *top*.\x1B[39;00m\n' +
+      '\x1B[32m    832\x1B[39m \n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m    842\x1B[39m \x1B[33;03m        scales where negative bounds result in floating point errors.\x1B[39;00m\n' +
+      '\x1B[32m    843\x1B[39m \x1B[33;03m    """\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m844\x1B[39m     bbox = Bbox(\x1B[30;43mnp\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43masarray\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43margs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mdtype\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mfloat\x1B[39;49m\x1B[30;43m)\x1B[39;49m.reshape((\x1B[32m2\x1B[39m, \x1B[32m2\x1B[39m)))\n' +
+      '\x1B[32m    845\x1B[39m     \x1B[38;5;28;01mif\x1B[39;00m minpos \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[32m    846\x1B[39m         bbox._minpos[:] = minpos\n',
+    '\x1B[31mValueError\x1B[39m: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (4,) + inhomogeneous part.'
+  ]
+}

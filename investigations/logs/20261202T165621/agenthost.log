@@ -1,0 +1,31 @@
+2026-12-02 16:56:23.989 [info] Agent Host process started successfully
+2026-12-02 16:56:24.060 [info] AgentService initialized
+2026-12-02 16:56:24.265 [info] Registering agent provider: copilotcli
+2026-12-02 16:56:24.268 [info] Registering agent provider: claude
+2026-12-02 16:56:24.270 [info] [Copilot] Auto presentation: Auto beside HydraFusion (fallback): CAPI provided no Auto tiers; HydraFusion setting adds [none]
+2026-12-02 16:56:24.270 [info] Registering agent provider: codex
+2026-12-02 16:56:24.276 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-12-02 16:56:24.277 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-12-02 16:56:24.311 [info] [Claude] Models refreshed (merged). Count: 0, 
+2026-12-02 16:56:24.330 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-12-02 16:56:24.334 [info] [WebSocketProtocol] Server listening on socket /tmp/vscode-ah-b298649e846d/p53lwSZArRDBSL2TAV49tw.sock
+2026-12-02 16:56:24.346 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-12-02 16:56:24.348 [info] [CopilotDiscovery] Started: maxCandidateWatches=32, maxConcurrentStats=4, coalesceMs=500
+2026-12-02 16:56:24.348 [info] [AgentService] sessions_v2 import for provider copilotcli: 0 synchronized, 0 current, 0 excluded, 0 stale exclusions, 0 incomplete, 0 failed, marker set in 70ms (0 db opens, 0 db stats)
+2026-12-02 16:56:24.350 [info] [CopilotDiscovery] Scan 1 started: initial=true, candidates=0, reasons={}, watched=0, pending=0, ignoredHostEvents=0
+2026-12-02 16:56:24.350 [info] [Copilot] Listing discoverable chats...
+2026-12-02 16:56:24.350 [info] [Copilot] Starting CopilotClient...
+2026-12-02 16:56:24.351 [info] [Copilot] Enabled runtime feature flag DYNAMIC_AUTO_TIERS
+2026-12-02 16:56:24.351 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-12-02 16:56:24.351 [info] [Copilot] Enabled repository-size-gated tgrep indexed search
+2026-12-02 16:56:24.356 [warning] [Copilot] Computer Use requested but unavailable on linux-x64
+2026-12-02 16:56:24.357 [info] [Copilot] Using bundled runtime path: /usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime
+2026-12-02 16:56:24.396 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-12-02 16:56:24.401 [info] [Copilot] CopilotClient started successfully
+2026-12-02 16:56:24.409 [info] [Copilot] Listed 0 SDK session(s) for discoverable chats
+2026-12-02 16:56:24.413 [info] [CopilotDiscovery] Scan 1 catalog: sdkSessions=0, candidates=0, listMs=60, classifyMs=3, published=0, external=0, legacy=0, known=0, disabledLegacy=0, archivedLegacy=0, missingCwd=0, unsupportedClient=0, stale=0, failed=0
+2026-12-02 16:56:24.413 [info] [CopilotDiscovery] Scan 1 finished: elapsedMs=64, completed=0, pending=0, watched=0, overflow=0, ignoredHostEvents=0
+2026-12-02 16:56:24.476 [info] [ProtocolServer] Initialize: clientId=02de913b-88df-4c6a-bb6c-d05511e38e85, protocolVersions=[1.0.0, 0.10.0, 0.9.0]
+2026-12-02 16:56:24.529 [info] [node-compile-cache] agent-host: packaged cache enabled (status: enabled, configured: /usr/share/code/resources/app/node-compile-cache/agent-host, active: /usr/share/code/resources/app/node-compile-cache/agent-host/v24.22.1-x64-60e4fe36)
+2026-12-02 16:56:30.952 [info] [AgentService] pruned 0 stale external session row(s) older than 30 days
+2026-12-02 16:56:30.958 [info] [Claude] SDK not downloaded yet; deferring chat discovery
