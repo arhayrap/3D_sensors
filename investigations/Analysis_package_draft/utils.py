@@ -202,38 +202,25 @@ def fit_gaus(hist, tag, plot_fits = False):
     os.system("mkdir -p ./Fits/")
     nbins = 30
     y, x = np.histogram(hist, bins=nbins)
-    # x = np.array(x)
-    # y = np.array(y)
 
-    # mean = x[np.argmax(y)]
-    # std  = np.std(hist)
-
-    # mask = (hist>(mean-3*std)) & (hist<(mean+3*std) & (hist<110))
+    try:
+        params = curve_fit(gaus, x[0:nbins], y[0:nbins], p0=(np.mean(y), np.mean(hist), np.std(hist)))
+    except:
+        params = [[np.mean(y), np.mean(hist), np.std(hist)], [0,0,0], [0,0,0]] 
     
-    # y, x = np.histogram(hist[mask], bins=nbins)
-    # x = np.array(x)
-    # y = np.array(y)
-
-    # # mask = (x[0:nbins]>(mean-3*std)) & (x[0:nbins]<(mean+3*std))
-    # # print(len(x), len(y), np.max(y), mean, std)
-    # print(std, np.std(hist[mask]))
-    params = [[np.mean(y), np.mean(hist), np.std(hist)], [0,0,0], [0,0,0]] 
-    # params = curve_fit(gaus, x[0:nbins], y[0:nbins], p0=(np.mean(y), np.mean(hist), np.std(hist)))
-
     if (plot_fits):
         y_fit = [gaus(i, params[0][0], params[0][1], params[0][2]) for i in x[0:nbins]]
         fig, ax = plt.subplots(1, 1, figsize = (plot_size, plot_size))
         ax.hist(hist, bins = nbins, histtype="step")
         ax.plot(x[0:nbins], y_fit, color = "red", label = f"Mean: {np.round(params[0][1],3)}, std: {np.round(params[0][2],3)}")
-
         if ("amp" in tag):
             ax.set_xlabel("Amplitude [mV]")
         else:
             ax.set_xlabel("Timestamps [ns]")
-
         ax.set_ylabel("Number of events")
         plt.legend()
         fig.savefig(f"./Fits/{tag}.png")
+        plt.close(fig)
     
     # return np.mean(y), np.mean(hist), np.std(hist)
     
@@ -275,17 +262,35 @@ def timewalk_correction(DT, AMP, poly_degree, plotting = False, tag = ""):
 
     return DT_corr
 
-def amplitude_fraction(amp):
+def amplitude_fraction(amp, centers):
     frac = []
     indices = []
-    for i in range(len(amp)):
-        sorted = np.sort(amp[i])
-        sorted_index = np.argsort(amp[i])[-2::]
-        indices.append(sorted_index[-2::])
-        leading = sorted[-2::]
-        # print(leading)
-        frac.append(np.max(leading)/np.sum(leading))
-    return np.array(frac), indices
+    positions = []
+    sorted = np.sort(amp, axis = 1)
+    sorted_index = np.argsort(amp)[:, -2::]
+    indices = sorted_index[:, -2::]
+    leading = sorted[:, -2::]
+    frac = np.max(leading, axis = 1) / np.sum(leading, axis = 1)
+    leading_centers = [] 
+    for i in indices:
+        leading_centers.append(centers[i])
+    print(leading_centers)
+    print(leading)
+    leading_centers = np.array(leading_centers)
+    p = (np.sum(leading_centers * leading**2, axis = 1)) / (np.sum(leading**2, axis = 1))
+    positions = p
+    return np.array(frac), indices, positions
+
+# def amplitude_fraction(amp):
+#     frac = []
+#     indices = []
+#     for i in range(len(amp)):
+#         sorted = np.sort(amp[i])
+#         sorted_index = np.argsort(amp[i])[-2::]
+#         indices.append(sorted_index[-2::])
+#         leading = sorted[-2::]
+#         frac.append(np.max(leading)/np.sum(leading))
+#     return np.array(frac), indices
 
 def rec_x_position(frac, indices, algtm = "lina"): # loga
     if algtm == "lina":
@@ -300,28 +305,34 @@ def pos_frac_fit(pos, frac):
     plt.grid()
     plt.show()
 
-# def expected_resolution(amp, noise, dhdf, pitch = 100):
-#     leading_strips = np.sort(amp, axis=1)[:, -2::]
-#     # print(leading_strips)
-#     leading = np.max(leading_strips, axis = 1)
-#     subleading = np.min(leading_strips, axis = 1)
-
-#     print("----------> ", pitch, np.std(noise[np.argsort(amp)]), dhdf, np.sqrt(leading**2 + subleading**2), (leading + subleading)**2)
-
-#     expected_res = pitch * np.std(noise[np.argsort(amp)]) * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
-#     return expected_res
-
 def expected_resolution(amp, noise, dhdf, pitch = 100):
     leading_strips = np.sort(amp, axis=1)[:, -2::]
     leading = np.max(leading_strips, axis = 1)
     subleading = np.min(leading_strips, axis = 1)
-    print("----------> ", pitch, np.std(noise[np.argsort(amp)]), dhdf, np.sqrt(leading**2 + subleading**2), (leading + subleading)**2)
+    # print("----------> ", pitch, np.std(noise[np.argsort(amp)]), dhdf, np.sqrt(leading**2 + subleading**2), (leading + subleading)**2)
     expected_res = pitch * np.std(noise[np.argsort(amp)]) * dhdf * (np.sqrt(leading**2 + subleading**2) / (leading + subleading)**2)
     return expected_res
 
-def draw_grid(ax, center, width, pitch = 100):
-    x0 = (center - width/2)
-    upper_prediction = 60 # pitch / np.sqrt(12)
-    rect = matplotlib.patches.Rectangle((x0, 0), width = width, height = upper_prediction, color = "gray", alpha = 0.3)
+def draw_grid(ax, center, width, pitch = 100, height = 60):
+    x0 = (center - width/2000)
+    rect = matplotlib.patches.Rectangle((x0, 0), width = width/1000, height = height, color = "gray", alpha = 0.3)
     ax.add_patch(rect)
     return ax
+
+def reco_x_pos(fraction, center, inter_strip_dist = 40, rel = "lin"):
+    if rel == "lin":
+        reco_x = fraction*inter_strip_dist + center
+        return reco_x
+
+def get_impact_parameters(X_positions, centers):
+    impact_parameters = []
+    for c_i, c in enumerate(centers):
+        for x in X_positions:
+            if (c_i == 0):
+                if (x <= centers[c_i]):
+                    impact_parameters.append(c - x)
+            else:
+                if (x <= centers[c_i]) and (x > centers[c_i-1]):
+                    impact_parameters.append(c - x)
+    print(len(X_positions), len(impact_parameters))
+    return impact_parameters
