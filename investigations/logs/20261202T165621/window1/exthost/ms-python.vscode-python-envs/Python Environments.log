@@ -148,3 +148,27 @@
 2026-12-02 16:56:36.399 [info] Poetry executable not found
 2026-12-02 16:56:36.545 [info] Pipenv not found via settings, cache, or PATH
 2026-12-02 16:56:36.604 [info] Environment discovery complete: 2 environments found (Global: 1, venv: 1)
+2026-12-02 17:00:26.119 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:00:26.138 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:00:26.179 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:00:26.192 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:00:26.211 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:00:26.241 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:29.022 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:29.038 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:29.071 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:29.124 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:29.148 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:29.175 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:37.288 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:37.298 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:37.309 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:37.320 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:37.332 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:03:37.342 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:40:04.016 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:40:04.028 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:40:04.040 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:40:04.051 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:40:04.071 [info] Resolved Python Environment /usr/bin/python3
+2026-12-02 17:40:04.085 [info] Resolved Python Environment /usr/bin/python3

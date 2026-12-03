@@ -24,3 +24,4 @@
 2026-12-02 16:56:33.256 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
 2026-12-02 16:56:33.256 [info] shell: bash
 2026-12-02 16:56:36.607 [info] Native locator: Refresh finished in 7331 ms
+2026-12-02 17:01:35.195 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb]:  /home/daq/my_venv/bin/python

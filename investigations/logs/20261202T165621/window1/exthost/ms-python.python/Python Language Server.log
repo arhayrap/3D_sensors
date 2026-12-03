@@ -47,3 +47,58 @@
 2026-12-02 16:56:41.647 [info] (3140526): FG(investigations): IDX(investigations): Indexing finished(5).
 2026-12-02 16:56:42.874 [info] (3140526): BG(investigations): Long operation: SemanticTokens range 23:0 - 115:10 at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W5sZmlsZQ%3D%3D (2388ms)
 2026-12-02 16:56:45.637 [info] (3140526): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2736ms)
+2026-12-02 17:00:28.142 [info] (3140526): FG(investigations): IDX(investigations): Indexer background runner(6) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-02 17:00:28.396 [info] (3140526): FG(investigations): IDX(investigations): Indexing(6) started
+2026-12-02 17:00:29.392 [info] (3140526): FG(investigations): IDX(investigations): scanned(6) 116 files over 1 exec env
+2026-12-02 17:00:30.313 [info] (3140526): FG(investigations): IDX(investigations): indexed(6) 116 files over 1 exec env
+2026-12-02 17:00:30.409 [info] (3140526): FG(investigations): IDX(investigations): Indexing finished(6).
+2026-12-02 17:02:12.871 [info] (3140526): BG(investigations): Long operation: SemanticTokens range 0:0 - 74:46 at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2266ms)
+2026-12-02 17:02:47.286 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3104ms)
+2026-12-02 17:03:32.657 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3354ms)
+2026-12-02 17:03:46.010 [info] (3140526): Starting service instance "<default>" for workspace ""
+2026-12-02 17:03:46.013 [info] (3140526): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into ...
+2026-12-02 17:03:46.082 [info] (3140526): FG(<default>): Setting environmentName for service "<default>": "Python 3.14.4"
+2026-12-02 17:03:46.083 [info] (3140526): FG(<default>): Setting pythonPath for service "<default>": "/usr/bin/python3"
+2026-12-02 17:03:46.084 [info] (3140526): FG(<default>): No include entries specified; assuming /<default workspace root>
+2026-12-02 17:03:46.085 [info] (3140526): FG(<default>): Auto-excluding **/node_modules
+2026-12-02 17:03:46.086 [info] (3140526): FG(<default>): Auto-excluding **/__pycache__
+2026-12-02 17:03:46.086 [info] (3140526): FG(<default>): Auto-excluding **/.*
+2026-12-02 17:03:46.087 [info] (3140526): FG(<default>): Auto-excluding **/__editable__.*
+2026-12-02 17:03:46.136 [info] (3140526): FG(<default>): Assuming Python version 3.14.4.final.0
+2026-12-02 17:03:46.278 [error] (3140526): FG(<default>): File or directory "/<default workspace root>" does not exist.
+2026-12-02 17:03:46.278 [info] (3140526): FG(<default>): No source files found.
+2026-12-02 17:03:46.972 [info] (3140526): PQ(<default>): Priority queue background worker(8) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-02 17:03:46.977 [info] (3140526): PQ(<default>): Priority queue background worker(8) started
+2026-12-02 17:03:50.705 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2872ms)
+2026-12-02 17:04:59.759 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2677ms)
+2026-12-02 17:05:05.221 [info] (3140526): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796252699763 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2694ms)
+2026-12-02 17:05:09.935 [info] (3140526): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796252699763 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2341ms)
+2026-12-02 17:05:26.901 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (3142ms)
+2026-12-02 17:05:30.952 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2302ms)
+2026-12-02 17:05:40.532 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2508ms)
+2026-12-02 17:05:44.154 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2352ms)
+2026-12-02 17:05:46.832 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2618ms)
+2026-12-02 17:06:09.893 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2574ms)
+2026-12-02 17:06:12.721 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2781ms)
+2026-12-02 17:06:16.405 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2693ms)
+2026-12-02 17:06:16.451 [error] Request textDocument/codeAction failed.
+  Message: Request textDocument/codeAction failed with message: request cancelled
+  Code: -32603 
+2026-12-02 17:06:19.503 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3053ms)
+2026-12-02 17:06:22.980 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2593ms)
+2026-12-02 17:06:25.548 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2526ms)
+2026-12-02 17:06:29.034 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2619ms)
+2026-12-02 17:06:32.190 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2316ms)
+2026-12-02 17:06:36.445 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2671ms)
+2026-12-02 17:06:53.501 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2650ms)
+2026-12-02 17:07:06.799 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2751ms)
+2026-12-02 17:09:25.002 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3258ms)
+2026-12-02 17:09:30.591 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2525ms)
+2026-12-02 17:10:20.077 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2099ms)
+2026-12-02 17:12:00.258 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2163ms)
+2026-12-02 17:12:57.835 [error] Request textDocument/codeAction failed.
+  Message: Request textDocument/codeAction failed with message: request cancelled
+  Code: -32603 
+2026-12-02 17:14:59.020 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2237ms)
+2026-12-02 17:35:04.545 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2703ms)
+2026-12-02 17:58:50.565 [info] (3140526): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2786ms)

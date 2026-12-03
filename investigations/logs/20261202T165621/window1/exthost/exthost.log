@@ -35,3 +35,16 @@
 2026-12-02 16:57:37.250 [warning] [Decorations] CAPPING events from decorations provider vscode.git 670
 2026-12-02 16:57:42.417 [warning] [Decorations] CAPPING events from decorations provider vscode.git 670
 2026-12-02 16:57:47.589 [warning] [Decorations] CAPPING events from decorations provider vscode.git 670
+2026-12-02 17:00:20.582 [warning] [Decorations] CAPPING events from decorations provider vscode.git 670
+2026-12-02 17:06:16.452 [error] [ms-python.vscode-pylance] provider FAILED
+2026-12-02 17:06:16.453 [error] Error: Request textDocument/codeAction failed with message: request cancelled
+	at handleResponse (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:16:418)
+	at handleMessage (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:15:1121299)
+	at Immediate.<anonymous> (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:15:1120770)
+	at process.processImmediate (node:internal/timers:574:21)
+2026-12-02 17:12:57.836 [error] [ms-python.vscode-pylance] provider FAILED
+2026-12-02 17:12:57.836 [error] Error: Request textDocument/codeAction failed with message: request cancelled
+	at handleResponse (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:16:418)
+	at handleMessage (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:15:1121299)
+	at Immediate.<anonymous> (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:15:1120770)
+	at process.processImmediate (node:internal/timers:574:21)
