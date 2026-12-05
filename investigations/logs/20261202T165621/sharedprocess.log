@@ -1,0 +1,7 @@
+2026-12-04 04:56:32.925 [info] Getting Manifest... ms-python.vscode-python-envs
+2026-12-04 04:56:33.301 [info] Installing extension: ms-python.vscode-python-envs {"productVersion":{"version":"1.149.0","date":"2026-12-01T22:53:07.583Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/root/.vscode/extensions/extensions.json","path":"/root/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false}
+2026-12-04 04:56:36.338 [info] Extension signature verification result for ms-python.vscode-python-envs: Success. Internal Code: 0. Executed: true. Duration: 1959ms.
+2026-12-04 04:56:37.176 [info] Extracted extension to file:///root/.vscode/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64: ms-python.vscode-python-envs
+2026-12-04 04:56:37.253 [info] Renamed to /root/.vscode/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64
+2026-12-04 04:56:37.335 [info] Marked extension as removed ms-python.vscode-python-envs-1.44.0-linux-x64
+2026-12-04 04:56:37.349 [info] Extension installed successfully: ms-python.vscode-python-envs vscode-userdata:/root/.vscode/extensions/extensions.json

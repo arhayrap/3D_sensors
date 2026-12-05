@@ -1,0 +1,73 @@
+2026-12-04 15:20:57.789 [info] Python-envs extension version: 1.46.0
+2026-12-04 15:20:57.789 [info] 
+=== Python Envs Configuration Levels ===
+2026-12-04 15:20:57.789 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-12-04 15:20:57.789 [info] Python API: Projects changed. Added: 1, Removed: 0
+2026-12-04 15:20:57.789 [info] [pet] Starting Python Locator /root/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python-env-tools/bin/pet server
+2026-12-04 15:20:57.789 [info] Registering conda manager (environments will be discovered lazily)
+2026-12-04 15:20:57.789 [info] Registering pyenv manager (environments will be discovered lazily)
+2026-12-04 15:20:57.789 [info] Registering pipenv manager (environments will be discovered lazily)
+2026-12-04 15:20:57.789 [info] Registering poetry manager (environments will be discovered lazily)
+2026-12-04 15:20:57.789 [info] [interpreterSelection] Applying initial environment selection for 1 workspace folder(s)
+2026-12-04 15:20:57.789 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/daq/3D_sensors/investigations"],"environmentDirectories":["/home/daq/3D_sensors/investigations/.venv","/home/daq/3D_sensors/investigations/*/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/daq/3D_sensors/investigations/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-12-04 15:20:58.109 [info] Refreshing Pyenv Environments
+2026-12-04 15:20:58.109 [info] Refreshing pyenv environments
+2026-12-04 15:20:58.109 [info] Refreshing Pipenv Environments
+2026-12-04 15:20:58.109 [info] Refreshing pipenv environments
+2026-12-04 15:20:58.109 [info] Refreshing Poetry Environments
+2026-12-04 15:20:58.109 [info] Refreshing poetry environments
+2026-12-04 15:20:58.109 [info] Refreshing Conda Environments
+2026-12-04 15:20:58.109 [info] Refreshing conda environments (hardRefresh=true)
+2026-12-04 15:20:58.735 [info] Discovered env: /usr/bin/python3
+2026-12-04 15:20:59.007 [info] Unable to determine Conda version: Conda not found
+2026-12-04 15:20:59.009 [info] Pipenv not found via settings, cache, or PATH
+2026-12-04 15:20:59.200 [info] Discovered env: /home/daq/my_venv/bin/python
+2026-12-04 15:20:59.274 [info] Resolved environment during PET refresh: /home/daq/my_venv/bin/python
+2026-12-04 15:21:01.027 [info] Resolved Python Environment /usr/bin/python3
+2026-12-04 15:21:01.131 [info] Resolved Python Environment /usr/bin/python3
+2026-12-04 15:21:01.156 [info] Refreshing pyenv environments
+2026-12-04 15:21:02.004 [info] Found venv environment: my_venv (3.14.4)
+2026-12-04 15:21:02.007 [info] Found venv environment: my_venv (3.14.4)
+2026-12-04 15:21:02.009 [info] [SYS_SET] scope=/home/daq/3D_sensors/investigations, project=/home/daq/3D_sensors/investigations, normalizedKey=/home/daq/3D_sensors/investigations, env=Python 3.14.4-m6crr2vbtui
+2026-12-04 15:21:02.055 [info] Pipenv not found via settings, cache, or PATH
+2026-12-04 15:21:02.056 [info] Found 0 pipenv environments
+2026-12-04 15:21:02.057 [warning] No conda manager found in native finder data
+2026-12-04 15:21:02.057 [warning] No conda manager found in native finder data
+2026-12-04 15:21:02.250 [info] Poetry executable not found
+2026-12-04 15:21:02.256 [info] Python API: Changed environment from undefined to Python 3.14.4 for: /home/daq/3D_sensors/investigations
+2026-12-04 15:21:02.256 [info] Internal: Changed environment from undefined to Python 3.14.4 for: /home/daq/3D_sensors/investigations
+2026-12-04 15:21:02.257 [info] [interpreterSelection] investigations: Python 3.14.4 (source: autoDiscovery)
+2026-12-04 15:21:02.257 [info] [interpreterSelection] Workspace env resolved, deferring global scope to background
+2026-12-04 15:21:02.391 [info] Python API: Changed environment from undefined to Python 3.14.4 for: global
+2026-12-04 15:21:02.391 [info] Internal: Changed environment from undefined to Python 3.14.4 for: global
+2026-12-04 15:21:02.391 [info] [interpreterSelection] global: Python 3.14.4 (source: autoDiscovery)
+2026-12-04 15:21:02.492 [info] Pipenv not found via settings, cache, or PATH
+2026-12-04 15:21:02.493 [info] Refreshing pipenv environments
+2026-12-04 15:21:02.493 [info] Refreshing conda environments (hardRefresh=false)
+2026-12-04 15:21:02.496 [info] Refreshing poetry environments
+2026-12-04 15:21:02.537 [info] Resolved Python Environment /usr/bin/python3
+2026-12-04 15:21:02.574 [info] Pipenv not found via settings, cache, or PATH
+2026-12-04 15:21:02.574 [info] Found 0 pipenv environments
+2026-12-04 15:21:02.575 [warning] No conda manager found in native finder data
+2026-12-04 15:21:02.575 [warning] No conda manager found in native finder data
+2026-12-04 15:21:02.660 [info] Poetry executable not found
+2026-12-04 15:21:02.726 [info] Pipenv not found via settings, cache, or PATH
+2026-12-04 15:21:02.730 [info] Conda not found, conda features will be inactive.
+2026-12-04 15:21:02.739 [info] Environment discovery complete: 2 environments found (Global: 1, venv: 1)
+2026-12-04 15:21:02.794 [info] Resolved Python Environment /usr/bin/python3
+2026-12-04 15:21:02.814 [info] Resolved Python Environment /usr/bin/python3
+2026-12-04 15:21:02.826 [info] Resolved Python Environment /usr/bin/python3

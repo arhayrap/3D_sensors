@@ -1806,3 +1806,737 @@ Workspace folder /home/daq/3D_sensors/investigations
     '\x1B[31mIndexError\x1B[39m: too many indices for array: array is 1-dimensional, but 2 were indexed'
   ]
 }
+10:07:43.418 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb' (disableUI=true)
+10:07:44.668 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+10:07:44.710 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+10:07:44.742 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v31fd7fef1b7f25727ab30ee881cf58d32dea0bc61.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+10:07:51.885 [info] Kernel successfully started
+10:08:47.455 [warn] Cell completed with errors [Iu [Error]: only integer scalar arrays can be converted to a scalar index
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'only integer scalar arrays can be converted to a scalar index',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[3]\x1B[39m\x1B[32m, line 18\x1B[39m\n' +
+      '\x1B[32m     14\x1B[39m print(X_range)\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m     16\x1B[39m file_selection = (X_range > \x1B[32m40.2\x1B[39m) & (X_range < \x1B[32m40.5\x1B[39m)\n' +
+      '\x1B[32m     17\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m18\x1B[39m files = files[file_selection]\n' +
+      '\x1B[32m     19\x1B[39m X_range = X_range[file_selection]\n' +
+      '\x1B[32m     20\x1B[39m Y_range = Y_range[file_selection]\n' +
+      '\x1B[32m     21\x1B[39m Z_range = Z_range[file_selection]\n',
+    '\x1B[31mTypeError\x1B[39m: only integer scalar arrays can be converted to a scalar index'
+  ]
+}
+10:13:19.964 [info] Restart requested /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb
+10:13:20.336 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+10:13:20.824 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3b8c94214bd599140e08ffc1fc8f662b62451d79a.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+10:13:21.703 [info] Restarted e778b5f2-7cd5-465d-9bf0-e0c8913fa18d
+10:15:20.308 [warn] Cell completed with errors [Iu [Error]: `ydata` must not be empty!
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: '`ydata` must not be empty!',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[8]\x1B[39m\x1B[32m, line 43\x1B[39m\n' +
+      '\x1B[32m     39\x1B[39m \n' +
+      '\x1B[32m     40\x1B[39m     print(amp_ratio)\n' +
+      '\x1B[32m     41\x1B[39m     print(r, peak_range_sel)\n' +
+      '\x1B[32m     42\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m43\x1B[39m     p = curve_fit(poly2, total_range[peak_range_sel], mean_amps[i][peak_range_sel]) \x1B[38;5;66;03m# np.polyfit(total_range[peak_range_sel], mean_amps[i][peak_range_sel], 2)\x1B[39;00m\n' +
+      '\x1B[32m     44\x1B[39m     fit_y = np.array([poly2(x, p[\x1B[32m0\x1B[39m][\x1B[32m0\x1B[39m], p[\x1B[32m0\x1B[39m][\x1B[32m1\x1B[39m], p[\x1B[32m0\x1B[39m][\x1B[32m2\x1B[39m]) \x1B[38;5;28;01mfor\x1B[39;00m x \x1B[38;5;28;01min\x1B[39;00m total_range[peak_range_sel]]) \x1B[38;5;66;03m# np.polyval(p, total_range[peak_range_sel])\x1B[39;00m\n' +
+      '\x1B[32m     45\x1B[39m     center = np.max(fit_y)\n' +
+      '\x1B[32m     46\x1B[39m     centers.append(center)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/scipy/optimize/_minpack_py.py:952\x1B[39m, in \x1B[36mcurve_fit\x1B[39m\x1B[34m(f, xdata, ydata, p0, sigma, absolute_sigma, check_finite, bounds, method, jac, full_output, nan_policy, **kwargs)\x1B[39m\n' +
+      '\x1B[32m    949\x1B[39m         xdata = np.asarray(xdata, \x1B[38;5;28mfloat\x1B[39m)\n' +
+      '\x1B[32m    951\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m ydata.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m952\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33m`ydata` must not be empty!\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    954\x1B[39m \x1B[38;5;66;03m# nan handling is needed only if check_finite is False because if True,\x1B[39;00m\n' +
+      "\x1B[32m    955\x1B[39m \x1B[38;5;66;03m# the x-y data are already checked, and they don't contain nans.\x1B[39;00m\n" +
+      '\x1B[32m    956\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m check_finite \x1B[38;5;129;01mand\x1B[39;00m nan_policy \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n',
+    '\x1B[31mValueError\x1B[39m: `ydata` must not be empty!'
+  ]
+}
+10:17:31.961 [warn] Cell completed with errors [Iu [Error]: name 'fit_y' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'fit_y' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[9]\x1B[39m\x1B[32m, line 50\x1B[39m\n' +
+      '\x1B[32m     46\x1B[39m     \x1B[38;5;28;01mexcept\x1B[39;00m:\n' +
+      '\x1B[32m     47\x1B[39m         center = assumed_mean\n' +
+      '\x1B[32m     48\x1B[39m \n' +
+      '\x1B[32m     49\x1B[39m     centers.append(center)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m50\x1B[39m     center_positions.append(total_range[peak_range_sel][np.argmax(fit_y)])\n' +
+      '\x1B[32m     51\x1B[39m \n' +
+      "\x1B[32m     52\x1B[39m     ax.scatter(total_range[peak_range_sel][np.argmax(fit_y)], [center], marker = \x1B[33m'd'\x1B[39m, color = colors[i])\n" +
+      '\x1B[32m     53\x1B[39m     ax.plot([total_range[peak_range_sel][np.argmax(fit_y)], total_range[peak_range_sel][np.argmax(fit_y)]], [\x1B[32m0\x1B[39m, \x1B[32m60\x1B[39m], \x1B[33m"--"\x1B[39m, color = colors[i])\n',
+    "\x1B[31mNameError\x1B[39m: name 'fit_y' is not defined"
+  ]
+}
+10:19:31.229 [warn] Cell completed with errors [Iu [Error]: name 'fit_y' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'fit_y' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[10]\x1B[39m\x1B[32m, line 54\x1B[39m\n' +
+      '\x1B[32m     50\x1B[39m \n' +
+      '\x1B[32m     51\x1B[39m     centers.append(center)\n' +
+      '\x1B[32m     52\x1B[39m     center_positions.append(center_position)\n' +
+      '\x1B[32m     53\x1B[39m \n' +
+      "\x1B[32m---> \x1B[39m\x1B[32m54\x1B[39m     ax.scatter(total_range[peak_range_sel][np.argmax(fit_y)], [center], marker = \x1B[33m'd'\x1B[39m, color = colors[i])\n" +
+      '\x1B[32m     55\x1B[39m     ax.plot([total_range[peak_range_sel][np.argmax(fit_y)], total_range[peak_range_sel][np.argmax(fit_y)]], [\x1B[32m0\x1B[39m, \x1B[32m60\x1B[39m], \x1B[33m"--"\x1B[39m, color = colors[i])\n' +
+      '\x1B[32m     56\x1B[39m \n' +
+      '\x1B[32m     57\x1B[39m     \x1B[38;5;66;03m# ax.plot([total_range[peak_range_sel][np.argmax(fit_y)], total_range[peak_range_sel][np.argmax(fit_y)]], [0, 60], "--", color = colors[i])\x1B[39;00m\n',
+    "\x1B[31mNameError\x1B[39m: name 'fit_y' is not defined"
+  ]
+}
+10:22:52.775 [warn] Cell completed with errors [Iu [Error]: list indices must be integers or slices, not tuple
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'list indices must be integers or slices, not tuple',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[13]\x1B[39m\x1B[32m, line 1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m1\x1B[39m center_positions[\x1B[32m3\x1B[39m, \x1B[32m4\x1B[39m]\n',
+    '\x1B[31mTypeError\x1B[39m: list indices must be integers or slices, not tuple'
+  ]
+}
+10:22:59.120 [warn] Cell completed with errors [Iu [Error]: list indices must be integers or slices, not list
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'list indices must be integers or slices, not list',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[14]\x1B[39m\x1B[32m, line 1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m1\x1B[39m center_positions[[\x1B[32m3\x1B[39m, \x1B[32m4\x1B[39m]]\n',
+    '\x1B[31mTypeError\x1B[39m: list indices must be integers or slices, not list'
+  ]
+}
+10:31:07.926 [warn] Cell completed with errors [Iu [Error]: 'dict' object has no attribute 'time'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'AttributeError',
+  evalue: "'dict' object has no attribute 'time'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mAttributeError\x1B[39m                            Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[17]\x1B[39m\x1B[32m, line 16\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m predicted_positions = {}\n' +
+      '\x1B[32m     13\x1B[39m indices = {}\n' +
+      '\x1B[32m     14\x1B[39m \n' +
+      '\x1B[32m     15\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m key_i, key \x1B[38;5;28;01min\x1B[39;00m enumerate(keys[sort]):\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m16\x1B[39m     start = time.time()\n' +
+      '\x1B[32m     17\x1B[39m     frac, index, positions = amplitude_fraction(amp[key][:, \x1B[32m0\x1B[39m:\x1B[32m7\x1B[39m], np.array(center_positions))\n' +
+      '\x1B[32m     18\x1B[39m     predicted_positions[key] = positions\n' +
+      '\x1B[32m     19\x1B[39m     indices[key] = index\n',
+    "\x1B[31mAttributeError\x1B[39m: 'dict' object has no attribute 'time'"
+  ]
+}
+10:32:24.399 [info] Disposing request as the cell (-1) was deleted /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb
+10:32:24.399 [info] Disposing request as the cell (-1) was deleted /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb
+10:33:18.165 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[22]\x1B[39m\x1B[32m, line 12\x1B[39m\n' +
+      '\x1B[32m      8\x1B[39m fractions_err = np.array(fractions_err)\n' +
+      '\x1B[32m      9\x1B[39m \n' +
+      '\x1B[32m     10\x1B[39m mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[-\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m     11\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m12\x1B[39m ax.errorbar(X_positions[indices][mask], fractions[mask], fractions_err[mask], marker = \x1B[33m"o"\x1B[39m)\n' +
+      '\x1B[32m     13\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m1.0\x1B[39m)\n' +
+      '\x1B[32m     14\x1B[39m ax.set_ylabel(\x1B[33m"Amplitude ratio"\x1B[39m)\n' +
+      '\x1B[32m     15\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74'
+  ]
+}
+10:36:09.311 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[23]\x1B[39m\x1B[32m, line 14\x1B[39m\n' +
+      '\x1B[32m     10\x1B[39m mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[-\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m     11\x1B[39m \n' +
+      '\x1B[32m     12\x1B[39m print(np.sum(mask))\n' +
+      '\x1B[32m     13\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m14\x1B[39m ax.errorbar(X_positions[indices][mask], fractions[mask], fractions_err[mask], marker = \x1B[33m"o"\x1B[39m)\n' +
+      '\x1B[32m     15\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m1.0\x1B[39m)\n' +
+      '\x1B[32m     16\x1B[39m ax.set_ylabel(\x1B[33m"Amplitude ratio"\x1B[39m)\n' +
+      '\x1B[32m     17\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74'
+  ]
+}
+10:36:39.746 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[24]\x1B[39m\x1B[32m, line 16\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m print(fractions)\n' +
+      '\x1B[32m     13\x1B[39m print(fractions_err)\n' +
+      '\x1B[32m     14\x1B[39m print(np.sum(mask))\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m16\x1B[39m ax.errorbar(X_positions[indices][mask], fractions[mask], fractions_err[mask], marker = \x1B[33m"o"\x1B[39m)\n' +
+      '\x1B[32m     17\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m1.0\x1B[39m)\n' +
+      '\x1B[32m     18\x1B[39m ax.set_ylabel(\x1B[33m"Amplitude ratio"\x1B[39m)\n' +
+      '\x1B[32m     19\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 0 but size of corresponding boolean axis is 74'
+  ]
+}
+10:38:49.114 [warn] Cell completed with errors [Iu [Error]: too many indices for array: array is 1-dimensional, but 2 were indexed
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'too many indices for array: array is 1-dimensional, but 2 were indexed',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[29]\x1B[39m\x1B[32m, line 5\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m mask = (X_range>\x1B[32m0\x1B[39m)\n' +
+      '\x1B[32m      2\x1B[39m X_positions = np.array(X_range[mask])\n' +
+      '\x1B[32m      3\x1B[39m impact_parameter = []\n' +
+      '\x1B[32m      4\x1B[39m indices = np.argsort(X_positions)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m5\x1B[39m fractions = np.array(fractions)[:, \x1B[32m0\x1B[39m]\n' +
+      '\x1B[32m      6\x1B[39m \n' +
+      '\x1B[32m      7\x1B[39m position_mask = (X_positions[indices]<\x1B[32m39.93\x1B[39m) \x1B[38;5;66;03m# 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      8\x1B[39m \n',
+    '\x1B[31mIndexError\x1B[39m: too many indices for array: array is 1-dimensional, but 2 were indexed'
+  ]
+}
+10:39:15.670 [warn] Cell completed with errors [Iu [Error]: too many indices for array: array is 1-dimensional, but 2 were indexed
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'too many indices for array: array is 1-dimensional, but 2 were indexed',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[30]\x1B[39m\x1B[32m, line 5\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m mask = (X_range>\x1B[32m0\x1B[39m)\n' +
+      '\x1B[32m      2\x1B[39m X_positions = np.array(X_range[mask])\n' +
+      '\x1B[32m      3\x1B[39m impact_parameter = []\n' +
+      '\x1B[32m      4\x1B[39m indices = np.argsort(X_positions)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m5\x1B[39m fractions = np.array(fractions)[:, \x1B[32m0\x1B[39m]\n' +
+      '\x1B[32m      6\x1B[39m \n' +
+      '\x1B[32m      7\x1B[39m position_mask = (X_positions[indices]<\x1B[32m40.45\x1B[39m) \x1B[38;5;66;03m# 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      8\x1B[39m \n',
+    '\x1B[31mIndexError\x1B[39m: too many indices for array: array is 1-dimensional, but 2 were indexed'
+  ]
+}
+10:43:09.584 [warn] Cell completed with errors [Iu [Error]: too many indices for array: array is 1-dimensional, but 2 were indexed
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'too many indices for array: array is 1-dimensional, but 2 were indexed',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[36]\x1B[39m\x1B[32m, line 3\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m X_positions = np.array(X_range)\n' +
+      '\x1B[32m      2\x1B[39m indices = np.argsort(X_positions)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m3\x1B[39m fractions = np.array(fractions)[:, \x1B[32m0\x1B[39m]\n' +
+      '\x1B[32m      4\x1B[39m \n' +
+      '\x1B[32m      5\x1B[39m position_mask = (X_positions[indices]>\x1B[32m40.45\x1B[39m) \x1B[38;5;66;03m# 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m \n',
+    '\x1B[31mIndexError\x1B[39m: too many indices for array: array is 1-dimensional, but 2 were indexed'
+  ]
+}
+10:45:07.054 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[40]\x1B[39m\x1B[32m, line 8\x1B[39m\n' +
+      '\x1B[32m      4\x1B[39m \n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m8\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m \n' +
+      '\x1B[32m     10\x1B[39m print(params)\n' +
+      '\x1B[32m     11\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:45:23.345 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[41]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m print(position_mask)\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m print(params)\n' +
+      '\x1B[32m     12\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:46:13.798 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[42]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m print(center_positions[\x1B[32m0\x1B[39m], center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m print(params)\n' +
+      '\x1B[32m     12\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:46:29.534 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[43]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m print(X_positions[indices], center_positions[\x1B[32m0\x1B[39m], center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m print(params)\n' +
+      '\x1B[32m     12\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:46:50.062 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[44]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m print(X_positions[indices], center_positions[\x1B[32m4\x1B[39m], center_positions[\x1B[32m5\x1B[39m])\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m print(params)\n' +
+      '\x1B[32m     12\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:47:01.282 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[45]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m print(X_positions[indices], center_positions[\x1B[32m3\x1B[39m], center_positions[\x1B[32m4\x1B[39m])\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m print(params)\n' +
+      '\x1B[32m     12\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:47:21.489 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[46]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m print(X_positions[indices][position_mask], center_positions[\x1B[32m3\x1B[39m], center_positions[\x1B[32m4\x1B[39m])\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m print(params)\n' +
+      '\x1B[32m     12\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:47:35.238 [warn] Cell completed with errors [Iu [Error]: only 0-dimensional arrays can be converted to Python scalars
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'only 0-dimensional arrays can be converted to Python scalars',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[47]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m print(X_positions[indices][position_mask], center_positions[\x1B[32m3\x1B[39m], center_positions[\x1B[32m4\x1B[39m])\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m params = np.polyfit(X_positions[indices], X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m print(params)\n' +
+      '\x1B[32m     12\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:637\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    460\x1B[39m \x1B[38;5;129m@array_function_dispatch\x1B[39m(_polyfit_dispatcher)\n' +
+      '\x1B[32m    461\x1B[39m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[34mpolyfit\x1B[39m(x, y, deg, rcond=\x1B[38;5;28;01mNone\x1B[39;00m, full=\x1B[38;5;28;01mFalse\x1B[39;00m, w=\x1B[38;5;28;01mNone\x1B[39;00m, cov=\x1B[38;5;28;01mFalse\x1B[39;00m):\n' +
+      '\x1B[32m    462\x1B[39m \x1B[38;5;250m    \x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m    463\x1B[39m \x1B[33;03m    Least squares polynomial fit.\x1B[39;00m\n' +
+      '\x1B[32m    464\x1B[39m \n' +
+      '\x1B[32m   (...)\x1B[39m\x1B[32m    635\x1B[39m \n' +
+      '\x1B[32m    636\x1B[39m \x1B[33;03m    """\x1B[39;00m\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m637\x1B[39m     order = \x1B[30;43mint\x1B[39;49m\x1B[30;43m(\x1B[39;49m\x1B[30;43mdeg\x1B[39;49m\x1B[30;43m)\x1B[39;49m + \x1B[32m1\x1B[39m\n' +
+      '\x1B[32m    638\x1B[39m     x = NX.asarray(x) + \x1B[32m0.0\x1B[39m\n' +
+      '\x1B[32m    639\x1B[39m     y = NX.asarray(y) + \x1B[32m0.0\x1B[39m\n',
+    '\x1B[31mTypeError\x1B[39m: only 0-dimensional arrays can be converted to Python scalars'
+  ]
+}
+10:48:01.935 [warn] Cell completed with errors [Iu [Error]: expected non-empty vector for x
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'TypeError',
+  evalue: 'expected non-empty vector for x',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[48]\x1B[39m\x1B[32m, line 9\x1B[39m\n' +
+      '\x1B[32m      5\x1B[39m \x1B[38;5;66;03m# position_mask = (X_positions[indices]>40.45) # 40.0)\x1B[39;00m\n' +
+      '\x1B[32m      6\x1B[39m position_mask = (X_positions[indices]>center_positions[\x1B[32m0\x1B[39m]) & (X_positions[indices]<center_positions[\x1B[32m1\x1B[39m])\n' +
+      '\x1B[32m      7\x1B[39m print(X_positions[indices], X_positions[indices][position_mask], center_positions[\x1B[32m3\x1B[39m], center_positions[\x1B[32m4\x1B[39m])\n' +
+      '\x1B[32m      8\x1B[39m \n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m9\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     10\x1B[39m \n' +
+      '\x1B[32m     11\x1B[39m print(params)\n' +
+      '\x1B[32m     12\x1B[39m \n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py:647\x1B[39m, in \x1B[36mpolyfit\x1B[39m\x1B[34m(x, y, deg, rcond, full, w, cov)\x1B[39m\n' +
+      '\x1B[32m    645\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    646\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.size == \x1B[32m0\x1B[39m:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m647\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected non-empty vector for x\x1B[39m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    648\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m y.ndim < \x1B[32m1\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    649\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mTypeError\x1B[39;00m(\x1B[33m"\x1B[39m\x1B[33mexpected 1D or 2D array for y\x1B[39m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mTypeError\x1B[39m: expected non-empty vector for x'
+  ]
+}
+10:52:16.206 [warn] Cell completed with errors [Iu [Error]: name 'mean_sigma_x' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'mean_sigma_x' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[54]\x1B[39m\x1B[32m, line 4\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m fig, ax = plt.subplots(\x1B[32m1\x1B[39m, \x1B[32m1\x1B[39m, figsize = (plot_size*\x1B[32m3\x1B[39m/\x1B[32m4\x1B[39m, plot_size*\x1B[32m3\x1B[39m/\x1B[32m4\x1B[39m))\n' +
+      '\x1B[32m      2\x1B[39m \n' +
+      '\x1B[32m      3\x1B[39m ax.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m, label = \x1B[33m"P/sqrt(12)"\x1B[39m)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m4\x1B[39m ax.plot(X_positions[indices], mean_sigma_x, \x1B[33m"o--"\x1B[39m, color = \x1B[33m"black"\x1B[39m, label = \x1B[33m"Estimated resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      5\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m35\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m ax.set_ylabel(\x1B[33m"Spatial resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n',
+    "\x1B[31mNameError\x1B[39m: name 'mean_sigma_x' is not defined"
+  ]
+}
+10:52:20.941 [warn] Cell completed with errors [Iu [Error]: name 'sigma_x' is not defined
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'sigma_x' is not defined",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mNameError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[55]\x1B[39m\x1B[32m, line 3\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m dhdf = np.abs(params[\x1B[32m0\x1B[39m])\n' +
+      '\x1B[32m      2\x1B[39m mean_sigma_x = []\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m3\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m key_i, key \x1B[38;5;28;01min\x1B[39;00m enumerate(sigma_x):\n' +
+      '\x1B[32m      4\x1B[39m     print(np.mean(sigma_x[key_i]))\n' +
+      '\x1B[32m      5\x1B[39m     fit = fit_gaus(sigma_x[key_i], \x1B[33m"expected_resolution"\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m     print(fit)\n',
+    "\x1B[31mNameError\x1B[39m: name 'sigma_x' is not defined"
+  ]
+}
+10:52:23.458 [warn] Cell completed with errors [Iu [Error]: x and y must have same first dimension, but have shapes (74,) and (0,)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'x and y must have same first dimension, but have shapes (74,) and (0,)',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[56]\x1B[39m\x1B[32m, line 4\x1B[39m\n' +
+      '\x1B[32m      1\x1B[39m fig, ax = plt.subplots(\x1B[32m1\x1B[39m, \x1B[32m1\x1B[39m, figsize = (plot_size*\x1B[32m3\x1B[39m/\x1B[32m4\x1B[39m, plot_size*\x1B[32m3\x1B[39m/\x1B[32m4\x1B[39m))\n' +
+      '\x1B[32m      2\x1B[39m \n' +
+      '\x1B[32m      3\x1B[39m ax.plot([np.min(X_positions[indices]), np.max(X_positions[indices])], [\x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m), \x1B[32m100.0\x1B[39m/np.sqrt(\x1B[32m12\x1B[39m)], \x1B[33m"--"\x1B[39m, color = \x1B[33m"black"\x1B[39m, label = \x1B[33m"P/sqrt(12)"\x1B[39m)\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m4\x1B[39m ax.plot(X_positions[indices], mean_sigma_x, \x1B[33m"o--"\x1B[39m, color = \x1B[33m"black"\x1B[39m, label = \x1B[33m"Estimated resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      5\x1B[39m ax.set_ylim(\x1B[32m0\x1B[39m, \x1B[32m35\x1B[39m)\n' +
+      '\x1B[32m      6\x1B[39m ax.set_ylabel(\x1B[33m"Spatial resolution [um]"\x1B[39m)\n' +
+      '\x1B[32m      7\x1B[39m ax.set_xlabel(\x1B[33m"X position [mm]"\x1B[39m)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_axes.py:1792\x1B[39m, in \x1B[36mAxes.plot\x1B[39m\x1B[34m(self, scalex, scaley, data, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m   1549\x1B[39m \x1B[38;5;250m\x1B[39m\x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1550\x1B[39m \x1B[33;03mPlot y versus x as lines and/or markers.\x1B[39;00m\n' +
+      '\x1B[32m   1551\x1B[39m \n' +
+      "\x1B[32m   (...)\x1B[39m\x1B[32m   1789\x1B[39m \x1B[33;03m(``'green'``) or hex strings (``'#008000'``).\x1B[39;00m\n" +
+      '\x1B[32m   1790\x1B[39m \x1B[33;03m"""\x1B[39;00m\n' +
+      '\x1B[32m   1791\x1B[39m kwargs = cbook.normalize_kwargs(kwargs, mlines.Line2D)\n' +
+      '\x1B[32m-> \x1B[39m\x1B[32m1792\x1B[39m lines = [*\x1B[38;5;28mself\x1B[39m._get_lines(\x1B[38;5;28mself\x1B[39m, *args, data=data, **kwargs)]\n' +
+      '\x1B[32m   1793\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m line \x1B[38;5;129;01min\x1B[39;00m lines:\n' +
+      '\x1B[32m   1794\x1B[39m     \x1B[38;5;28mself\x1B[39m.add_line(line)\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:331\x1B[39m, in \x1B[36m_process_plot_var_args.__call__\x1B[39m\x1B[34m(self, axes, data, return_kwargs, *args, **kwargs)\x1B[39m\n' +
+      '\x1B[32m    329\x1B[39m     this += args[\x1B[32m0\x1B[39m],\n' +
+      '\x1B[32m    330\x1B[39m     args = args[\x1B[32m1\x1B[39m:]\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m331\x1B[39m \x1B[38;5;28;01myield from\x1B[39;00m \x1B[30;43mself\x1B[39;49m\x1B[30;43m.\x1B[39;49m\x1B[30;43m_plot_args\x1B[39;49m\x1B[30;43m(\x1B[39;49m\n' +
+      '\x1B[32m    332\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43maxes\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mthis\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mkwargs\x1B[39;49m\x1B[30;43m,\x1B[39;49m\x1B[30;43m \x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mambiguous_fmt_datakey\x1B[39;49m\x1B[30;43m,\x1B[39;49m\n' +
+      '\x1B[32m    333\x1B[39m \x1B[30;43m    \x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\x1B[30;43m=\x1B[39;49m\x1B[30;43mreturn_kwargs\x1B[39;49m\n' +
+      '\x1B[32m    334\x1B[39m \x1B[30;43m\x1B[39;49m\x1B[30;43m)\x1B[39;49m\n',
+    '\x1B[36mFile \x1B[39m\x1B[32m/home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_base.py:509\x1B[39m, in \x1B[36m_process_plot_var_args._plot_args\x1B[39m\x1B[34m(self, axes, tup, kwargs, return_kwargs, ambiguous_fmt_datakey)\x1B[39m\n' +
+      '\x1B[32m    506\x1B[39m     axes.yaxis.update_units(y)\n' +
+      '\x1B[32m    508\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.shape[\x1B[32m0\x1B[39m] != y.shape[\x1B[32m0\x1B[39m]:\n' +
+      '\x1B[32m--> \x1B[39m\x1B[32m509\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y must have same first dimension, but \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    510\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mhave shapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n' +
+      '\x1B[32m    511\x1B[39m \x1B[38;5;28;01mif\x1B[39;00m x.ndim > \x1B[32m2\x1B[39m \x1B[38;5;129;01mor\x1B[39;00m y.ndim > \x1B[32m2\x1B[39m:\n' +
+      '\x1B[32m    512\x1B[39m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mValueError\x1B[39;00m(\x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mx and y can be no greater than 2D, but have \x1B[39m\x1B[33m"\x1B[39m\n' +
+      '\x1B[32m    513\x1B[39m                      \x1B[33mf\x1B[39m\x1B[33m"\x1B[39m\x1B[33mshapes \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mx.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m and \x1B[39m\x1B[38;5;132;01m{\x1B[39;00my.shape\x1B[38;5;132;01m}\x1B[39;00m\x1B[33m"\x1B[39m)\n',
+    '\x1B[31mValueError\x1B[39m: x and y must have same first dimension, but have shapes (74,) and (0,)'
+  ]
+}
+11:10:38.938 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 150 but size of corresponding boolean axis is 201
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 150 but size of corresponding boolean axis is 201',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[90]\x1B[39m\x1B[32m, line 12\x1B[39m\n' +
+      '\x1B[32m      8\x1B[39m position_mask = (X_positions[indices]>\x1B[32m40.335\x1B[39m-\x1B[32m0.03\x1B[39m) & (X_positions[indices]<\x1B[32m40.37\x1B[39m-\x1B[32m0.025\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m print(center_positions[\x1B[32m3\x1B[39m], center_positions[\x1B[32m4\x1B[39m])\n' +
+      '\x1B[32m     10\x1B[39m print(X_positions[indices], X_positions[indices][position_mask], center_positions[\x1B[32m3\x1B[39m], center_positions[\x1B[32m4\x1B[39m])\n' +
+      '\x1B[32m     11\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m12\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     13\x1B[39m \n' +
+      '\x1B[32m     14\x1B[39m print(params)\n' +
+      '\x1B[32m     15\x1B[39m \n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 150 but size of corresponding boolean axis is 201'
+  ]
+}
+11:10:38.941 [warn] Cancel all remaining cells due to cancellation or failure in execution
+11:11:05.966 [warn] Cell completed with errors [Iu [Error]: boolean index did not match indexed array along axis 0; size of axis is 150 but size of corresponding boolean axis is 201
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'boolean index did not match indexed array along axis 0; size of axis is 150 but size of corresponding boolean axis is 201',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[93]\x1B[39m\x1B[32m, line 12\x1B[39m\n' +
+      '\x1B[32m      8\x1B[39m position_mask = (X_positions[indices]>\x1B[32m40.335\x1B[39m-\x1B[32m0.03\x1B[39m) & (X_positions[indices]<\x1B[32m40.37\x1B[39m-\x1B[32m0.025\x1B[39m)\n' +
+      '\x1B[32m      9\x1B[39m print(center_positions[\x1B[32m3\x1B[39m], center_positions[\x1B[32m4\x1B[39m])\n' +
+      '\x1B[32m     10\x1B[39m print(X_positions[indices], X_positions[indices][position_mask], center_positions[\x1B[32m3\x1B[39m], center_positions[\x1B[32m4\x1B[39m])\n' +
+      '\x1B[32m     11\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m12\x1B[39m params = np.polyfit(X_positions[indices][position_mask], fractions[mask][position_mask], \x1B[32m1\x1B[39m)\n' +
+      '\x1B[32m     13\x1B[39m \n' +
+      '\x1B[32m     14\x1B[39m print(params)\n' +
+      '\x1B[32m     15\x1B[39m \n',
+    '\x1B[31mIndexError\x1B[39m: boolean index did not match indexed array along axis 0; size of axis is 150 but size of corresponding boolean axis is 201'
+  ]
+}
+12:11:52.338 [info] Too many pending requests 1 for kernel 77774693-899a-4aed-a934-1060aa258764, waiting for it to be ready.
+12:17:06.571 [warn] Cell completed with errors [Iu [Error]: list index out of range
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'list index out of range',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[119]\x1B[39m\x1B[32m, line 27\x1B[39m\n' +
+      '\x1B[32m     23\x1B[39m         \x1B[38;5;28;01mif\x1B[39;00m (X_positions[sort][key_i]>center_positions[-\x1B[32m1\x1B[39m]):\n' +
+      '\x1B[32m     24\x1B[39m             dhdf = slopes[-\x1B[32m1\x1B[39m]\n' +
+      '\x1B[32m     25\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     26\x1B[39m         \x1B[38;5;28;01mif\x1B[39;00m (X_positions[sort][key_i]>center_positions[cp_i-\x1B[32m1\x1B[39m] \x1B[38;5;28;01mand\x1B[39;00m X_positions[sort][key_i]<center_positions[cp_i]):\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m27\x1B[39m             dhdf = slopes[cp_i]\n' +
+      '\x1B[32m     28\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     29\x1B[39m \n' +
+      '\x1B[32m     30\x1B[39m     \x1B[38;5;66;03m# dhdf = np.abs(slopes[0])\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: list index out of range'
+  ]
+}
+12:17:39.331 [warn] Cell completed with errors [Iu [Error]: list index out of range
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'list index out of range',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[120]\x1B[39m\x1B[32m, line 27\x1B[39m\n' +
+      '\x1B[32m     23\x1B[39m         \x1B[38;5;28;01melif\x1B[39;00m (X_positions[sort][key_i]>center_positions[-\x1B[32m1\x1B[39m]):\n' +
+      '\x1B[32m     24\x1B[39m             dhdf = slopes[-\x1B[32m1\x1B[39m]\n' +
+      '\x1B[32m     25\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     26\x1B[39m         \x1B[38;5;28;01melif\x1B[39;00m (X_positions[sort][key_i]>center_positions[cp_i-\x1B[32m1\x1B[39m] \x1B[38;5;28;01mand\x1B[39;00m X_positions[sort][key_i]<center_positions[cp_i]):\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m27\x1B[39m             dhdf = slopes[cp_i]\n' +
+      '\x1B[32m     28\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     29\x1B[39m \n' +
+      '\x1B[32m     30\x1B[39m     \x1B[38;5;66;03m# dhdf = np.abs(slopes[0])\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: list index out of range'
+  ]
+}
+12:24:29.344 [warn] Cell completed with errors [Iu [Error]: list index out of range
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'list index out of range',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[121]\x1B[39m\x1B[32m, line 27\x1B[39m\n' +
+      '\x1B[32m     23\x1B[39m         \x1B[38;5;28;01melif\x1B[39;00m (X_positions[sort][key_i]>center_positions[-\x1B[32m1\x1B[39m]): \x1B[38;5;66;03m# after the last strip\x1B[39;00m\n' +
+      '\x1B[32m     24\x1B[39m             dhdf = slopes[-\x1B[32m1\x1B[39m]\n' +
+      '\x1B[32m     25\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     26\x1B[39m         \x1B[38;5;28;01melif\x1B[39;00m (X_positions[sort][key_i]>center_positions[cp_i-\x1B[32m1\x1B[39m] \x1B[38;5;28;01mand\x1B[39;00m X_positions[sort][key_i]<=center_positions[cp_i]): \x1B[38;5;66;03m# between two strips\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m27\x1B[39m             dhdf = slopes[cp_i]\n' +
+      '\x1B[32m     28\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     29\x1B[39m \n' +
+      '\x1B[32m     30\x1B[39m     \x1B[38;5;66;03m# dhdf = np.abs(slopes[0])\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: list index out of range'
+  ]
+}
+12:25:07.896 [warn] Cell completed with errors [Iu [Error]: list index out of range
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'list index out of range',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[122]\x1B[39m\x1B[32m, line 27\x1B[39m\n' +
+      '\x1B[32m     23\x1B[39m         \x1B[38;5;28;01melif\x1B[39;00m (X_positions[sort][key_i]>center_positions[-\x1B[32m1\x1B[39m]): \x1B[38;5;66;03m# after the last strip\x1B[39;00m\n' +
+      '\x1B[32m     24\x1B[39m             dhdf = slopes[-\x1B[32m1\x1B[39m]\n' +
+      '\x1B[32m     25\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     26\x1B[39m         \x1B[38;5;28;01melif\x1B[39;00m (X_positions[sort][key_i]>center_positions[cp_i-\x1B[32m1\x1B[39m] \x1B[38;5;28;01mand\x1B[39;00m X_positions[sort][key_i]<=center_positions[cp_i]): \x1B[38;5;66;03m# between two strips\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m27\x1B[39m             dhdf = slopes[cp_i]\n' +
+      '\x1B[32m     28\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     29\x1B[39m \n' +
+      '\x1B[32m     30\x1B[39m     \x1B[38;5;66;03m# dhdf = np.abs(slopes[0])\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: list index out of range'
+  ]
+}
+12:27:48.812 [warn] Cell completed with errors [Iu [Error]: list index out of range
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'list index out of range',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[123]\x1B[39m\x1B[32m, line 28\x1B[39m\n' +
+      '\x1B[32m     24\x1B[39m             dhdf = slopes[-\x1B[32m1\x1B[39m]\n' +
+      '\x1B[32m     25\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     26\x1B[39m         \x1B[38;5;28;01melif\x1B[39;00m (X_positions[sort][key_i]>center_positions[cp_i-\x1B[32m1\x1B[39m] \x1B[38;5;28;01mand\x1B[39;00m X_positions[sort][key_i]<=center_positions[cp_i]): \x1B[38;5;66;03m# between two strips\x1B[39;00m\n' +
+      '\x1B[32m     27\x1B[39m             print(\x1B[33m"---------------------------> "\x1B[39m, X_positions[sort][key_i])\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m28\x1B[39m             dhdf = slopes[cp_i]\n' +
+      '\x1B[32m     29\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     30\x1B[39m \n' +
+      '\x1B[32m     31\x1B[39m     \x1B[38;5;66;03m# dhdf = np.abs(slopes[0])\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: list index out of range'
+  ]
+}
+12:40:52.247 [info] Disposing request as the cell (-1) was deleted /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb
+12:40:52.247 [info] Disposing request as the cell (-1) was deleted /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb
+14:16:22.210 [warn] Cell completed with errors [Iu [Error]: invalid index to scalar variable.
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'invalid index to scalar variable.',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[150]\x1B[39m\x1B[32m, line 32\x1B[39m\n' +
+      '\x1B[32m     28\x1B[39m             quad_parameters = params[cp_i-\x1B[32m1\x1B[39m] \x1B[38;5;66;03m# slopes[cp_i-1]\x1B[39;00m\n' +
+      '\x1B[32m     29\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     30\x1B[39m \n' +
+      '\x1B[32m     31\x1B[39m     \x1B[38;5;66;03m# dhdf = np.abs(slopes[0])\x1B[39;00m\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m32\x1B[39m     dhdf = quad_parameters[key_i][\x1B[32m0\x1B[39m] * fractions[key_i] + quad_parameters[key_i][\x1B[32m1\x1B[39m]\n' +
+      '\x1B[32m     33\x1B[39m     sigma_x.append(expected_resolution(amp[key][:, \x1B[32m0\x1B[39m:\x1B[32m6\x1B[39m], noise[key][:, \x1B[32m0\x1B[39m:\x1B[32m6\x1B[39m], dhdf, \x1B[32m100\x1B[39m))\n' +
+      '\x1B[32m     34\x1B[39m     \x1B[38;5;66;03m# print(sigma_x[-1])\x1B[39;00m\n' +
+      '\x1B[32m     35\x1B[39m     \x1B[38;5;66;03m# plt.hist(sigma_x[-1], histtype = "step", bins = 120, label = key, linewidth = 2, range = (0, 30))\x1B[39;00m\n',
+    '\x1B[31mIndexError\x1B[39m: invalid index to scalar variable.'
+  ]
+}
+15:01:39.627 [warn] Cell completed with errors [Iu [Error]: list index out of range
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'IndexError',
+  evalue: 'list index out of range',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mIndexError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[168]\x1B[39m\x1B[32m, line 33\x1B[39m\n' +
+      '\x1B[32m     29\x1B[39m             \x1B[38;5;28;01mbreak\x1B[39;00m\n' +
+      '\x1B[32m     30\x1B[39m \n' +
+      '\x1B[32m     31\x1B[39m     \x1B[38;5;66;03m# dhdf = np.abs(slopes[0])\x1B[39;00m\n' +
+      '\x1B[32m     32\x1B[39m     dhdf = \x1B[32m2\x1B[39m * quad_parameters[\x1B[32m0\x1B[39m] * fractions[key_i] + quad_parameters[\x1B[32m1\x1B[39m]\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m33\x1B[39m     print(dhdf, slopes[key_i])\n' +
+      '\x1B[32m     34\x1B[39m     \x1B[38;5;66;03m# print(quad_parameters[0], fractions[key_i], quad_parameters[1])\x1B[39;00m\n' +
+      '\x1B[32m     35\x1B[39m     \x1B[38;5;66;03m# print(dhdf)\x1B[39;00m\n' +
+      '\x1B[32m     36\x1B[39m     sigma_x.append(expected_resolution(amp[key][:, \x1B[32m0\x1B[39m:\x1B[32m6\x1B[39m], noise[key][:, \x1B[32m0\x1B[39m:\x1B[32m6\x1B[39m], dhdf, \x1B[32m100\x1B[39m/\x1B[32m1000\x1B[39m))\n',
+    '\x1B[31mIndexError\x1B[39m: list index out of range'
+  ]
+}

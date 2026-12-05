@@ -10,3 +10,7 @@
 
 2026-12-02 16:56:53.229 [info] update#setState checking for updates
 2026-12-02 16:56:53.307 [info] update#setState available for download
+2026-12-04 10:00:05.822 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-04 15:05:59.234 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-04 15:06:55.982 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-04 15:07:00.983 [error] No ptyHost heartbeat after 12 seconds

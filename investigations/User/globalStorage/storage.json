@@ -55,9 +55,9 @@
         "layoutInfo": {
             "sideBarSide": "left",
             "editorPartMinWidth": 220,
-            "titleBarHeight": 35,
+            "titleBarHeight": 50,
             "activityBarWidth": 48,
-            "sideBarWidth": 300,
+            "sideBarWidth": 507,
             "auxiliaryBarWidth": 0,
             "statusBarHeight": 28,
             "windowBorder": false,
@@ -65,10 +65,10 @@
             "modernUICompact": false,
             "partBounds": {
                 "activityBar": {
-                    "top": 35,
-                    "left": 4,
-                    "width": 44,
-                    "height": 981,
+                    "top": 50.400001525878906,
+                    "left": 3.9825000762939453,
+                    "width": 43.98750305175781,
+                    "height": 1426.590087890625,
                     "outerEdges": {
                         "left": true,
                         "right": false,
@@ -77,10 +77,10 @@
                     }
                 },
                 "sideBar": {
-                    "top": 35,
-                    "left": 48,
-                    "width": 300,
-                    "height": 981,
+                    "top": 50.400001525878906,
+                    "left": 47.99250030517578,
+                    "width": 506.9925231933594,
+                    "height": 1426.590087890625,
                     "outerEdges": {
                         "left": false,
                         "right": false,
@@ -89,10 +89,10 @@
                     }
                 },
                 "editor": {
-                    "top": 35,
-                    "left": 352,
-                    "width": 1497,
-                    "height": 981,
+                    "top": 50.400001525878906,
+                    "left": 558.967529296875,
+                    "width": 2105.032470703125,
+                    "height": 1426.590087890625,
                     "outerEdges": {
                         "left": false,
                         "right": true,
@@ -112,14 +112,15 @@
                 "x": 83,
                 "y": 42,
                 "width": 1821,
-                "height": 1006
+                "height": 1006,
+                "zoomLevel": -2
             }
         },
         "openedWindows": []
     },
     "windowSplashWorkspaceOverride": {
         "layoutInfo": {
-            "sideBarWidth": 300,
+            "sideBarWidth": 507,
             "auxiliaryBarWidth": 300,
             "workspaces": {
                 "085c42d6f04ce5e162ebb89466d45236": {

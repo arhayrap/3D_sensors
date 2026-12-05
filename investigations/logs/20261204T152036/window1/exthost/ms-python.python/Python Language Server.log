@@ -1,0 +1,280 @@
+2026-12-04 15:20:59.543 [info] Client: Pylance client (2026.4.1) started with python extension (2026.10.0)
+2026-12-04 15:21:00.650 [info] (3768989): Server root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-04 15:21:00.651 [info] (3768989): Pylance language server 2026.4.1 (pyright version 1.1.414, commit 0653de23) starting
+2026-12-04 15:21:00.659 [info] (3768989): Starting service instance "investigations" for workspace "/home/daq/3D_sensors/investigations"
+2026-12-04 15:21:02.792 [info] Client: Timed out after 2000ms waiting for getActivePythonEnvironment; proceeding without it for now.
+2026-12-04 15:21:03.037 [info] (3768989): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/daq/3D_sensors/investigations...
+2026-12-04 15:21:03.176 [info] (3768989): Starting Mcp server id:34865 ...
+2026-12-04 15:21:03.335 [info] (3768989): FG(investigations): Setting environmentName for service "investigations": "Python 3.14.4"
+2026-12-04 15:21:03.335 [info] (3768989): FG(investigations): No include entries specified; assuming /home/daq/3D_sensors/investigations
+2026-12-04 15:21:03.337 [info] (3768989): FG(investigations): Auto-excluding **/node_modules
+2026-12-04 15:21:03.338 [info] (3768989): FG(investigations): Auto-excluding **/__pycache__
+2026-12-04 15:21:03.339 [info] (3768989): FG(investigations): Auto-excluding **/.*
+2026-12-04 15:21:03.339 [info] (3768989): FG(investigations): Auto-excluding **/__editable__.*
+2026-12-04 15:21:03.381 [info] (3768989): FG(investigations): Assuming Python version 3.14.4.final.0
+2026-12-04 15:21:05.760 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-04 15:21:05.761 [info] (3768989): PQ(investigations): Priority queue background worker(2) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-04 15:21:05.761 [info] (3768989): PQ(investigations): Priority queue background worker(2) started
+2026-12-04 15:21:05.761 [info] (3768989): Settings have not changed. Skipping update.
+2026-12-04 15:21:05.767 [info] (3768989): FG(investigations): Setting environmentName for service "investigations": "Python 3.14.4"
+2026-12-04 15:21:05.767 [info] (3768989): FG(investigations): Setting pythonPath for service "investigations": "/usr/bin/python3"
+2026-12-04 15:21:05.767 [info] (3768989): FG(investigations): No include entries specified; assuming /home/daq/3D_sensors/investigations
+2026-12-04 15:21:05.767 [info] (3768989): FG(investigations): Auto-excluding **/node_modules
+2026-12-04 15:21:05.767 [info] (3768989): FG(investigations): Auto-excluding **/__pycache__
+2026-12-04 15:21:05.767 [info] (3768989): FG(investigations): Auto-excluding **/.*
+2026-12-04 15:21:05.767 [info] (3768989): FG(investigations): Auto-excluding **/__editable__.*
+2026-12-04 15:21:05.767 [info] (3768989): FG(investigations): Assuming Python version 3.14.4.final.0
+2026-12-04 15:21:05.769 [info] (3768989): Settings have not changed. Skipping update.
+2026-12-04 15:21:06.728 [info] (3768989): Settings have not changed. Skipping update.
+2026-12-04 15:21:06.771 [info] (3768989): Starting service instance "investigations" for workspace "/home/daq/3D_sensors/investigations"
+2026-12-04 15:21:06.772 [info] (3768989): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/daq/3D_sensors/investigations...
+2026-12-04 15:21:07.287 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-04 15:21:07.332 [info] (3768989): FG(investigations): Setting environmentName for service "investigations": "Python 3.14.4"
+2026-12-04 15:21:07.333 [info] (3768989): FG(investigations): Setting pythonPath for service "investigations": "/home/daq/my_venv/bin/python"
+2026-12-04 15:21:07.333 [info] (3768989): FG(investigations): No include entries specified; assuming /home/daq/3D_sensors/investigations
+2026-12-04 15:21:07.334 [info] (3768989): FG(investigations): Auto-excluding **/node_modules
+2026-12-04 15:21:07.334 [info] (3768989): FG(investigations): Auto-excluding **/__pycache__
+2026-12-04 15:21:07.334 [info] (3768989): FG(investigations): Auto-excluding **/.*
+2026-12-04 15:21:07.335 [info] (3768989): FG(investigations): Auto-excluding **/__editable__.*
+2026-12-04 15:21:07.390 [info] (3768989): FG(investigations): Assuming Python version 3.14.4.final.0
+2026-12-04 15:21:07.620 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-04 15:21:08.235 [info] (3768989): PQ(investigations): Priority queue background worker(4) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-04 15:21:08.235 [info] (3768989): PQ(investigations): Priority queue background worker(4) started
+2026-12-04 15:21:08.314 [info] (3768989): FG(investigations): IDX(investigations): Indexer background runner(5) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-04 15:21:08.314 [info] (3768989): FG(investigations): IDX(investigations): Indexing(5) started
+2026-12-04 15:21:12.362 [info] (3768989): BG(investigations): Long operation: SemanticTokens range 0:0 - 13:10 at file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#X20sZmlsZQ%3D%3D (2876ms)
+2026-12-04 15:21:13.751 [info] (3768989): FG(investigations): IDX(investigations): Long operation: scan packages file:///home/daq/3D_sensors/investigations (5337ms)
+2026-12-04 15:21:13.752 [info] (3768989): FG(investigations): IDX(investigations): scanned(5) 116 files over 1 exec env
+2026-12-04 15:21:14.303 [info] (3768989): FG(investigations): IDX(investigations): indexed(5) 116 files over 1 exec env
+2026-12-04 15:21:15.161 [info] (3768989): FG(investigations): IDX(investigations): scanned(5) 200 files over 1 exec env
+2026-12-04 15:21:15.569 [info] (3768989): FG(investigations): IDX(investigations): indexed(5) 200 files over 1 exec env
+2026-12-04 15:21:15.633 [info] (3768989): FG(investigations): IDX(investigations): Indexing finished(5).
+2026-12-04 15:21:16.783 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb#W6sZmlsZQ%3D%3D (2822ms)
+2026-12-04 15:21:16.783 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W6sZmlsZQ%3D%3D (2822ms)
+2026-12-04 15:21:16.977 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W2sZmlsZQ%3D%3D (4612ms)
+2026-12-04 15:36:15.390 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 16:04:45.354 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-04 16:04:46.190 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-04 16:04:52.477 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 16:54:54.267 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-04 16:57:32.113 [info] (3768989): Starting service instance "<default>" for workspace ""
+2026-12-04 16:57:32.121 [info] (3768989): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into ...
+2026-12-04 16:57:32.332 [info] (3768989): FG(<default>): Setting environmentName for service "<default>": "Python 3.14.4"
+2026-12-04 16:57:32.338 [info] (3768989): FG(<default>): Setting pythonPath for service "<default>": "/usr/bin/python3"
+2026-12-04 16:57:32.344 [info] (3768989): FG(<default>): No include entries specified; assuming /<default workspace root>
+2026-12-04 16:57:32.347 [info] (3768989): FG(<default>): Auto-excluding **/node_modules
+2026-12-04 16:57:32.348 [info] (3768989): FG(<default>): Auto-excluding **/__pycache__
+2026-12-04 16:57:32.349 [info] (3768989): FG(<default>): Auto-excluding **/.*
+2026-12-04 16:57:32.350 [info] (3768989): FG(<default>): Auto-excluding **/__editable__.*
+2026-12-04 16:57:32.458 [info] (3768989): FG(<default>): Assuming Python version 3.14.4.final.0
+2026-12-04 16:57:32.565 [error] (3768989): FG(<default>): File or directory "/<default workspace root>" does not exist.
+2026-12-04 16:57:32.566 [info] (3768989): FG(<default>): No source files found.
+2026-12-04 16:57:32.575 [info] (3768989): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-12-04 16:57:32.958 [info] (3768989): [Editable Installs] Sandbox created successfully for Python /usr/bin/python3
+2026-12-04 16:57:33.021 [info] (3768989): [Editable Installs] Searching for pth files in site-packages directories: 
+2026-12-04 16:57:33.022 [info] (3768989): [Editable Installs] No .pth files found
+2026-12-04 16:57:33.022 [info] (3768989): [Editable Installs] Completed pth file resolution. Successfully resolved 0 editable package(s).
+2026-12-04 16:57:33.302 [info] (3768989): PQ(<default>): Priority queue background worker(7) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-04 16:57:33.305 [info] (3768989): PQ(<default>): Priority queue background worker(7) started
+2026-12-04 17:31:52.007 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.698 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.707 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.718 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.726 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.740 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.750 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.760 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.768 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.782 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.786 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.794 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.803 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.812 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.822 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.836 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.844 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.853 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.864 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.873 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.888 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.892 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.900 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.909 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.919 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.926 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.938 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.944 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.951 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.960 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.972 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.987 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:52.988 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.005 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.005 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.012 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.022 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.039 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.042 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.052 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.059 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.067 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.075 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.082 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.090 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.099 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.106 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.114 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-04 17:31:53.123 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
