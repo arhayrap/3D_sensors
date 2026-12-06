@@ -27,3 +27,5 @@
 2026-12-04 15:21:02.573 [info] shell: bash
 2026-12-04 15:21:02.741 [info] Native locator: Refresh finished in 4923 ms
 2026-12-04 15:21:03.391 [info] [test-by-project] Environment change detected; re-discovering projects for /home/daq/3D_sensors/investigations
+2026-12-05 15:45:29.467 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-05 15:45:29.467 [info] shell: bash
