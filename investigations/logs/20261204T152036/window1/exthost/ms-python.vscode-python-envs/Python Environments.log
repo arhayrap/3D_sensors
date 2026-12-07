@@ -174,3 +174,11 @@
 2026-12-07 13:41:36.806 [info] Resolved Python Environment /usr/bin/python3
 2026-12-07 13:41:36.855 [info] Resolved Python Environment /usr/bin/python3
 2026-12-07 13:41:36.922 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:56:12.284 [info] Discovered env: /usr/bin/python3
+2026-12-07 13:56:12.644 [info] Discovered env: /home/daq/my_venv/bin/python
+2026-12-07 13:56:12.648 [info] Resolved environment during PET refresh: /home/daq/my_venv/bin/python
+2026-12-07 13:56:13.233 [info] Found venv environment: my_venv (3.14.4)
+2026-12-07 13:56:58.926 [info] Discovered env: /home/daq/my_venv/bin/python
+2026-12-07 13:56:58.955 [info] Resolved environment during PET refresh: /home/daq/my_venv/bin/python
+2026-12-07 13:56:59.005 [info] Discovered env: /usr/bin/python3
+2026-12-07 13:56:59.021 [info] Found venv environment: my_venv (3.14.4)
