@@ -55,7 +55,7 @@
         "layoutInfo": {
             "sideBarSide": "left",
             "editorPartMinWidth": 220,
-            "titleBarHeight": 50,
+            "titleBarHeight": 42,
             "activityBarWidth": 48,
             "sideBarWidth": 507,
             "auxiliaryBarWidth": 0,
@@ -65,10 +65,10 @@
             "modernUICompact": false,
             "partBounds": {
                 "activityBar": {
-                    "top": 50.400001525878906,
-                    "left": 3.9825000762939453,
+                    "top": 42,
+                    "left": 3.9937500953674316,
                     "width": 43.98750305175781,
-                    "height": 1426.590087890625,
+                    "height": 1182.97509765625,
                     "outerEdges": {
                         "left": true,
                         "right": false,
@@ -77,10 +77,10 @@
                     }
                 },
                 "sideBar": {
-                    "top": 50.400001525878906,
-                    "left": 47.99250030517578,
-                    "width": 506.9925231933594,
-                    "height": 1426.590087890625,
+                    "top": 42,
+                    "left": 48,
+                    "width": 507.0000305175781,
+                    "height": 1182.97509765625,
                     "outerEdges": {
                         "left": false,
                         "right": false,
@@ -89,10 +89,10 @@
                     }
                 },
                 "editor": {
-                    "top": 50.400001525878906,
-                    "left": 558.967529296875,
-                    "width": 2105.032470703125,
-                    "height": 1426.590087890625,
+                    "top": 42,
+                    "left": 558.9937744140625,
+                    "width": 1660.0125732421875,
+                    "height": 1182.97509765625,
                     "outerEdges": {
                         "left": false,
                         "right": true,
@@ -113,7 +113,7 @@
                 "y": 42,
                 "width": 1821,
                 "height": 1006,
-                "zoomLevel": -2
+                "zoomLevel": -1
             }
         },
         "openedWindows": []

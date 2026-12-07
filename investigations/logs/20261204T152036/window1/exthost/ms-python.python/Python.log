@@ -29,3 +29,26 @@
 2026-12-04 15:21:03.391 [info] [test-by-project] Environment change detected; re-discovering projects for /home/daq/3D_sensors/investigations
 2026-12-05 15:45:29.467 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
 2026-12-05 15:45:29.467 [info] shell: bash
+2026-12-07 09:32:36.887 [info] Native locator: Refresh started
+2026-12-07 09:32:38.241 [info] Active interpreter [global]:  /usr/bin/python3
+2026-12-07 09:32:38.347 [info] Native locator: Refresh finished in 1461 ms
+2026-12-07 11:44:20.257 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-07 11:44:20.458 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 11:44:20.458 [info] shell: bash
+2026-12-07 11:44:20.580 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 11:44:20.581 [info] shell: bash
+2026-12-07 11:56:30.265 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-07 11:56:30.664 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 11:56:30.664 [info] shell: bash
+2026-12-07 11:56:30.709 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 11:56:30.709 [info] shell: bash
+2026-12-07 12:25:05.477 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-07 12:25:05.690 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 12:25:05.690 [info] shell: bash
+2026-12-07 12:25:05.889 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 12:25:05.889 [info] shell: bash
+2026-12-07 13:11:20.966 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-07 13:11:21.370 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 13:11:21.370 [info] shell: bash
+2026-12-07 13:11:21.493 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 13:11:21.493 [info] shell: bash

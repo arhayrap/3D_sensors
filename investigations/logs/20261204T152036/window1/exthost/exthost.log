@@ -1851,3 +1851,13 @@
 2026-12-04 18:07:51.319 [warning] [Decorations] CAPPING events from decorations provider vscode.git 364
 2026-12-04 18:07:56.480 [warning] [Decorations] CAPPING events from decorations provider vscode.git 364
 2026-12-04 18:09:41.083 [warning] [Decorations] CAPPING events from decorations provider vscode.git 364
+2026-12-07 12:25:12.895 [error] [ms-python.vscode-pylance] provider FAILED
+2026-12-07 12:25:12.904 [error] Error: Request textDocument/codeAction failed with message: request cancelled
+	at handleResponse (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:16:418)
+	at handleMessage (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:15:1121299)
+	at Immediate.<anonymous> (/root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/vendor.bundle.js:15:1120770)
+	at process.processImmediate (node:internal/timers:574:21)
+2026-12-07 12:44:59.475 [error] [ms-python.vscode-pylance] provider FAILED
+2026-12-07 12:44:59.480 [error] Error: DisposableStore is missing...
+	at r._convertCompletionItem (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:194:170905)
+	at r.resolveCompletionItem (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:194:170274)

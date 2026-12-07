@@ -203,10 +203,10 @@ def fit_gaus(hist, tag, plot_fits = False):
     nbins = 30
     y, x = np.histogram(hist, bins=nbins)
 
-    try:
-        params = curve_fit(gaus, x[0:nbins], y[0:nbins], p0=(np.mean(y), np.mean(hist), np.std(hist)))
-    except:
-        params = [[np.mean(y), np.mean(hist), np.std(hist)], [0,0,0], [0,0,0]] 
+    # try:
+    params = curve_fit(gaus, x[0:nbins], y[0:nbins], p0=(np.mean(y), np.mean(hist), np.std(hist)))
+    # except:
+    #     params = [[np.mean(y), np.mean(hist), np.std(hist)], [0,0,0], [0,0,0]] 
     
     if (plot_fits):
         y_fit = [gaus(i, params[0][0], params[0][1], params[0][2]) for i in x[0:nbins]]
