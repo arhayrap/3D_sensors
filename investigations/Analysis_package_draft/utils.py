@@ -212,7 +212,7 @@ def fit_gaus(hist, tag, plot_fits = False):
         y_fit = [gaus(i, params[0][0], params[0][1], params[0][2]) for i in x[0:nbins]]
         fig, ax = plt.subplots(1, 1, figsize = (plot_size, plot_size))
         ax.hist(hist, bins = nbins, histtype="step")
-        ax.plot(x[0:nbins], y_fit, color = "red", label = f"Mean: {np.round(params[0][1],3)}, std: {np.round(params[0][2],3)}")
+        ax.plot(x[0:nbins], y_fit, color = "red", label = f"Mean: {np.round(params[0][1],5)}, std: {np.round(params[0][2],5)}")
         if ("amp" in tag):
             ax.set_xlabel("Amplitude [mV]")
         else:

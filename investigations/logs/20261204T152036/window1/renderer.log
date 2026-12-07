@@ -408,3 +408,17 @@
 2026-12-07 13:36:29.503 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
 2026-12-07 13:36:29.640 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
 2026-12-07 13:36:29.640 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 13:42:58.849 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-07 13:42:58.864 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-07 13:42:58.865 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 13:42:58.866 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 13:42:58.867 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 13:42:58.869 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 13:42:58.870 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 13:42:58.871 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 13:42:58.876 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 13:42:58.878 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 13:42:58.917 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 13:42:58.947 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 13:42:58.954 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 13:42:58.954 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos

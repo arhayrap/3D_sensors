@@ -52,3 +52,5 @@
 2026-12-07 13:11:21.370 [info] shell: bash
 2026-12-07 13:11:21.493 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
 2026-12-07 13:11:21.493 [info] shell: bash
+2026-12-07 13:41:51.376 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 13:41:51.402 [info] shell: bash

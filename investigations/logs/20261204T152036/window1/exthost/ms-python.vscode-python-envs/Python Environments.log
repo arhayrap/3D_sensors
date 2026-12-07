@@ -156,3 +156,21 @@
 2026-12-07 13:26:50.168 [info] Resolved environment during PET refresh: /home/daq/my_venv/bin/python
 2026-12-07 13:26:50.216 [info] Discovered env: /usr/bin/python3
 2026-12-07 13:26:50.238 [info] Found venv environment: my_venv (3.14.4)
+2026-12-07 13:40:55.554 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:40:55.607 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:40:55.627 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:40:55.644 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:40:55.669 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:40:55.692 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:22.297 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:22.314 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:22.331 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:22.388 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:22.425 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:22.454 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:36.626 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:36.700 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:36.767 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:36.806 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:36.855 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 13:41:36.922 [info] Resolved Python Environment /usr/bin/python3
