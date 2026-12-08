@@ -203,16 +203,17 @@ def fit_gaus(hist, tag, plot_fits = False):
     nbins = 30
     y, x = np.histogram(hist, bins=nbins)
 
-    # try:
-    params = curve_fit(gaus, x[0:nbins], y[0:nbins], p0=(np.mean(y), np.mean(hist), np.std(hist)))
-    # except:
-    #     params = [[np.mean(y), np.mean(hist), np.std(hist)], [0,0,0], [0,0,0]] 
+    try:
+        params, pcov = curve_fit(gaus, x[0:nbins], y[0:nbins], p0=(np.mean(y), np.mean(hist), np.std(hist)))
+    except:
+        params = [0,0,0] # [np.mean(y), np.mean(hist), np.std(hist)] # , [0,0,0], [0,0,0]] 
+        pcov = [0,0,0]
     
     if (plot_fits):
-        y_fit = [gaus(i, params[0][0], params[0][1], params[0][2]) for i in x[0:nbins]]
+        y_fit = [gaus(i, params[0], params[1], params[2]) for i in x[0:nbins]]
         fig, ax = plt.subplots(1, 1, figsize = (plot_size, plot_size))
         ax.hist(hist, bins = nbins, histtype="step")
-        ax.plot(x[0:nbins], y_fit, color = "red", label = f"Mean: {np.round(params[0][1],5)}, std: {np.round(params[0][2],5)}")
+        ax.plot(x[0:nbins], y_fit, color = "red", label = f"Mean: {np.round(params[1],5)}, std: {np.round(params[2],5)}")
         if ("amp" in tag):
             ax.set_xlabel("Amplitude [mV]")
         else:
@@ -224,7 +225,11 @@ def fit_gaus(hist, tag, plot_fits = False):
     
     # return np.mean(y), np.mean(hist), np.std(hist)
     
-    return params[0][0], params[0][1], params[0][2]
+    err = np.diag(pcov)
+    print(params)
+    print(err)
+
+    return params, err
 
 def timewalk_correction(DT, AMP, poly_degree, plotting = False, tag = ""):
     fit_x_axis_points = 60

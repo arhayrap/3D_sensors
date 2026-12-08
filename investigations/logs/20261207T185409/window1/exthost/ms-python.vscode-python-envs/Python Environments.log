@@ -1,0 +1,228 @@
+2026-12-07 18:54:16.766 [info] Python-envs extension version: 1.46.0
+2026-12-07 18:54:16.766 [info] 
+=== Python Envs Configuration Levels ===
+2026-12-07 18:54:16.766 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-12-07 18:54:16.766 [info] Python API: Projects changed. Added: 1, Removed: 0
+2026-12-07 18:54:16.766 [info] [pet] Starting Python Locator /root/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python-env-tools/bin/pet server
+2026-12-07 18:54:16.766 [info] Registering conda manager (environments will be discovered lazily)
+2026-12-07 18:54:16.766 [info] Registering pyenv manager (environments will be discovered lazily)
+2026-12-07 18:54:16.766 [info] Registering pipenv manager (environments will be discovered lazily)
+2026-12-07 18:54:16.766 [info] Registering poetry manager (environments will be discovered lazily)
+2026-12-07 18:54:16.766 [info] [interpreterSelection] Applying initial environment selection for 1 workspace folder(s)
+2026-12-07 18:54:16.766 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/daq/3D_sensors/investigations"],"environmentDirectories":["/home/daq/3D_sensors/investigations/.venv","/home/daq/3D_sensors/investigations/*/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/daq/3D_sensors/investigations/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-12-07 18:54:16.871 [info] Discovered env: /usr/bin/python3
+2026-12-07 18:54:16.910 [info] [SYS_SET] scope=/home/daq/3D_sensors/investigations, project=/home/daq/3D_sensors/investigations, normalizedKey=/home/daq/3D_sensors/investigations, env=Python 3.14.4-btaufg92jii
+2026-12-07 18:54:17.276 [info] Python API: Changed environment from undefined to Python 3.14.4 for: /home/daq/3D_sensors/investigations
+2026-12-07 18:54:17.276 [info] Internal: Changed environment from undefined to Python 3.14.4 for: /home/daq/3D_sensors/investigations
+2026-12-07 18:54:17.277 [info] [interpreterSelection] investigations: Python 3.14.4 (source: autoDiscovery)
+2026-12-07 18:54:17.277 [info] [interpreterSelection] Workspace env resolved, deferring global scope to background
+2026-12-07 18:54:17.381 [info] Refreshing conda environments (hardRefresh=false)
+2026-12-07 18:54:17.438 [warning] No conda manager found in native finder data
+2026-12-07 18:54:17.438 [warning] No conda manager found in native finder data
+2026-12-07 18:54:17.497 [info] Conda not found, conda features will be inactive.
+2026-12-07 18:54:17.575 [info] Python API: Changed environment from undefined to Python 3.14.4 for: global
+2026-12-07 18:54:17.575 [info] Internal: Changed environment from undefined to Python 3.14.4 for: global
+2026-12-07 18:54:17.575 [info] [interpreterSelection] global: Python 3.14.4 (source: autoDiscovery)
+2026-12-07 18:54:17.599 [info] Refreshing pyenv environments
+2026-12-07 18:54:17.720 [info] Pipenv not found via settings, cache, or PATH
+2026-12-07 18:54:17.722 [info] Refreshing pipenv environments
+2026-12-07 18:54:17.728 [info] Pipenv not found via settings, cache, or PATH
+2026-12-07 18:54:17.729 [info] Found 0 pipenv environments
+2026-12-07 18:54:18.116 [info] Pipenv not found via settings, cache, or PATH
+2026-12-07 18:54:18.306 [info] Refreshing Pyenv Environments
+2026-12-07 18:54:18.306 [info] Refreshing pyenv environments
+2026-12-07 18:54:18.306 [info] Refreshing Pipenv Environments
+2026-12-07 18:54:18.306 [info] Refreshing pipenv environments
+2026-12-07 18:54:18.306 [info] Refreshing Poetry Environments
+2026-12-07 18:54:18.306 [info] Refreshing poetry environments
+2026-12-07 18:54:18.307 [info] Refreshing Conda Environments
+2026-12-07 18:54:18.307 [info] Refreshing conda environments (hardRefresh=true)
+2026-12-07 18:54:18.334 [info] Refreshing poetry environments
+2026-12-07 18:54:18.337 [info] Unable to determine Conda version: Conda not found
+2026-12-07 18:54:18.341 [info] Pipenv not found via settings, cache, or PATH
+2026-12-07 18:54:18.404 [info] Discovered env: /usr/bin/python3
+2026-12-07 18:54:18.434 [info] Pipenv not found via settings, cache, or PATH
+2026-12-07 18:54:18.434 [info] Found 0 pipenv environments
+2026-12-07 18:54:18.438 [warning] No conda manager found in native finder data
+2026-12-07 18:54:18.438 [warning] No conda manager found in native finder data
+2026-12-07 18:54:18.444 [info] Poetry executable not found
+2026-12-07 18:54:18.446 [info] Poetry executable not found
+2026-12-07 18:54:18.448 [info] Environment discovery complete: 1 environments found (Global: 1)
+2026-12-07 18:54:22.029 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:22.107 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:22.126 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:22.141 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:22.172 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:22.194 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.713 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.744 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.753 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.767 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.778 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.789 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.795 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.808 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.817 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.882 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.896 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.917 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.957 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.970 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:50.979 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.041 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.050 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.058 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.063 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.069 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.073 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.078 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.082 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.090 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.093 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.097 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.101 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.104 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.108 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.144 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.158 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.162 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.166 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.172 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.179 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.183 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.189 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.196 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.202 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.207 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.211 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.213 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.216 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.220 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.225 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.229 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.234 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.240 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.243 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.247 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.253 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.256 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.262 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.265 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.412 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.429 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.444 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.457 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.467 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.477 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.700 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.712 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.722 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.732 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.742 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.752 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.970 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.981 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:51.995 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:52.005 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:52.015 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:52.027 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:58.009 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:58.064 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:58.111 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:58.130 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:58.143 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:54:58.154 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.799 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.806 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.811 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.816 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.824 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.828 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.832 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.846 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.849 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.854 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.863 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.875 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.879 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.882 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.886 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.892 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.906 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.916 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.979 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.989 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:01.999 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.009 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.019 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.030 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.238 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.250 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.260 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.270 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.293 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.303 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.524 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.535 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.550 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.579 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.596 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:02.607 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:06.198 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:06.532 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:06.609 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:06.623 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:06.636 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:06.650 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:10.909 [info] Refreshing Pyenv Environments
+2026-12-07 18:55:10.910 [info] Refreshing pyenv environments
+2026-12-07 18:55:10.910 [info] Refreshing Pipenv Environments
+2026-12-07 18:55:10.910 [info] Refreshing pipenv environments
+2026-12-07 18:55:10.910 [info] Refreshing Poetry Environments
+2026-12-07 18:55:10.910 [info] Refreshing poetry environments
+2026-12-07 18:55:10.910 [info] Refreshing Conda Environments
+2026-12-07 18:55:10.910 [info] Refreshing conda environments (hardRefresh=true)
+2026-12-07 18:55:10.960 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:10.969 [info] Discovered env: /usr/bin/python3
+2026-12-07 18:55:10.995 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.033 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.046 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.050 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.055 [warning] No conda manager found in native finder data
+2026-12-07 18:55:11.056 [warning] No conda manager found in native finder data
+2026-12-07 18:55:11.058 [info] Pipenv not found via settings, cache, or PATH
+2026-12-07 18:55:11.058 [info] Found 0 pipenv environments
+2026-12-07 18:55:11.062 [info] Poetry executable not found
+2026-12-07 18:55:11.065 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.069 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.072 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.076 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.083 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.087 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.090 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.095 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.099 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.106 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.110 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.118 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:11.120 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:12.455 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:12.471 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:12.485 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:12.497 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:12.507 [info] Resolved Python Environment /usr/bin/python3
+2026-12-07 18:55:12.516 [info] Resolved Python Environment /usr/bin/python3

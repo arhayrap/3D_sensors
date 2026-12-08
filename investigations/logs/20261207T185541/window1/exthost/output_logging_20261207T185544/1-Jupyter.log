@@ -1,0 +1,103 @@
+Visual Studio Code (1.145.0, undefined, desktop)
+Jupyter Extension Version: 2025.9.1.
+Python Extension Version: 2026.10.0.
+Python Environment Extension Version: 1.46.0.
+Pylance Extension Version: 2026.4.1.
+Platform: linux (x64).
+Home = /root
+Temp Storage folder /home/daq/3D_sensors/investigations/User/globalStorage/ms-toolsai.jupyter/version-2025.9.1
+Workspace folder /home/daq/3D_sensors/investigations
+18:55:49.567 [info] Starting Kernel (Python Path: /usr/bin/python3, Unknown, 3.14.4) for '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb' (disableUI=true)
+18:55:57.818 [warn] Failed to get activated env vars for /usr/bin/python3 in 575ms
+18:55:57.823 [warn] Failed to get activated env vars for /usr/bin/python3 in 560ms
+18:55:57.836 [info] Process Execution: /usr/bin/python3 -c "import site;print("USER_BASE_VALUE");print(site.USER_BASE);print("USER_BASE_VALUE");"
+18:55:57.883 [info] Process Execution: /usr/bin/python3 -m pip list
+18:55:57.895 [info] Process Execution: /usr/bin/python3 -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+18:55:57.918 [info] Process Execution: /usr/bin/python3 -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3a23941967a31629d6b2c155383e4d6190619e132.json
+    > cwd: /home/daq/3D_sensors/investigations/DJ_LGAD_XScan
+18:55:58.004 [error] Disposing kernel process due to an error Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:55:58.012 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+18:55:58.012 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+18:55:58.013 [warn] Failed to shutdown kernel, .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher [TypeError: Cannot read properties of undefined (reading 'dispose')
+	at JT.shutdown (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:309:13632)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async qT.shutdown (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:309:22453)]
+18:55:58.017 [warn] Error occurred while trying to start the kernel, options.disableUI=true Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:56:00.465 [info] Restart requested /home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb
+18:56:00.465 [info] No kernel session to interrupt
+18:56:00.467 [info] Starting Kernel (Python Path: /usr/bin/python3, Unknown, 3.14.4) for '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb' (disableUI=false)
+18:56:01.973 [info] Process Execution: /usr/bin/python3 -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+18:56:02.300 [warn] Stderr output when getting ipykernel version & path Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+    import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)
+    ^^^^^^^^^^^^^^^^
+    ModuleNotFoundError: No module named 'ipykernel' for /usr/bin/python3
+18:56:02.359 [info] Process Execution: /usr/bin/python3 -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v38506e39f63413b73ef5b34c58d59dc996e255107.json
+    > cwd: /home/daq/3D_sensors/investigations/DJ_LGAD_XScan
+18:56:02.435 [error] Disposing kernel process due to an error Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:56:02.436 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+18:56:02.437 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+18:56:02.437 [warn] Failed to shutdown kernel, .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher [TypeError: Cannot read properties of undefined (reading 'dispose')
+	at JT.shutdown (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:309:13632)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async qT.shutdown (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:309:22453)]
+18:56:02.438 [error] Restart failed /home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:56:02.438 [error] Failed to restart kernel /home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:56:02.440 [warn] Error occurred while trying to restart the kernel, options.disableUI=false Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:56:02.441 [warn] Kernel Error, context = restart Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:56:02.694 [info] Process Execution: /usr/bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+18:56:03.048 [info] Check & install missing Kernel dependencies for /usr/bin/python3, ui.disabled=false for resource '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb'
+18:56:03.266 [info] Process Execution: /usr/bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+18:56:05.856 [info] Process Execution: /usr/bin/python3 -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+18:56:07.677 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb' associated with '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb'
+18:56:07.679 [error] Error in notebook cell execution Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:56:07.680 [error] Error in execution (get message for cell) Error: The kernel died. Error: /usr/bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd031f2aee4e71d21fbe5cf8b01ff0e069b9275f58929596ceb00d14d90e3e16cd6./usr/bin/python3./usr/bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /usr/bin/python3
+    > at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:304:45805)
+    > stdErr = /usr/bin/python3: No module named ipykernel_launcher
+18:56:07.934 [info] Process Execution: /usr/bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+18:56:10.248 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb' (disableUI=true)
+18:56:10.469 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+18:56:10.489 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+18:56:10.515 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3cf2d01fd1280c771227f06a8746c811f5785df52.json
+    > cwd: /home/daq/3D_sensors/investigations/DJ_LGAD_XScan
+18:56:11.650 [info] Kernel successfully started
+18:56:11.692 [info] Process Execution: /home/daq/my_venv/bin/python ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/pythonFiles/printJupyterDataDir.py
+19:13:30.363 [info] Restart requested /home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb
+19:13:33.300 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+19:13:33.318 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v34ebc263ea7ee9556343cff986fb4457ce80a15a9.json
+    > cwd: /home/daq/3D_sensors/investigations/DJ_LGAD_XScan
+19:13:45.345 [info] Restarted a5010f22-cc1c-4ff0-82a9-9047b49d4fe7

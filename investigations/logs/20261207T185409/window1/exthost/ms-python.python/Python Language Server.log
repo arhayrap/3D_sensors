@@ -1,0 +1,29 @@
+2026-12-07 18:54:19.716 [info] Client: Pylance client (2026.4.1) started with python extension (2026.10.0)
+2026-12-07 18:54:20.197 [info] (511968): Server root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-07 18:54:20.200 [info] (511968): Pylance language server 2026.4.1 (pyright version 1.1.414, commit 0653de23) starting
+2026-12-07 18:54:20.325 [info] (511968): Starting service instance "investigations" for workspace "/home/daq/3D_sensors/investigations"
+2026-12-07 18:54:23.035 [info] (511968): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/daq/3D_sensors/investigations...
+2026-12-07 18:54:23.383 [info] (511968): Starting Mcp server id:44237 ...
+2026-12-07 18:54:23.463 [info] (511968): FG(investigations): Setting environmentName for service "investigations": "Python 3.14.4"
+2026-12-07 18:54:23.465 [info] (511968): FG(investigations): Setting pythonPath for service "investigations": "/usr/bin/python3"
+2026-12-07 18:54:23.465 [info] (511968): FG(investigations): No include entries specified; assuming /home/daq/3D_sensors/investigations
+2026-12-07 18:54:23.469 [info] (511968): FG(investigations): Auto-excluding **/node_modules
+2026-12-07 18:54:23.469 [info] (511968): FG(investigations): Auto-excluding **/__pycache__
+2026-12-07 18:54:23.470 [info] (511968): FG(investigations): Auto-excluding **/.*
+2026-12-07 18:54:23.471 [info] (511968): FG(investigations): Auto-excluding **/__editable__.*
+2026-12-07 18:54:23.536 [info] (511968): FG(investigations): Assuming Python version 3.14.4.final.0
+2026-12-07 18:54:24.110 [info] (511968): FG(investigations): Found 55 source files
+2026-12-07 18:54:24.172 [info] (511968): PQ(investigations): Priority queue background worker(2) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-07 18:54:24.172 [info] (511968): PQ(investigations): Priority queue background worker(2) started
+2026-12-07 18:54:24.176 [info] (511968): Settings have not changed. Skipping update.
+2026-12-07 18:54:24.199 [info] (511968): Settings have not changed. Skipping update.
+2026-12-07 18:54:25.309 [info] (511968): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-12-07 18:54:25.984 [info] (511968): [Editable Installs] Sandbox created successfully for Python /usr/bin/python3
+2026-12-07 18:54:26.046 [info] (511968): [Editable Installs] Searching for pth files in site-packages directories: 
+2026-12-07 18:54:26.046 [info] (511968): [Editable Installs] No .pth files found
+2026-12-07 18:54:26.047 [info] (511968): [Editable Installs] Completed pth file resolution. Successfully resolved 0 editable package(s).
+2026-12-07 18:54:26.761 [info] (511968): FG(investigations): IDX(investigations): Indexer background runner(3) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-07 18:54:26.764 [info] (511968): FG(investigations): IDX(investigations): Indexing(3) started
+2026-12-07 18:54:28.545 [info] (511968): FG(investigations): IDX(investigations): scanned(3) 113 files over 1 exec env
+2026-12-07 18:54:28.924 [info] (511968): FG(investigations): IDX(investigations): indexed(3) 113 files over 1 exec env
+2026-12-07 18:54:28.966 [info] (511968): FG(investigations): IDX(investigations): Indexing finished(3).

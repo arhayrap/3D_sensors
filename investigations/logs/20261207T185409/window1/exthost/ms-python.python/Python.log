@@ -1,0 +1,24 @@
+2026-12-07 18:54:16.771 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-12-07 18:54:16.771 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-12-07 18:54:18.222 [info] [test-by-project] Activating project-based testing mode
+2026-12-07 18:54:18.222 [info] [test-by-project] Discovering projects for workspace: /home/daq/3D_sensors/investigations
+2026-12-07 18:54:18.222 [info] Native locator: Refresh started
+2026-12-07 18:54:18.222 [info] [test-by-project] Found 1 total Python projects from API
+2026-12-07 18:54:18.222 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-12-07 18:54:18.222 [info] [test-by-project] Creating adapter for: investigations at file:///home/daq/3D_sensors/investigations
+2026-12-07 18:54:18.236 [info] [test-by-project] Registered 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-07 18:54:18.250 [info] [test-by-project] Activated 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-07 18:54:18.251 [info] Native locator: Refresh started
+2026-12-07 18:54:18.251 [info] [test-by-project] Subscribed to Python project changes
+2026-12-07 18:54:18.252 [info] [test-by-project] Subscribed to Python environment changes
+2026-12-07 18:54:18.272 [info] > conda info --json
+2026-12-07 18:54:18.421 [info] Active interpreter [/home/daq/3D_sensors/investigations]:  /usr/bin/python3
+2026-12-07 18:54:18.453 [info] Native locator: Refresh finished in 232 ms
+2026-12-07 18:54:18.655 [info] > pyenv which python
+2026-12-07 18:54:18.655 [info] cwd: .
+2026-12-07 18:54:18.854 [info] Active interpreter [global]:  /usr/bin/python3
+2026-12-07 18:54:20.453 [info] Starting Pylance language server.
+2026-12-07 18:54:50.696 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb]:  /usr/bin/python3
+2026-12-07 18:55:10.871 [info] Native locator: Refresh started
+2026-12-07 18:55:10.871 [info] Native locator: Refresh started
+2026-12-07 18:55:11.064 [info] Native locator: Refresh finished in 197 ms

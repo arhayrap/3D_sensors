@@ -1861,3 +1861,228 @@
 2026-12-07 12:44:59.480 [error] Error: DisposableStore is missing...
 	at r._convertCompletionItem (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:194:170905)
 	at r.resolveCompletionItem (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:194:170274)
+2026-12-07 17:14:22.884 [warning] [Decorations] CAPPING events from decorations provider vscode.git 291
+2026-12-07 17:14:28.124 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:14:33.301 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:14:38.781 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:14:44.043 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:14:49.422 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:14:54.578 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:14:59.730 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:04.879 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:10.045 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:15.196 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:20.348 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:25.607 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:30.759 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:35.923 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:15:41.085 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:46.235 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:51.419 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:15:56.573 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:01.723 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:06.865 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:12.020 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:17.184 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:22.343 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:27.500 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:32.689 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:37.846 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:42.998 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:48.152 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:53.303 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:16:58.450 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:17:03.603 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:17:08.793 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:17:13.940 [warning] [Decorations] CAPPING events from decorations provider vscode.git 292
+2026-12-07 17:17:19.114 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:17:33.577 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:17:38.827 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:17:44.070 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:17:49.438 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:17:54.668 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:17:59.944 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:05.101 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:10.253 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:15.417 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:20.571 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:25.723 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:30.875 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:36.024 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:41.167 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:46.326 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:51.493 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:18:56.656 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:01.808 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:07.034 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:12.428 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:17.606 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:23.172 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:28.411 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:33.659 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:38.916 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:44.137 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:49.375 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:54.610 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:19:59.830 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:20:05.047 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:20:10.196 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:20:15.479 [warning] [Decorations] CAPPING events from decorations provider vscode.git 293
+2026-12-07 17:20:21.006 [warning] [Decorations] CAPPING events from decorations provider vscode.git 300
+2026-12-07 17:20:26.412 [warning] [Decorations] CAPPING events from decorations provider vscode.git 306
+2026-12-07 17:21:10.647 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:15.816 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:21.095 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:26.333 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:31.857 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:37.115 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:42.278 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:47.482 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:52.753 [warning] [Decorations] CAPPING events from decorations provider vscode.git 436
+2026-12-07 17:21:58.564 [warning] [Decorations] CAPPING events from decorations provider vscode.git 437
+2026-12-07 17:22:04.036 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:22:09.365 [warning] [Decorations] CAPPING events from decorations provider vscode.git 437
+2026-12-07 17:22:15.448 [warning] [Decorations] CAPPING events from decorations provider vscode.git 437
+2026-12-07 17:22:20.928 [warning] [Decorations] CAPPING events from decorations provider vscode.git 437
+2026-12-07 17:22:26.219 [warning] [Decorations] CAPPING events from decorations provider vscode.git 437
+2026-12-07 17:22:31.462 [warning] [Decorations] CAPPING events from decorations provider vscode.git 437
+2026-12-07 17:22:36.846 [warning] [Decorations] CAPPING events from decorations provider vscode.git 437
+2026-12-07 17:23:20.047 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:23:25.223 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:23:30.375 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:23:35.525 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:23:40.680 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:23:45.834 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:23:50.993 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:23:56.298 [warning] [Decorations] CAPPING events from decorations provider vscode.git 438
+2026-12-07 17:24:01.839 [warning] [Decorations] CAPPING events from decorations provider vscode.git 439
+2026-12-07 17:24:07.298 [warning] [Decorations] CAPPING events from decorations provider vscode.git 439
+2026-12-07 17:24:13.062 [warning] [Decorations] CAPPING events from decorations provider vscode.git 440
+2026-12-07 17:24:22.261 [warning] [Decorations] CAPPING events from decorations provider vscode.git 439
+2026-12-07 17:25:08.034 [warning] [Decorations] CAPPING events from decorations provider vscode.git 439
+2026-12-07 17:25:13.471 [warning] [Decorations] CAPPING events from decorations provider vscode.git 439
+2026-12-07 17:30:33.773 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:30:39.109 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:30:44.293 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:30:49.490 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:30:54.720 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:30:59.930 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:05.139 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:10.334 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:15.502 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:20.996 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:26.310 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:31.618 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:37.005 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:42.330 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:47.714 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:52.973 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:31:58.202 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:03.355 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:08.513 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:13.671 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:18.840 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:24.167 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:29.708 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:35.096 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:40.282 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:45.466 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:50.716 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:32:56.030 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:01.289 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:06.665 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:11.960 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:17.743 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:23.112 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:28.682 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:34.098 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:39.474 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:44.892 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:50.183 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:33:55.551 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:00.960 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:06.430 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:11.684 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:17.265 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:22.544 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:27.793 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:33.410 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:38.735 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:44.090 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:49.887 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:34:55.256 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:35:00.632 [warning] [Decorations] CAPPING events from decorations provider vscode.git 933
+2026-12-07 17:35:05.912 [warning] [Decorations] CAPPING events from decorations provider vscode.git 933
+2026-12-07 17:35:11.191 [warning] [Decorations] CAPPING events from decorations provider vscode.git 933
+2026-12-07 17:35:16.969 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:35:22.264 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:35:27.565 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:35:33.188 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:35:38.569 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:35:43.951 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:35:49.477 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:35:54.889 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:00.207 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:05.573 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:10.827 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:16.213 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:21.462 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:26.633 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:31.789 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:36.959 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:42.157 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:47.423 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:52.689 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:36:58.059 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:03.573 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:08.855 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:14.508 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:19.813 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:25.186 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:30.597 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:36.018 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:41.247 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:46.533 [warning] [Decorations] CAPPING events from decorations provider vscode.git 932
+2026-12-07 17:37:51.963 [warning] [Decorations] CAPPING events from decorations provider vscode.git 941
+2026-12-07 17:40:07.364 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1311
+2026-12-07 17:42:10.939 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1584
+2026-12-07 17:42:26.780 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1646
+2026-12-07 17:42:32.382 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1662
+2026-12-07 17:42:37.702 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1673
+2026-12-07 17:46:06.405 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1957
+2026-12-07 17:47:23.449 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2019
+2026-12-07 17:47:39.822 [info] Extension host terminating: renderer closed the MessagePort
+2026-12-07 17:47:40.403 [error] An error occurred when disposing the subscriptions for extension 'ms-python.vscode-python-envs':
+2026-12-07 17:47:40.441 [error] Error: Channel has been closed
+	at i (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:3935)
+	at Object.error (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:4394)
+	at Object.dispose (/root/.vscode/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64/dist/extension.js:2:884813)
+	at /root/.vscode/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64/dist/extension.js:2:883400
+	at Array.forEach (<anonymous>)
+	at D.dispose (/root/.vscode/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64/dist/extension.js:2:883387)
+	at go (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:9:17520)
+	at hA._fn (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:18852)
+	at hA.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:577)
+	at PD._deactivate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:15169)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12471
+	at Array.map (<anonymous>)
+	at PD._deactivateAll (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12459)
+	at PD.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12810)
+	at r.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:171:1076)
+	at il (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:12860)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:9274)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2934)
+2026-12-07 17:47:40.967 [error] TypeError: Cannot read properties of undefined (reading 'subscriptions')
+	at Object.ue [as deactivate] (/root/.vscode/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64/dist/extension.js:2:1116975)
+	at PD._deactivate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:14944)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12471
+	at Array.map (<anonymous>)
+	at PD._deactivateAll (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12459)
+	at PD.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12810)
+	at r.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:171:1076)
+	at il (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:12860)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:9274)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2934)
+2026-12-07 17:47:40.980 [info] Extension host with pid 3768607 exiting with code 0

@@ -10,3 +10,28 @@
 
 2026-12-04 15:21:12.286 [info] update#setState checking for updates
 2026-12-04 15:21:12.400 [info] update#setState available for download
+2026-12-07 17:42:09.274 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 17:47:08.261 [error] CodeWindow: detected unresponsive
+2026-12-07 17:47:34.056 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 17:47:49.754 [info] Extension host with pid 3768607 exited with code: 0, signal: unknown.
+2026-12-07 17:48:12.423 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 17:48:29.913 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 17:48:40.121 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 17:49:14.876 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 17:49:23.554 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 17:49:32.923 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 17:49:37.925 [error] No ptyHost heartbeat after 12 seconds
+2026-12-07 18:43:25.830 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-07 18:43:29.900 [error] [UtilityProcess type: agentHost, pid: 3768532]: crashed with code 15 and reason 'killed'
+2026-12-07 18:43:32.248 [error] [UtilityProcessWorker]: terminated unexpectedly with code 15, signal: unknown
+2026-12-07 18:43:32.303 [info] Extension host with pid 483475 exited with code: 15, signal: unknown.
+2026-12-07 18:43:32.304 [error] [UtilityProcess id: 2, type: extensionHost, pid: 483475]: crashed with code 15 and reason 'killed'
+2026-12-07 18:43:33.428 [error] ptyHost terminated unexpectedly with code 15
+2026-12-07 18:43:33.725 [warning] [UtilityProcess type: ptyHost, pid: 3768901]: unable to kill the process
+2026-12-07 18:43:34.974 [error] [UtilityProcess type: shared-process, pid: 3768625]: crashed with code 15 and reason 'killed'
+2026-12-07 18:43:36.282 [error] AgentHostProcessManager: agent host terminated unexpectedly with code 15
+2026-12-07 18:43:36.404 [info] AgentHostProcessManager: agent host started
+2026-12-07 18:44:05.687 [error] [AgentHost:stderr] (node:504580) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-12-07 18:44:23.771 [info] Extension host with pid 504781 exited with code: 0, signal: unknown.

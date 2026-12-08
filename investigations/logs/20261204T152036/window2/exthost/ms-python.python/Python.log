@@ -1,0 +1,63 @@
+2026-12-07 17:49:08.148 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-12-07 17:49:08.148 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-12-07 17:49:08.502 [info] [test-by-project] Activating project-based testing mode
+2026-12-07 17:49:08.502 [info] [test-by-project] Discovering projects for workspace: /home/daq/3D_sensors/investigations
+2026-12-07 17:49:08.503 [info] Native locator: Refresh started
+2026-12-07 17:49:08.503 [info] [test-by-project] Found 1 total Python projects from API
+2026-12-07 17:49:08.503 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-12-07 17:49:08.503 [info] [test-by-project] Creating adapter for: investigations at file:///home/daq/3D_sensors/investigations
+2026-12-07 17:49:08.551 [info] > conda info --json
+2026-12-07 17:49:09.322 [info] > pyenv which python
+2026-12-07 17:49:09.322 [info] cwd: .
+2026-12-07 17:49:09.505 [info] [test-by-project] No Python environment resolved yet for project file:///home/daq/3D_sensors/investigations; deferring until one is assigned
+2026-12-07 17:49:09.506 [info] [test-by-project] All adapters failed, falling back to default project
+2026-12-07 17:49:09.506 [info] [test-by-project] Creating default project for: /home/daq/3D_sensors/investigations
+2026-12-07 17:49:09.608 [info] [test-by-project] Registered 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-07 17:49:09.609 [info] [test-by-project] Activated 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-07 17:49:09.609 [info] [test-by-project] Subscribed to Python project changes
+2026-12-07 17:49:09.609 [info] [test-by-project] Subscribed to Python environment changes
+2026-12-07 17:49:10.440 [info] No Python environment is set for this resource. Check the "Python Environments" output channel for details, or select an interpreter.
+2026-12-07 17:49:11.345 [info] Starting Pylance language server.
+2026-12-07 17:49:12.348 [info] No Python environment is set for this resource. Check the "Python Environments" output channel for details, or select an interpreter.
+2026-12-07 17:49:28.752 [info] Active interpreter [/home/daq/3D_sensors/investigations]:  /usr/bin/python3
+2026-12-07 17:49:29.501 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-07 17:49:29.728 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 17:49:29.728 [info] shell: bash
+2026-12-07 17:49:29.741 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 17:49:29.742 [info] shell: bash
+2026-12-07 17:49:29.777 [info] Native locator: Refresh finished in 21276 ms
+2026-12-07 17:49:30.637 [info] [test-by-project] Environment change detected; re-discovering projects for /home/daq/3D_sensors/investigations
+2026-12-07 18:01:52.446 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-07 18:01:52.446 [info] shell: bash
+2026-12-07 18:44:21.867 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-12-07 18:44:21.975 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-12-07 18:44:23.470 [error] Error while updating storage for key: autoSelectedWorkspacePythonInterpreter-/home/daq/3D_sensors/investigations [Canceled: Canceled
+	at dl (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:4:1521)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:157369
+	at Array.forEach (<anonymous>)
+	at r.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:157277)
+	at PD.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12789)
+	at r.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:171:1076)
+	at il (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:12860)
+	at Bm.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:11002)
+	at E._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3644)
+	at E.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3962)
+	at ua.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:8627)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:9234)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2934)]
+2026-12-07 18:44:23.470 [error] Error while updating storage for key: autoSelectedWorkspacePythonInterpreter-/home/daq/3D_sensors/investigations [Canceled: Canceled
+	at dl (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:4:1521)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:157369
+	at Array.forEach (<anonymous>)
+	at r.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:157277)
+	at PD.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:169:12789)
+	at r.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:171:1076)
+	at il (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:12860)
+	at Bm.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:11002)
+	at E._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3644)
+	at E.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3962)
+	at ua.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:8627)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:476:9234)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2934)]

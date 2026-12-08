@@ -1,0 +1,160 @@
+2026-12-07 17:48:16.923 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-07 17:48:16.981 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-07 17:48:16.981 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-07 17:48:17.128 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-07 17:48:17.169 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-12-07 17:48:20.812 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-12-07 17:48:20.840 [info] Started local extension host with pid 483475.
+2026-12-07 17:48:23.838 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-07 17:48:23.840 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-07 17:48:24.226 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-12-07 17:48:28.321 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-07 17:48:33.368 [warning] [GitService][openRepository] GitExtension delegate is not set after 10 seconds. Cannot open repository.
+2026-12-07 17:48:43.202 [info] Extension host (LocalProcess pid: 483475) is unresponsive.
+2026-12-07 17:48:47.918 [info] Extension host (LocalProcess pid: 483475) is responsive.
+2026-12-07 17:48:49.038 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-07 17:48:49.040 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-07 17:48:51.540 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-07 17:48:51.541 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-07 17:48:52.937 [info] [perf] Render performance baseline is 150ms
+2026-12-07 17:48:56.488 [error] [Extension Host] (node:483475) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-12-07 17:48:56.489 [error] [Extension Host] (node:483475) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-07 17:48:59.717 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=c62c5083-76b7-4207-bcae-b15b0bababb5 requestId=1
+2026-12-07 17:49:00.055 [info] Extension host (LocalProcess pid: 483475) is unresponsive.
+2026-12-07 17:49:06.587 [info] Extension host (LocalProcess pid: 483475) is responsive.
+2026-12-07 17:49:06.602 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-07 17:49:06.602 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-07 17:49:12.404 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=c62c5083-76b7-4207-bcae-b15b0bababb5 durationMs=55233
+2026-12-07 17:49:12.452 [info] [AgentHost:renderer] Protocol connection established; clientId=c62c5083-76b7-4207-bcae-b15b0bababb5
+2026-12-07 17:49:12.466 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:12.469 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:12.471 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:12.473 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:12.475 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:12.481 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.638 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.639 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.640 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.643 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.645 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.646 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.649 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.649 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.650 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.653 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.653 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.654 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.657 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.657 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.658 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 17:49:20.661 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.662 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 17:49:20.663 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 18:01:21.745 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 18:01:21.821 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 18:01:21.936 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 18:01:21.959 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 18:01:22.160 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 18:01:22.167 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 18:01:22.415 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 18:01:22.418 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 18:01:22.534 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 18:01:22.535 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 18:01:22.543 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 18:01:22.544 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-07 18:43:35.598 [info] Extension host (LocalProcess pid: 483475) is unresponsive.
+2026-12-07 18:43:52.943 [info] [RemoteAgentHostProtocol] Transport lost for local; scheduling reconnect.
+2026-12-07 18:43:53.814 [info] [RemoteAgentHostProtocol] Reconnecting to local in 1000ms (attempt 1).
+2026-12-07 18:43:54.042 [info] [RemoteAgentHostProtocol] Transport lost for local mid-reconnect; aborting the current attempt.
+2026-12-07 18:43:54.398 [error] [UtilityProcessWorker]: terminated unexpectedly with code 15, signal: unknown
+2026-12-07 18:43:54.929 [error] [File Watcher (universal)] restarting watcher after unexpected error: terminated by itself unexpectedly with code 15, signal: unknown (ETERM)
+2026-12-07 18:43:55.309 [error] Extension host (LocalProcess pid: 483475) terminated unexpectedly. The following extensions were running: vscode.microsoft-authentication, vscode.github-authentication, vscode.ipynb, vscode.emmet, vscode.git-base, vscode.git, vscode.github, ms-toolsai.jupyter, ms-toolsai.vscode-jupyter-cell-tags, ms-toolsai.vscode-jupyter-slideshow, ms-toolsai.jupyter-renderers, ms-python.python, ms-python.vscode-pylance, ms-python.vscode-python-envs, TypeScriptTeam.jsts-chat-features, vscode.debug-auto-launch, vscode.merge-conflict, ms-python.debugpy, vscode.terminal-suggest
+2026-12-07 18:43:55.310 [info] Automatically restarting the extension host.
+2026-12-07 18:44:01.883 [error] Canceled: Canceled
+    at Cy (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:8:1622)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5668:47507
+    at Array.forEach (<anonymous>)
+    at s.dispose (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5668:47415)
+    at m8.dispose (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5668:60756)
+    at p9o.dispose (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5675:10555)
+    at u9o.stopAllInReverse (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5675:9695)
+    at async A5t._doStopExtensionHosts (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5674:22983)
+2026-12-07 18:44:03.158 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-12-07 18:44:03.724 [warning] [lifecycle] onBeforeShutdown is taking a long time, pending operations: veto.terminal
+2026-12-07 18:44:04.199 [info] Started local extension host with pid 504781.
+2026-12-07 18:44:05.690 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-12-07 18:44:08.434 [warning] [RemoteAgentHostProtocol] Request 584 failed: {"code":-32008,"message":"Reconnect client not found: c62c5083-76b7-4207-bcae-b15b0bababb5"}
+2026-12-07 18:44:08.434 [info] [RemoteAgentHostProtocol] Server forgot client c62c5083-76b7-4207-bcae-b15b0bababb5; initializing a fresh connection.
+2026-12-07 18:44:08.651 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=c62c5083-76b7-4207-bcae-b15b0bababb5 requestId=585
+2026-12-07 18:44:10.169 [info] [AgentHost:renderer] Protocol connection established; clientId=c62c5083-76b7-4207-bcae-b15b0bababb5
+2026-12-07 18:44:10.479 [info] [RemoteAgentHostProtocol] Reconnected to local.
+2026-12-07 18:44:10.658 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:10.658 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:10.659 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:10.659 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:10.659 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:10.660 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.047 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.048 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.050 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.051 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.051 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.052 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.054 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.054 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.055 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.056 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.056 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.057 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.057 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.058 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.058 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.059 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.060 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.060 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.064 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.064 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.065 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.066 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.066 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.067 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.107 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.108 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.108 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.109 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.110 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.110 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.112 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.113 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.114 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.114 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.115 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.115 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.157 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.157 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.158 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.159 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:12.159 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:12.160 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:16.381 [info] Extension host (LocalProcess pid: 504781) is unresponsive.
+2026-12-07 18:44:19.014 [info] Extension host (LocalProcess pid: 504781) is responsive.
+2026-12-07 18:44:19.014 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-12-07 18:44:20.112 [error] [Extension Host] (node:504781) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-12-07 18:44:20.117 [error] [Extension Host] (node:504781) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-07 18:44:20.635 [warning] [CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+2026-12-07 18:44:21.027 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 18:44:21.028 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-07 18:44:23.396 [warning] [CloudSandboxApi] getSessions('github') failed: Canceled
+2026-12-07 18:44:23.514 [warning] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-07 18:44:23.514 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:23.516 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:23.517 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:23.518 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:23.518 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:23.518 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:23.519 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:23.519 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com; deferring authentication
+2026-12-07 18:44:23.519 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication
+2026-12-07 18:44:23.519 [info] [AgentHost] Authentication provider is not ready for resource: https://api.github.com/repos; deferring authentication

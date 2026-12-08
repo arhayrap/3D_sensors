@@ -1,0 +1,12 @@
+2026-12-07 18:55:41.743 [info] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: /usr/share/code/resources/app/node-compile-cache/main, active: /usr/share/code/resources/app/node-compile-cache/main/v24.22.1-x64-60e4fe36)
+2026-12-07 18:55:41.743 [info] StorageMainService: creating application shared storage
+2026-12-07 18:55:41.885 [info] [shared storage] Creating shared storage database at '/root/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-12-07 18:55:41.885 [info] [shared storage] Initializing fallback application storage (path: /home/daq/3D_sensors/investigations/User/globalStorage/state.vscdb)
+2026-12-07 18:55:42.144 [info] [shared storage] Fallback application storage initialized with 102 items
+2026-12-07 18:55:43.102 [info] update#setState idle
+2026-12-07 18:55:43.172 [info] AgentHostProcessManager: agent host started
+2026-12-07 18:55:43.951 [error] [AgentHost:stderr] (node:513893) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-12-07 18:56:13.102 [info] update#setState checking for updates
+2026-12-07 18:56:13.114 [info] update#setState available for download

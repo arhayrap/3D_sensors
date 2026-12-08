@@ -1008,3 +1008,442 @@
 2026-12-07 13:46:33.846 [info] (3768989): FG(investigations): Found 55 source files
 2026-12-07 13:46:39.505 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W3sZmlsZQ%3D%3D (5479ms)
 2026-12-07 13:46:44.033 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2611ms)
+2026-12-07 16:00:09.324 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (14247ms)
+2026-12-07 16:00:13.745 [info] (3768989): BG(investigations): Long operation: SemanticTokens range 0:0 - 25:22 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W2sZmlsZQ%3D%3D (2625ms)
+2026-12-07 16:00:20.913 [info] (3768989): FG(investigations): Long operation: parsing: file:///home/daq/my_venv/lib/python3.14/site-packages/uproot/reading.py (3264ms)
+2026-12-07 16:00:30.772 [info] (3768989): FG(investigations): Long operation: parsing: file:///home/daq/my_venv/lib/python3.14/site-packages/uproot/source/fsspec.py (5372ms)
+2026-12-07 16:01:00.081 [info] (3768989): FG(investigations): Long operation: parsing: file:///home/daq/my_venv/lib/python3.14/site-packages/awkward/operations/ak_max.py (2491ms)
+2026-12-07 16:01:07.658 [info] (3768989): FG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/awkward/operations/__init__.py (19318ms)
+2026-12-07 16:01:07.683 [info] (3768989): FG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/awkward/__init__.py (21141ms)
+2026-12-07 16:01:22.582 [info] (3768989): FG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/awkward/forms/form.py (3635ms)
+2026-12-07 16:01:23.385 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (4431ms)
+2026-12-07 16:01:47.032 [info] (3768989): BG(investigations): Long operation: SemanticTokens range 0:0 - 66:45 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (12956ms)
+2026-12-07 16:03:54.505 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3144ms)
+2026-12-07 16:04:22.843 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3418ms)
+2026-12-07 16:05:08.564 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681064880 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3041ms)
+2026-12-07 16:05:37.527 [info] (3768989): BG(investigations): Long operation: SemanticTokens range 165:0 - 217:10 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2760ms)
+2026-12-07 16:06:08.769 [info] (3768989): BG(investigations): Long operation: SemanticTokens range 142:0 - 217:10 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (4258ms)
+2026-12-07 16:06:24.052 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681168822 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2803ms)
+2026-12-07 16:09:49.557 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2854ms)
+2026-12-07 16:09:59.290 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3170ms)
+2026-12-07 16:10:42.864 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 16:10:43.158 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 16:10:47.350 [info] (3768989): BG(investigations): Long operation: checking: file:///home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py (3819ms)
+2026-12-07 16:10:47.352 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py (3819ms)
+2026-12-07 16:10:52.090 [info] (3768989): BG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/awkward/operations/__init__.py (2469ms)
+2026-12-07 16:10:52.091 [info] (3768989): BG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/awkward/__init__.py (2646ms)
+2026-12-07 16:10:52.091 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb#W3sZmlsZQ%3D%3D (3983ms)
+2026-12-07 16:10:52.091 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3983ms)
+2026-12-07 16:10:52.091 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W2sZmlsZQ%3D%3D (6691ms)
+2026-12-07 16:10:54.120 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W0sZmlsZQ%3D%3D (2019ms)
+2026-12-07 16:11:00.884 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2669ms)
+2026-12-07 16:11:10.119 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W4sZmlsZQ%3D%3D (2151ms)
+2026-12-07 16:11:14.627 [info] (3768989): FG(investigations): Found 57 source files
+2026-12-07 16:11:14.872 [info] (3768989): FG(investigations): Found 57 source files
+2026-12-07 16:11:17.730 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X16sZmlsZQ%3D%3D (2174ms)
+2026-12-07 16:11:17.734 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X16sZmlsZQ%3D%3D (2174ms)
+2026-12-07 16:11:17.740 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W6sZmlsZQ%3D%3D (2243ms)
+2026-12-07 16:11:30.175 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2326ms)
+2026-12-07 16:11:46.271 [info] (3768989): FG(investigations): Found 58 source files
+2026-12-07 16:11:46.483 [info] (3768989): FG(investigations): Found 58 source files
+2026-12-07 16:11:49.275 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X16sZmlsZQ%3D%3D (2427ms)
+2026-12-07 16:11:49.313 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X16sZmlsZQ%3D%3D (2427ms)
+2026-12-07 16:11:49.326 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X12sZmlsZQ%3D%3D (2487ms)
+2026-12-07 16:11:52.135 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb#W5sZmlsZQ%3D%3D (2000ms)
+2026-12-07 16:11:52.140 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W5sZmlsZQ%3D%3D (2001ms)
+2026-12-07 16:11:52.282 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W2sZmlsZQ%3D%3D (2232ms)
+2026-12-07 16:11:55.550 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W0sZmlsZQ%3D%3D (2798ms)
+2026-12-07 16:12:05.775 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2891ms)
+2026-12-07 16:13:21.533 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W0sZmlsZQ%3D%3D (2046ms)
+2026-12-07 16:13:24.778 [info] (3768989): FG(investigations): Found 59 source files
+2026-12-07 16:13:25.031 [info] (3768989): FG(investigations): Found 59 source files
+2026-12-07 16:13:28.790 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#X14sZmlsZQ%3D%3D (3654ms)
+2026-12-07 16:13:31.416 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (2653ms)
+2026-12-07 16:13:37.105 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2793ms)
+2026-12-07 16:13:48.958 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681619149 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2914ms)
+2026-12-07 16:14:02.928 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681619149 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (4305ms)
+2026-12-07 16:14:14.554 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681644980 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2673ms)
+2026-12-07 16:14:25.777 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681651876 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3105ms)
+2026-12-07 16:14:34.196 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681662666 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2061ms)
+2026-12-07 16:14:39.576 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681662666 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2416ms)
+2026-12-07 16:14:45.271 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681662666 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2859ms)
+2026-12-07 16:14:50.738 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-07 16:14:50.956 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681681963 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2106ms)
+2026-12-07 16:14:51.138 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-07 16:14:55.902 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-07 16:14:56.089 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-07 16:14:56.133 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-07 16:14:56.795 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681681963 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2704ms)
+2026-12-07 16:15:01.259 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681681963 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2024ms)
+2026-12-07 16:15:05.710 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681681963 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2864ms)
+2026-12-07 16:15:35.419 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681707752 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2870ms)
+2026-12-07 16:15:41.950 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 16:15:42.309 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 16:15:43.272 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681732540 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3020ms)
+2026-12-07 16:15:45.835 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb#X21sZmlsZQ%3D%3D (2060ms)
+2026-12-07 16:15:45.836 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#X21sZmlsZQ%3D%3D (2060ms)
+2026-12-07 16:15:46.693 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W4sZmlsZQ%3D%3D (2911ms)
+2026-12-07 16:16:01.233 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681732540 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3830ms)
+2026-12-07 16:16:15.819 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681732540 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3191ms)
+2026-12-07 16:16:35.772 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681777852 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3614ms)
+2026-12-07 16:16:41.461 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681777852 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2884ms)
+2026-12-07 16:16:55.853 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681803496 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2081ms)
+2026-12-07 16:17:12.605 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681803496 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3582ms)
+2026-12-07 16:17:17.399 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681803496 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2640ms)
+2026-12-07 16:17:23.235 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681834750 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2636ms)
+2026-12-07 16:17:32.632 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796681845274 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2840ms)
+2026-12-07 16:20:11.243 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 16:20:11.607 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 16:20:14.573 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#X16sZmlsZQ%3D%3D (2639ms)
+2026-12-07 16:20:14.574 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X16sZmlsZQ%3D%3D (2639ms)
+2026-12-07 16:20:14.574 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2758ms)
+2026-12-07 16:20:17.434 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#X10sZmlsZQ%3D%3D (2670ms)
+2026-12-07 16:20:19.975 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb#W3sZmlsZQ%3D%3D (2016ms)
+2026-12-07 16:20:19.976 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2017ms)
+2026-12-07 16:20:19.977 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W0sZmlsZQ%3D%3D (2468ms)
+2026-12-07 16:20:31.254 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2618ms)
+2026-12-07 16:20:41.888 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 16:20:42.000 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 16:20:44.241 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb#X21sZmlsZQ%3D%3D (2022ms)
+2026-12-07 16:20:44.242 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#X21sZmlsZQ%3D%3D (2024ms)
+2026-12-07 16:20:46.771 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W2sZmlsZQ%3D%3D (4627ms)
+2026-12-07 16:20:51.667 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2708ms)
+2026-12-07 16:22:05.096 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796682053696 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3043ms)
+2026-12-07 16:22:09.759 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796682053696 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2579ms)
+2026-12-07 16:23:08.455 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796682131793 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3430ms)
+2026-12-07 16:23:17.684 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796682131793 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3033ms)
+2026-12-07 16:23:37.870 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796682199836 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (4185ms)
+2026-12-07 16:25:07.547 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W2sZmlsZQ%3D%3D (2788ms)
+2026-12-07 16:25:23.427 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2949ms)
+2026-12-07 16:25:24.787 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 16:25:24.939 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 16:25:32.392 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (2617ms)
+2026-12-07 16:25:37.037 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W1sZmlsZQ%3D%3D (3387ms)
+2026-12-07 16:25:40.706 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#X11sZmlsZQ%3D%3D (2016ms)
+2026-12-07 16:25:42.167 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 16:25:42.507 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 16:25:50.917 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2323ms)
+2026-12-07 16:25:57.708 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2611ms)
+2026-12-07 16:26:08.113 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796682358658 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (4707ms)
+2026-12-07 16:26:19.997 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796682369337 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2808ms)
+2026-12-07 16:31:38.553 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:38.553 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:38.558 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:38.558 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.579 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.579 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.580 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.580 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.602 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.602 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.603 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.603 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.805 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.806 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.806 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.806 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.828 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.829 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.829 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:44.832 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:31:46.339 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:46.339 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:46.339 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:46.339 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:31:46.361 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:46.363 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:46.363 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:46.364 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:31:48.460 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:48.471 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:48.473 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:48.477 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:31:48.523 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:31:48.527 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:31:48.536 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:31:48.540 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:33:02.070 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:33:02.070 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:33:02.071 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:33:02.071 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:33:05.949 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:33:05.950 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:33:05.950 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:33:05.950 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:33:05.979 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3031
+
+ Outputting literal text instead.
+2026-12-07 16:33:05.982 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3039
+
+ Outputting literal text instead.
+2026-12-07 16:33:05.988 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3118
+
+ Outputting literal text instead.
+2026-12-07 16:33:05.988 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 3131
+
+ Outputting literal text instead.
+2026-12-07 16:36:50.145 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2792ms)
+2026-12-07 16:39:15.412 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2561ms)
+2026-12-07 16:46:40.017 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W2sZmlsZQ%3D%3D (2188ms)
+2026-12-07 16:54:35.148 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb#W2sZmlsZQ%3D%3D (2173ms)
+2026-12-07 16:54:35.154 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W2sZmlsZQ%3D%3D (2173ms)
+2026-12-07 16:54:35.155 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W1sZmlsZQ%3D%3D (2188ms)
+2026-12-07 17:02:16.496 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W3sZmlsZQ%3D%3D (2226ms)
+2026-12-07 17:02:27.826 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W4sZmlsZQ%3D%3D (2434ms)
+2026-12-07 17:02:28.604 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 17:02:28.835 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 17:02:33.083 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb#X12sZmlsZQ%3D%3D (3764ms)
+2026-12-07 17:02:33.089 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#X12sZmlsZQ%3D%3D (3764ms)
+2026-12-07 17:02:33.549 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W1sZmlsZQ%3D%3D (4620ms)
+2026-12-07 17:02:39.071 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb#W2sZmlsZQ%3D%3D (2087ms)
+2026-12-07 17:02:39.072 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W2sZmlsZQ%3D%3D (2654ms)
+2026-12-07 17:02:44.218 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W6sZmlsZQ%3D%3D (3131ms)
+2026-12-07 17:03:20.834 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 17:03:21.380 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 17:03:27.900 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb#W6sZmlsZQ%3D%3D (2262ms)
+2026-12-07 17:03:27.901 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W6sZmlsZQ%3D%3D (2262ms)
+2026-12-07 17:03:27.901 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W5sZmlsZQ%3D%3D (4873ms)
+2026-12-07 17:06:19.197 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W0sZmlsZQ%3D%3D (2246ms)
+2026-12-07 17:06:49.338 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 611
+
+ Outputting literal text instead.
+2026-12-07 17:07:03.376 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 611
+
+ Outputting literal text instead.
+2026-12-07 17:07:03.806 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 611
+
+ Outputting literal text instead.
+2026-12-07 17:07:05.352 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 611
+
+ Outputting literal text instead.
+2026-12-07 17:07:05.355 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 611
+
+ Outputting literal text instead.
+2026-12-07 17:07:05.359 [info] (3768989): 
+*Warning*: Pylance failed to parse docstring at offset 611
+
+ Outputting literal text instead.
+2026-12-07 17:08:30.347 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb#W2sZmlsZQ%3D%3D (2343ms)
+2026-12-07 17:08:30.351 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W2sZmlsZQ%3D%3D (2344ms)
+2026-12-07 17:08:30.351 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W0sZmlsZQ%3D%3D (2346ms)
+2026-12-07 17:14:39.429 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W2sZmlsZQ%3D%3D (2636ms)
+2026-12-07 17:17:18.207 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W2sZmlsZQ%3D%3D (3190ms)
+2026-12-07 17:17:35.474 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W2sZmlsZQ%3D%3D (2115ms)
+2026-12-07 17:19:25.470 [info] (3768989): BG(investigations): Long operation: SemanticTokens range 39:0 - 208:0 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2563ms)
+2026-12-07 17:20:10.410 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-07 17:20:16.914 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796685566406 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3500ms)
+2026-12-07 17:20:25.306 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3992ms)
+2026-12-07 17:22:00.394 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#X14sZmlsZQ%3D%3D (2881ms)
+2026-12-07 17:22:04.527 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 17:22:04.794 [info] (3768989): FG(investigations): Found 56 source files
+2026-12-07 17:22:07.940 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb#W6sZmlsZQ%3D%3D (2957ms)
+2026-12-07 17:22:07.941 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W6sZmlsZQ%3D%3D (2957ms)
+2026-12-07 17:22:11.542 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb#W2sZmlsZQ%3D%3D (2457ms)
+2026-12-07 17:22:11.543 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W2sZmlsZQ%3D%3D (2457ms)
+2026-12-07 17:22:11.609 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W0sZmlsZQ%3D%3D (6710ms)
+2026-12-07 17:22:22.984 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (4546ms)
+2026-12-07 17:22:27.392 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (4400ms)
+2026-12-07 17:24:05.126 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W2sZmlsZQ%3D%3D (2616ms)
+2026-12-07 17:24:09.192 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-07 17:24:09.271 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation%20copy.ipynb.py#W3sZmlsZQ%3D%3D (2006ms)
+2026-12-07 17:24:12.474 [info] (3768989): FG(investigations): Found 57 source files
+2026-12-07 17:24:13.411 [info] (3768989): FG(investigations): Found 57 source files
+2026-12-07 17:24:17.026 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W1sZmlsZQ%3D%3D (2899ms)
+2026-12-07 17:24:24.036 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb#W3sZmlsZQ%3D%3D (3379ms)
+2026-12-07 17:24:24.040 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W3sZmlsZQ%3D%3D (3379ms)
+2026-12-07 17:24:24.041 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb.py#W0sZmlsZQ%3D%3D (4926ms)
+2026-12-07 17:24:32.204 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3313ms)
+2026-12-07 17:24:35.394 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3178ms)
+2026-12-07 17:27:04.814 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 17:27:05.086 [info] (3768989): FG(investigations): Found 55 source files
+2026-12-07 17:27:08.203 [info] (3768989): BG(investigations): Long operation: checking: file:///home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py (2700ms)
+2026-12-07 17:27:08.205 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/Analysis_package_draft/utils.py (2700ms)
+2026-12-07 17:27:10.023 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb#X21sZmlsZQ%3D%3D (4017ms)
+2026-12-07 17:27:10.024 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#X21sZmlsZQ%3D%3D (4017ms)
+2026-12-07 17:27:12.109 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb#X20sZmlsZQ%3D%3D (2090ms)
+2026-12-07 17:27:12.110 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#X20sZmlsZQ%3D%3D (2090ms)
+2026-12-07 17:27:18.382 [info] (3768989): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb#W6sZmlsZQ%3D%3D (4630ms)
+2026-12-07 17:27:18.383 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb.py#W6sZmlsZQ%3D%3D (12567ms)
+2026-12-07 17:27:30.904 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (6594ms)
+2026-12-07 17:27:34.946 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (4026ms)
+2026-12-07 17:31:22.938 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3120ms)
+2026-12-07 17:31:41.782 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2989ms)
+2026-12-07 17:31:51.363 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2460ms)
+2026-12-07 17:31:56.931 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2803ms)
+2026-12-07 17:32:25.615 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2467ms)
+2026-12-07 17:32:33.576 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2919ms)
+2026-12-07 17:32:59.512 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686359579 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3242ms)
+2026-12-07 17:33:05.475 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2732ms)
+2026-12-07 17:33:14.091 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686359579 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3543ms)
+2026-12-07 17:33:21.305 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (4692ms)
+2026-12-07 17:33:23.189 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W0sZmlsZQ%3D%3D (2184ms)
+2026-12-07 17:33:29.158 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686359579 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2067ms)
+2026-12-07 17:33:30.376 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2599ms)
+2026-12-07 17:33:31.581 [info] (3768989): Go to Definition fell back to declaration because no source definition was found.
+2026-12-07 17:33:48.337 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3362ms)
+2026-12-07 17:33:51.206 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686359579 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2847ms)
+2026-12-07 17:34:00.404 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3101ms)
+2026-12-07 17:34:04.143 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686359579 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3682ms)
+2026-12-07 17:34:12.114 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686359579 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2597ms)
+2026-12-07 17:34:15.028 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2654ms)
+2026-12-07 17:34:19.700 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W1sZmlsZQ%3D%3D (2109ms)
+2026-12-07 17:34:26.486 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686455194 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3093ms)
+2026-12-07 17:34:28.969 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2194ms)
+2026-12-07 17:34:41.113 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (2326ms)
+2026-12-07 17:34:52.566 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W0sZmlsZQ%3D%3D (2303ms)
+2026-12-07 17:35:02.427 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3507ms)
+2026-12-07 17:35:13.585 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686463373 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3309ms)
+2026-12-07 17:35:20.756 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3900ms)
+2026-12-07 17:35:47.125 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3789ms)
+2026-12-07 17:35:58.551 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686463373 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3244ms)
+2026-12-07 17:36:01.025 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2045ms)
+2026-12-07 17:36:15.973 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3188ms)
+2026-12-07 17:36:20.346 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686555302 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2740ms)
+2026-12-07 17:37:00.613 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686582381 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (4161ms)
+2026-12-07 17:37:05.049 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2280ms)
+2026-12-07 17:37:07.532 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (3433ms)
+2026-12-07 17:37:16.508 [info] (3768989): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W0sZmlsZQ%3D%3D (2601ms)
+2026-12-07 17:37:21.623 [info] (3768989): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb.py#W3sZmlsZQ%3D%3D (4120ms)
+2026-12-07 17:37:24.868 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686616447 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2411ms)
+2026-12-07 17:37:28.226 [info] (3768989): BG(investigations): Long operation: SemanticTokens delta previousResultId:1796686616447 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (3222ms)

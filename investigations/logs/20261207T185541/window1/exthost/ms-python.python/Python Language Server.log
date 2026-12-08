@@ -1,0 +1,84 @@
+2026-12-07 18:55:51.039 [info] Client: Pylance client (2026.4.1) started with python extension (2026.10.0)
+2026-12-07 18:55:51.219 [info] (514218): Server root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-07 18:55:51.376 [info] (514218): Pylance language server 2026.4.1 (pyright version 1.1.414, commit 0653de23) starting
+2026-12-07 18:55:51.582 [info] (514218): Starting service instance "investigations" for workspace "/home/daq/3D_sensors/investigations"
+2026-12-07 18:55:55.898 [info] (514218): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/daq/3D_sensors/investigations...
+2026-12-07 18:55:56.240 [info] (514218): Starting Mcp server id:34679 ...
+2026-12-07 18:55:56.298 [info] (514218): PQ(investigations): Priority queue background worker(2) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-07 18:55:56.310 [info] (514218): PQ(investigations): Priority queue background worker(2) started
+2026-12-07 18:55:57.709 [info] (514218): FG(investigations): Setting environmentName for service "investigations": "Python 3.14.4"
+2026-12-07 18:55:57.710 [info] (514218): FG(investigations): Setting pythonPath for service "investigations": "/usr/bin/python3"
+2026-12-07 18:55:57.726 [info] (514218): FG(investigations): No include entries specified; assuming /home/daq/3D_sensors/investigations
+2026-12-07 18:55:57.752 [info] (514218): FG(investigations): Auto-excluding **/node_modules
+2026-12-07 18:55:57.754 [info] (514218): FG(investigations): Auto-excluding **/__pycache__
+2026-12-07 18:55:57.754 [info] (514218): FG(investigations): Auto-excluding **/.*
+2026-12-07 18:55:57.769 [info] (514218): FG(investigations): Auto-excluding **/__editable__.*
+2026-12-07 18:55:57.776 [info] (514218): FG(investigations): Assuming Python version 3.14.4.final.0
+2026-12-07 18:55:57.816 [info] (514218): FG(investigations): Found 55 source files
+2026-12-07 18:55:57.869 [info] (514218): Settings have not changed. Skipping update.
+2026-12-07 18:55:58.043 [info] (514218): Settings have not changed. Skipping update.
+2026-12-07 18:55:59.693 [info] (514218): Settings have not changed. Skipping update.
+2026-12-07 18:56:02.530 [info] (514218): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-12-07 18:56:02.530 [info] (514218): [Editable Installs] Sandbox created successfully for Python /usr/bin/python3
+2026-12-07 18:56:02.607 [info] (514218): [Editable Installs] Searching for pth files in site-packages directories: 
+2026-12-07 18:56:02.609 [info] (514218): [Editable Installs] No .pth files found
+2026-12-07 18:56:02.609 [info] (514218): [Editable Installs] Completed pth file resolution. Successfully resolved 0 editable package(s).
+2026-12-07 18:56:04.159 [info] (514218): FG(investigations): IDX(investigations): Indexer background runner(3) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-07 18:56:04.534 [info] (514218): FG(investigations): IDX(investigations): Indexing(3) started
+2026-12-07 18:56:04.727 [info] (514218): FG(investigations): IDX(investigations): scanned(3) 113 files over 1 exec env
+2026-12-07 18:56:05.279 [info] (514218): FG(investigations): IDX(investigations): indexed(3) 113 files over 1 exec env
+2026-12-07 18:56:05.293 [info] (514218): FG(investigations): IDX(investigations): Indexing finished(3).
+2026-12-07 18:56:10.328 [info] (514218): Starting service instance "investigations" for workspace "/home/daq/3D_sensors/investigations"
+2026-12-07 18:56:10.329 [info] (514218): Loading background bundle file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/daq/3D_sensors/investigations...
+2026-12-07 18:56:10.417 [info] (514218): FG(investigations): Setting environmentName for service "investigations": "Python 3.14.4"
+2026-12-07 18:56:10.419 [info] (514218): FG(investigations): Setting pythonPath for service "investigations": "/home/daq/my_venv/bin/python"
+2026-12-07 18:56:10.420 [info] (514218): FG(investigations): No include entries specified; assuming /home/daq/3D_sensors/investigations
+2026-12-07 18:56:10.420 [info] (514218): FG(investigations): Auto-excluding **/node_modules
+2026-12-07 18:56:10.420 [info] (514218): FG(investigations): Auto-excluding **/__pycache__
+2026-12-07 18:56:10.420 [info] (514218): FG(investigations): Auto-excluding **/.*
+2026-12-07 18:56:10.420 [info] (514218): FG(investigations): Auto-excluding **/__editable__.*
+2026-12-07 18:56:10.470 [info] (514218): FG(investigations): Assuming Python version 3.14.4.final.0
+2026-12-07 18:56:10.894 [info] (514218): FG(investigations): Found 55 source files
+2026-12-07 18:56:10.928 [info] (514218): [Editable Installs] Starting dynamic pth file resolution for Python: /home/daq/my_venv/bin/python
+2026-12-07 18:56:11.342 [info] (514218): [Editable Installs] Sandbox created successfully for Python /home/daq/my_venv/bin/python
+2026-12-07 18:56:11.398 [info] (514218): [Editable Installs] Searching for pth files in site-packages directories: /home/daq/my_venv/lib/python3.14/site-packages
+2026-12-07 18:56:11.400 [info] (514218): [Editable Installs] No .pth files found
+2026-12-07 18:56:11.400 [info] (514218): [Editable Installs] Completed pth file resolution. Successfully resolved 0 editable package(s).
+2026-12-07 18:56:11.765 [info] (514218): PQ(investigations): Priority queue background worker(5) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-07 18:56:11.779 [info] (514218): PQ(investigations): Priority queue background worker(5) started
+2026-12-07 18:56:13.523 [info] (514218): FG(investigations): IDX(investigations): Indexer background runner(6) root directory: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-07 18:56:13.871 [info] (514218): FG(investigations): IDX(investigations): Indexing(6) started
+2026-12-07 18:56:15.211 [info] (514218): FG(investigations): IDX(investigations): scanned(6) 197 files over 1 exec env
+2026-12-07 18:56:15.726 [info] (514218): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W2sZmlsZQ%3D%3D (2629ms)
+2026-12-07 18:56:16.260 [info] (514218): FG(investigations): IDX(investigations): indexed(6) 197 files over 1 exec env
+2026-12-07 18:56:16.484 [info] (514218): FG(investigations): IDX(investigations): Indexing finished(6).
+2026-12-07 18:56:22.664 [info] (514218): BG(investigations): Long operation: SemanticTokens range 0:0 - 102:41 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (5030ms)
+2026-12-07 18:56:26.768 [info] (514218): BG(investigations): Long operation: SemanticTokens range 0:0 - 102:41 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (4048ms)
+2026-12-07 19:08:39.098 [info] (514218): FG(investigations): Long operation: parsing: file:///root/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/typeshed-fallback/stdlib/typing_extensions.pyi (4024ms)
+2026-12-07 19:08:49.373 [info] (514218): FG(investigations): Long operation: parsing: file:///home/daq/my_venv/lib/python3.14/site-packages/matplotlib/pyplot.py (3162ms)
+2026-12-07 19:08:55.655 [info] (514218): FG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/matplotlib/axes/_axes.pyi (2602ms)
+2026-12-07 19:09:03.587 [info] (514218): FG(investigations): Long operation: parsing: file:///home/daq/my_venv/lib/python3.14/site-packages/numpy/__init__.pyi (6314ms)
+2026-12-07 19:09:06.023 [info] (514218): FG(investigations): Long operation: binding: file:///home/daq/my_venv/lib/python3.14/site-packages/numpy/__init__.pyi (2507ms)
+2026-12-07 19:09:08.981 [info] (514218): BG(investigations): Long operation: SemanticTokens range 0:0 - 23:14 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W6sZmlsZQ%3D%3D (12347ms)
+2026-12-07 19:09:14.992 [info] (514218): BG(investigations): Long operation: SemanticTokens range 0:0 - 23:14 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W6sZmlsZQ%3D%3D (3489ms)
+2026-12-07 19:09:18.198 [info] (514218): BG(investigations): Long operation: SemanticTokens range 0:0 - 26:51 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W5sZmlsZQ%3D%3D (2811ms)
+2026-12-07 19:09:32.230 [info] (514218): BG(investigations): Long operation: SemanticTokens range 0:0 - 26:51 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W5sZmlsZQ%3D%3D (13995ms)
+2026-12-07 19:09:36.609 [info] (514218): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb#W4sZmlsZQ%3D%3D (3631ms)
+2026-12-07 19:09:36.611 [info] (514218): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W4sZmlsZQ%3D%3D (3631ms)
+2026-12-07 19:09:47.127 [info] (514218): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb#W6sZmlsZQ%3D%3D (5428ms)
+2026-12-07 19:09:47.127 [info] (514218): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W6sZmlsZQ%3D%3D (5428ms)
+2026-12-07 19:09:47.128 [info] (514218): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W5sZmlsZQ%3D%3D (5589ms)
+2026-12-07 19:09:53.444 [info] (514218): BG(investigations): Long operation: checking: vscode-notebook-cell:/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb#W6sZmlsZQ%3D%3D (4187ms)
+2026-12-07 19:09:53.444 [info] (514218): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W6sZmlsZQ%3D%3D (4187ms)
+2026-12-07 19:09:53.444 [info] (514218): BG(investigations): Long operation: analyzing: file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W4sZmlsZQ%3D%3D (5199ms)
+2026-12-07 19:09:59.393 [info] (514218): BG(investigations): Long operation: SemanticTokens range 0:0 - 26:51 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W5sZmlsZQ%3D%3D (4501ms)
+2026-12-07 19:10:04.394 [info] (514218): BG(investigations): Long operation: SemanticTokens range 105:0 - 125:10 at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W4sZmlsZQ%3D%3D (4749ms)
+2026-12-07 19:10:11.947 [error] Request textDocument/codeAction failed.
+  Message: Request textDocument/codeAction failed with message: request cancelled
+  Code: -32603 
+2026-12-07 19:10:53.726 [info] (514218): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2511ms)
+2026-12-07 19:13:10.145 [info] (514218): 
+*Warning*: Pylance failed to parse docstring at offset 2045
+
+ Outputting literal text instead.
+2026-12-07 19:13:20.276 [info] (514218): BG(investigations): Long operation: SemanticTokens full at file:///home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb.py#W3sZmlsZQ%3D%3D (2429ms)
