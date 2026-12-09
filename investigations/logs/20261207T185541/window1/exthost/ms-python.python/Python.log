@@ -26,3 +26,16 @@
 2026-12-07 18:56:10.380 [info] shell: bash
 2026-12-07 19:13:32.596 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
 2026-12-07 19:13:32.838 [info] shell: bash
+2026-12-08 08:20:44.396 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-08 08:20:45.102 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-08 08:20:45.102 [info] shell: bash
+2026-12-08 08:20:45.121 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-08 08:20:45.121 [info] shell: bash
+2026-12-08 08:23:48.654 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStripsScanValidation.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-08 08:25:13.476 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-08 08:25:22.665 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-08 09:06:24.472 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-08 09:06:25.109 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-08 09:06:25.109 [info] shell: bash
+2026-12-08 09:06:25.184 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-08 09:06:25.184 [info] shell: bash

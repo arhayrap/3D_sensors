@@ -1,0 +1,49 @@
+2026-12-08 11:43:52.619 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-12-08 11:43:52.619 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-12-08 11:43:53.018 [info] [test-by-project] Activating project-based testing mode
+2026-12-08 11:43:53.018 [info] [test-by-project] Discovering projects for workspace: /home/daq/3D_sensors/investigations
+2026-12-08 11:43:53.019 [info] Native locator: Refresh started
+2026-12-08 11:43:53.019 [info] [test-by-project] Found 1 total Python projects from API
+2026-12-08 11:43:53.019 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-12-08 11:43:53.019 [info] [test-by-project] Creating adapter for: investigations at file:///home/daq/3D_sensors/investigations
+2026-12-08 11:43:53.087 [info] Native locator: Refresh started
+2026-12-08 11:43:53.105 [info] > conda info --json
+2026-12-08 11:43:53.973 [info] > pyenv which python
+2026-12-08 11:43:53.973 [info] cwd: .
+2026-12-08 11:43:54.226 [info] [test-by-project] No Python environment resolved yet for project file:///home/daq/3D_sensors/investigations; deferring until one is assigned
+2026-12-08 11:43:54.227 [info] [test-by-project] All adapters failed, falling back to default project
+2026-12-08 11:43:54.227 [info] [test-by-project] Creating default project for: /home/daq/3D_sensors/investigations
+2026-12-08 11:43:54.340 [info] [test-by-project] Registered 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-08 11:43:54.341 [info] [test-by-project] Activated 1 project(s) for /home/daq/3D_sensors/investigations
+2026-12-08 11:43:54.341 [info] [test-by-project] Subscribed to Python project changes
+2026-12-08 11:43:54.341 [info] [test-by-project] Subscribed to Python environment changes
+2026-12-08 11:43:54.977 [info] No Python environment is set for this resource. Check the "Python Environments" output channel for details, or select an interpreter.
+2026-12-08 11:43:56.239 [info] Starting Pylance language server.
+2026-12-08 11:43:57.243 [info] No Python environment is set for this resource. Check the "Python Environments" output channel for details, or select an interpreter.
+2026-12-08 11:43:58.327 [info] Active interpreter [/home/daq/3D_sensors/investigations]:  /usr/bin/python3
+2026-12-08 11:43:58.921 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/XScan.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-08 11:43:59.492 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-08 11:43:59.492 [info] shell: bash
+2026-12-08 11:43:59.507 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-08 11:43:59.507 [info] shell: bash
+2026-12-08 11:43:59.701 [info] Native locator: Refresh finished in 6683 ms
+2026-12-08 11:44:00.139 [info] [test-by-project] Environment change detected; re-discovering projects for /home/daq/3D_sensors/investigations
+2026-12-08 12:10:00.290 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-08 12:10:00.290 [info] shell: bash
+2026-12-08 12:58:15.427 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-08 12:58:15.427 [info] shell: bash
+2026-12-09 09:39:58.692 [info] Active interpreter [/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-09 09:39:58.861 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-09 09:39:58.861 [info] shell: bash
+2026-12-09 09:39:58.875 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-09 09:39:58.875 [info] shell: bash
+2026-12-09 10:16:21.698 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-09 10:16:22.082 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-09 10:16:22.082 [info] shell: bash
+2026-12-09 10:16:23.550 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-09 10:16:23.550 [info] shell: bash
+2026-12-09 10:32:18.638 [info] Active interpreter [/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStripsScanValidation.ipynb]:  /home/daq/my_venv/bin/python
+2026-12-09 10:32:19.847 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-09 10:32:19.850 [info] shell: bash
+2026-12-09 10:32:19.976 [info] > . /home/daq/my_venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.10.0-linux-x64/python_files/printEnvVariables.py
+2026-12-09 10:32:19.984 [info] shell: bash

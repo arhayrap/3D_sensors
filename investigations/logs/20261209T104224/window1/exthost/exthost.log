@@ -1,0 +1,60 @@
+2026-12-09 10:42:34.618 [info] Extension host with pid 183502 started
+2026-12-09 10:42:34.619 [info] Skipping acquiring lock for /home/daq/3D_sensors/investigations/User/workspaceStorage/085c42d6f04ce5e162ebb89466d45236.
+2026-12-09 10:42:34.695 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-12-09 10:42:34.903 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-12-09 10:42:35.144 [info] ExtensionService#_doActivateExtension vscode.ipynb, startup: false, activationEvent: 'onNotebookSerializer:jupyter-notebook'
+2026-12-09 10:42:35.301 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-12-09 10:42:35.445 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-12-09 10:42:35.588 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-12-09 10:42:35.794 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2026-12-09 10:42:35.998 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-12-09 10:42:36.213 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'api', root cause: vscode.git
+2026-12-09 10:42:36.567 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api'
+2026-12-09 10:42:36.735 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-12-09 10:42:37.223 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onNotebook:jupyter-notebook'
+2026-12-09 10:42:37.246 [info] ExtensionService#_doActivateExtension ms-toolsai.vscode-jupyter-cell-tags, startup: false, activationEvent: 'onNotebook:jupyter-notebook'
+2026-12-09 10:42:37.277 [info] ExtensionService#_doActivateExtension ms-toolsai.vscode-jupyter-slideshow, startup: false, activationEvent: 'onNotebook:jupyter-notebook'
+2026-12-09 10:42:37.312 [info] ExtensionService#_doActivateExtension ms-python.vscode-python-envs, startup: true, activationEvent: 'workspaceContains:**/*.py,**/*.pyi,**/*.ipynb,**/pyproject.toml,**/requirements.txt,**/Pipfile,**/pyvenv.cfg'
+2026-12-09 10:42:39.063 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2884
+2026-12-09 10:42:40.048 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2026-12-09 10:42:40.556 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter-renderers, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2026-12-09 10:42:40.647 [info] Eager extensions activated
+2026-12-09 10:42:40.647 [info] [node-compile-cache] extension-host: packaged cache enabled (status: enabled, configured: /usr/share/code/resources/app/node-compile-cache/extension-host, active: /usr/share/code/resources/app/node-compile-cache/extension-host/v24.22.1-x64-60e4fe36)
+2026-12-09 10:42:40.649 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2026-12-09 10:42:41.452 [info] ExtensionService#_doActivateExtension TypeScriptTeam.jsts-chat-features, startup: false, activationEvent: 'onStartupFinished'
+2026-12-09 10:42:41.525 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-12-09 10:42:41.562 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-12-09 10:42:42.283 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2026-12-09 10:42:42.901 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2953
+2026-12-09 10:42:44.241 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-12-09 10:42:47.232 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2954
+2026-12-09 10:42:50.291 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-12-09 10:42:50.334 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-12-09 10:42:50.377 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-12-09 10:42:50.403 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-12-09 10:42:53.797 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2953
+2026-12-09 10:42:59.121 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2953
+2026-12-09 10:43:04.595 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2953
+2026-12-09 10:43:09.938 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2953
+2026-12-09 10:44:32.786 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:44:38.183 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:44:43.948 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:44:49.445 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:44:54.881 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:45:43.506 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:45:48.828 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:45:54.153 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:45:59.470 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:46:04.791 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 10:46:11.849 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 13:36:07.875 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 13:36:13.188 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 13:36:18.485 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 13:36:23.790 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 14:42:39.517 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 14:42:45.046 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 14:42:50.281 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2952
+2026-12-09 14:42:55.529 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2951
+2026-12-09 14:43:00.784 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2951
+2026-12-09 14:43:05.972 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2951
+2026-12-09 14:43:11.275 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2951

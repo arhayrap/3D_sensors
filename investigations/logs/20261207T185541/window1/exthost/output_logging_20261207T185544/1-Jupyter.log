@@ -101,3 +101,82 @@ Workspace folder /home/daq/3D_sensors/investigations
 19:13:33.318 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v34ebc263ea7ee9556343cff986fb4457ce80a15a9.json
     > cwd: /home/daq/3D_sensors/investigations/DJ_LGAD_XScan
 19:13:45.345 [info] Restarted a5010f22-cc1c-4ff0-82a9-9047b49d4fe7
+08:20:44.416 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb' (disableUI=true)
+08:20:45.190 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+08:20:45.211 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3655d127f5dcfd5579ec5324c73ca3de2f18f4fbd.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+08:20:45.224 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+08:20:46.586 [info] Kernel successfully started
+08:23:48.728 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStripsScanValidation.ipynb' (disableUI=true)
+08:23:48.814 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+08:23:49.401 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3c35597dc3be4f970ca2a8b22f88ffd9dc6cbcb7a.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+08:23:50.284 [info] Kernel successfully started
+08:24:31.799 [warn] Cell completed with errors [Iu [Error]: not enough values to unpack (expected 3, got 2)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'not enough values to unpack (expected 3, got 2)',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[7]\x1B[39m\x1B[32m, line 51\x1B[39m\n' +
+      '\x1B[32m     47\x1B[39m                 sel = (timestamps[l][:,\x1B[32m7\x1B[39m]>\x1B[32m0.0\x1B[39m)\n' +
+      '\x1B[32m     48\x1B[39m \n' +
+      '\x1B[32m     49\x1B[39m                 \x1B[38;5;28;01mif\x1B[39;00m (len(amp[l][:,\x1B[32m0\x1B[39m])!=\x1B[32m0\x1B[39m):\n' +
+      '\x1B[32m     50\x1B[39m                     sel = sel & (timestamps[l][:,\x1B[32m0\x1B[39m] > \x1B[32m0\x1B[39m)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m51\x1B[39m                     A, mean, sigma = fit_gaus(np.array(amp[l][:,\x1B[32m0\x1B[39m][sel]), l+\x1B[33m"_amp_ch0"\x1B[39m, \x1B[38;5;28;01mFalse\x1B[39;00m)\n' +
+      '\x1B[32m     52\x1B[39m                     mean_amps_0.append(mean)\n' +
+      '\x1B[32m     53\x1B[39m                     mean_amps_0_err.append(sigma)\n' +
+      '\x1B[32m     54\x1B[39m                     \x1B[38;5;66;03m# A, mean, sigma = fit_gaus(np.array(timestamps[l][:,0][sel]), l+"_time_ch0", True)\x1B[39;00m\n',
+    '\x1B[31mValueError\x1B[39m: not enough values to unpack (expected 3, got 2)'
+  ]
+}
+08:24:31.803 [warn] Cancel all remaining cells due to cancellation or failure in execution
+08:25:13.532 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation copy.ipynb' (disableUI=true)
+08:25:13.623 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+08:25:13.824 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v3d97b6e1b6fa0cb8cd11b867ae87b523b5820982b.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+08:25:14.861 [info] Kernel successfully started
+08:25:22.710 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/DJ_LGAD_XScan/LaserTuneScan.ipynb' (disableUI=true)
+08:25:22.766 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+08:25:22.923 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v328b58accc69ed5f4e813022003d8d0fea4662c2e.json
+    > cwd: /home/daq/3D_sensors/investigations/DJ_LGAD_XScan
+08:25:24.496 [info] Kernel successfully started
+08:26:41.319 [warn] Cell completed with errors [Iu [Error]: 'pos_42.4_40.616_105.5_20.0'
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'KeyError',
+  evalue: "'pos_42.4_40.616_105.5_20.0'",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mKeyError\x1B[39m                                  Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[13]\x1B[39m\x1B[32m, line 1\x1B[39m\n' +
+      '\x1B[32m----> \x1B[39m\x1B[32m1\x1B[39m amp[\x1B[33m"pos_42.4_40.616_105.5_20.0"\x1B[39m][\x1B[32m0\x1B[39m][\x1B[32m0\x1B[39m:\x1B[32m8\x1B[39m]\n',
+    "\x1B[31mKeyError\x1B[39m: 'pos_42.4_40.616_105.5_20.0'"
+  ]
+}
+08:26:41.321 [warn] Cancel all remaining cells due to cancellation or failure in execution
+08:27:13.502 [warn] Cell completed with errors [Iu [Error]: not enough values to unpack (expected 3, got 2)
+	at n.execute (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:302:4958)] {
+  ename: 'ValueError',
+  evalue: 'not enough values to unpack (expected 3, got 2)',
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mValueError\x1B[39m                                Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[15]\x1B[39m\x1B[32m, line 16\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \n' +
+      '\x1B[32m     13\x1B[39m     sel = (np.abs(np.diff(indices[key], axis = \x1B[32m1\x1B[39m)) == \x1B[32m1\x1B[39m)[:, \x1B[32m0\x1B[39m] & (np.sum(indices[key], axis = \x1B[32m1\x1B[39m) == np.sum(indices[key], axis = \x1B[32m1\x1B[39m)[\x1B[32m0\x1B[39m])\n' +
+      '\x1B[32m     14\x1B[39m     found_predicted_positions = predicted_positions[key][sel]\n' +
+      '\x1B[32m     15\x1B[39m \n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m16\x1B[39m     A, mean, sigma = fit_gaus(np.array(found_predicted_positions), key, \x1B[38;5;28;01mTrue\x1B[39;00m)\n' +
+      '\x1B[32m     17\x1B[39m     mean_positions.append(mean)\n' +
+      '\x1B[32m     18\x1B[39m     position_err.append(sigma)\n',
+    '\x1B[31mValueError\x1B[39m: not enough values to unpack (expected 3, got 2)'
+  ]
+}
+08:27:13.503 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:06:24.517 [info] Starting Kernel (Python Path: /home/daq/my_venv/bin/python, Venv, 3.14.4) for '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimation.ipynb' (disableUI=true)
+09:06:25.241 [info] Process Execution: /home/daq/my_venv/bin/python -m pip list
+09:06:25.389 [info] Process Execution: /home/daq/my_venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:06:25.461 [info] Process Execution: /home/daq/my_venv/bin/python -m ipykernel_launcher --f=/run/user/0/jupyter/runtime/kernel-v35294e834fdecaa818764d2ce20c51b826ff23b09.json
+    > cwd: /home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution
+09:06:29.110 [info] Kernel successfully started
