@@ -52,3 +52,20 @@ Workspace folder /home/daq/3D_sensors/investigations
   ]
 }
 10:45:42.001 [warn] Cancel all remaining cells due to cancellation or failure in execution
+14:47:36.398 [info] Dispose Kernel '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb' associated with '/home/daq/3D_sensors/investigations/AC_LGAD_LaserSpatialResolution/PosEstimationTwoStrips.ipynb'
+14:47:37.050 [warn] Failed to kill children for 183996 [Error: No matching pid found
+	at ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:30:22895
+	at ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:30:21416
+	at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:30:20986)
+	at ChildProcess.emit (node:events:514:28)
+	at maybeClose (node:internal/child_process:1172:16)
+	at Socket.<anonymous> (node:internal/child_process:527:11)
+	at Socket.emit (node:events:514:28)
+	at Pipe.<anonymous> (node:net:362:12)]
+14:47:37.052 [warn] Failed to delete connection file file:///run/user/0/jupyter/runtime/kernel-v31883987356b276ec62a2c8303e33582a5f425804.json for pid 183996 [Canceled (FileSystemError): Canceled
+	at Hr._handleError (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:165:22292)
+	at Object.stat (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:165:19210)
+	at async ou.delete (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:236:16320)
+	at async ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:308:469] {
+  code: 'Unknown'
+}

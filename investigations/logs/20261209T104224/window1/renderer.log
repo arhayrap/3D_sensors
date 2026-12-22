@@ -125,3 +125,5 @@
 2026-12-09 14:42:35.519 [info] Extension host (LocalProcess pid: 183502) is responsive.
 2026-12-09 14:42:35.521 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
 2026-12-09 14:42:37.045 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-12-09 14:47:32.190 [warning] [GitService][openRepository] GitExtension delegate is not set after 10 seconds. Cannot open repository.
+2026-12-09 14:47:32.779 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.terminalAutoReplies

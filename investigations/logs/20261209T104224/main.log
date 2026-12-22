@@ -10,3 +10,10 @@
 
 2026-12-09 10:42:57.779 [info] update#setState checking for updates
 2026-12-09 10:42:57.864 [info] update#setState available for download
+2026-12-09 14:47:39.463 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-09 14:47:40.868 [info] Extension host with pid 183502 exited with code: 0, signal: unknown.
+2026-12-09 14:47:41.869 [error] Extension host with pid 183502 still exists, forcefully killing it...
+2026-12-09 14:47:41.998 [warning] [storage main] detected slow close() operation: Time: 2762ms, DB size: 233472b, Large Keys: iconThemeData:96818, colorThemeData:26913, extensionsEnablement/malicious:9490, memento/experiment.service.memento:8926, workbench.activity.placeholderViewlets:5399
+2026-12-09 14:47:42.384 [warning] [storage main] detected slow close() operation: Time: 3149ms, DB size: 163840b, Large Keys: memento/workbench.editor.notebook:36550, history.entries:32581, memento/workbench.parts.editor:5604, terminal.integrated.environmentVariableCollectionsV2:2813, __$__targetStorageMarker:2293
+2026-12-09 14:47:43.758 [warning] [storage main] detected slow close() operation: Time: 4522ms, DB size: 12288b, Large Keys: content.trust.model.key:337, __$__targetStorageMarker:110, history.recentlyOpenedPathsList:72, __$__isNewStorageMarker:5, chat.vscodePet.achievementCatalogVersion:1
+2026-12-09 14:47:45.236 [warning] AgentHostProcessManager: agent host did not shut down within 6000ms; terminating it
